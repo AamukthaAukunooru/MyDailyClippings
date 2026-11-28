@@ -11220,6 +11220,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/system-design-interviews-2026-11-27.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-11-28": {
+   "bytes": 8065228,
+   "date": "2026-11-28",
+   "duration": 1343,
+   "guid": "system-design-interviews/2026-11-28",
+   "hash": "606ab4c1af14af37",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-11-28/",
+   "published": "2026-11-28T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "We have an average ingestion rate of one hundred thousand events per second. Let's assume a split of eighty percent logs and twenty percent metrics, which is common.",
+   "title": "Nov 28 · Interview: Design an Analytics Platform (Metrics and Logging)",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/system-design-interviews-2026-11-28.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
