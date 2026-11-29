@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/geopolitics.xml" rel="self" type="application/rss+xml"/>
     <description>Daily geopolitics briefing from My Daily Clippings, read aloud.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 04:52:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:54:19 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily geopolitics briefing from My Daily Clippings, read aloud.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/geopolitics.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Nov 29 · Geopolitics news</title>
+      <guid isPermaLink="false">geopolitics/2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 06:30:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/geopolitics/2026-11-29/</link>
+      <description><![CDATA[Today's geopolitical landscape presents a series of evolving situations across multiple continents, from significant electoral shifts in **Australia** to ongoing conflicts and humanitarian concerns in the **Middle East**<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/geopolitics/2026-11-29/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/geopolitics-2026-11-29.mp3" length="1332204" type="audio/mpeg"/>
+      <itunes:duration>3:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nov 28 · Geopolitics news</title>
       <guid isPermaLink="false">geopolitics/2026-11-28</guid>

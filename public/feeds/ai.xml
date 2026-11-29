@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/ai.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI and technology news from My Daily Clippings, read aloud.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 04:52:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:54:19 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily AI and technology news from My Daily Clippings, read aloud.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/ai.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Nov 29 · AI and Technology news</title>
+      <guid isPermaLink="false">ai/2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 06:30:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/ai/2026-11-29/</link>
+      <description><![CDATA[This past weekend brought a mix of intriguing developments across the artificial intelligence landscape, from consumer-facing product innovations leveraging advanced computer vision to critical discussions surrounding th<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/ai/2026-11-29/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/ai-2026-11-29.mp3" length="1779637" type="audio/mpeg"/>
+      <itunes:duration>4:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nov 28 · AI and Technology news</title>
       <guid isPermaLink="false">ai/2026-11-28</guid>

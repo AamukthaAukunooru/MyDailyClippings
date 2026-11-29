@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/math.xml" rel="self" type="application/rss+xml"/>
     <description>Daily math news plus a daily explainer, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 04:52:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:54:19 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily math news plus a daily explainer, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/math.png"/>
@@ -14,6 +14,26 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Nov 29 · Math news</title>
+      <guid isPermaLink="false">math/2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 06:30:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/math/2026-11-29/</link>
+      <description><![CDATA[Here are today's clippings, offering a glimpse into the world of mathematics. While the daily drumbeat of major mathematical breakthroughs is often quiet, we're always on the lookout for developments that reshape our und<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/math/2026-11-29/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/math-2026-11-29.mp3" length="1459758" type="audio/mpeg"/>
+      <itunes:duration>4:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Nov 29 · Explainer: Kullback-Leibler Divergence: Measuring Differences in Beliefs</title>
+      <guid isPermaLink="false">math-explained/2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-11-29/</link>
+      <description><![CDATA[Imagine you are a software engineer working on a machine learning project. You've trained two different models to predict customer churn. Both models output a probability distribution over whether a customer will leave o<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-11-29/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/math-explained-2026-11-29.mp3" length="6116104" type="audio/mpeg"/>
+      <itunes:duration>16:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nov 28 · Math news</title>
       <guid isPermaLink="false">math/2026-11-28</guid>

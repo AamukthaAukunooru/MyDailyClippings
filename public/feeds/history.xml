@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/history.xml" rel="self" type="application/rss+xml"/>
     <description>One history topic explained every day, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 04:52:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:54:19 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One history topic explained every day, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/history.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Nov 29 · Explainer: The Invention of the Alphabet: Engineering Universal Literacy</title>
+      <guid isPermaLink="false">history/2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-11-29/</link>
+      <description><![CDATA[Imagine a world where only a select few could read or write. A world where mastering the written word was a lifetime's endeavor, requiring years of dedicated study, much like becoming an expert in a highly specialized, c<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-11-29/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/history-2026-11-29.mp3" length="4606055" type="audio/mpeg"/>
+      <itunes:duration>12:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nov 28 · Explainer: Panini's Astadhyayi: Engineering Language and Algorithms</title>
       <guid isPermaLink="false">history/2026-11-28</guid>

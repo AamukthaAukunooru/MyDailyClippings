@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/lld.xml" rel="self" type="application/rss+xml"/>
     <description>SOLID, the classic design patterns in C#, then low-level design mock interviews: parking lot, lift, BookMyShow and more.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 04:52:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:54:19 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>SOLID, the classic design patterns in C#, then low-level design mock interviews: parking lot, lift, BookMyShow and more.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/lld.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Nov 29 · Explainer: Iterator Pattern: Traversing Collections with IEnumerable and Yield</title>
+      <guid isPermaLink="false">lld/2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-11-29/</link>
+      <description><![CDATA[Have you ever needed to process a sequence of items, one by one, without caring how those items are actually stored or generated? Perhaps you're sending out daily appointment reminders for a busy salon, or generating a r<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-11-29/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/lld-2026-11-29.mp3" length="4472021" type="audio/mpeg"/>
+      <itunes:duration>12:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nov 28 · Explainer: Chain of Responsibility pattern for flexible request handling</title>
       <guid isPermaLink="false">lld/2026-11-28</guid>
