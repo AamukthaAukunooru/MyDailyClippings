@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/math.xml" rel="self" type="application/rss+xml"/>
     <description>Daily math news plus a daily explainer, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:54:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:28:54 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily math news plus a daily explainer, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/math.png"/>
@@ -14,6 +14,26 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Nov 30 · Math news</title>
+      <guid isPermaLink="false">math/2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/math/2026-11-30/</link>
+      <description><![CDATA[The world of mathematics is currently experiencing a seismic shift, largely driven by the accelerating capabilities of artificial intelligence. In the past few days, we've seen further developments in the monumental task<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/math/2026-11-30/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/math-2026-11-30.mp3" length="2111577" type="audio/mpeg"/>
+      <itunes:duration>5:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Nov 30 · Explainer: Non-Euclidean Geometry: Bending the Rules of Space</title>
+      <guid isPermaLink="false">math-explained/2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-11-30/</link>
+      <description><![CDATA[Imagine you're driving on a perfectly straight highway. You see another car driving parallel to you, in the lane next to yours. In your mind, those two cars, those two lines, will never meet. They'll just continue side-b<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-11-30/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/math-explained-2026-11-30.mp3" length="4467230" type="audio/mpeg"/>
+      <itunes:duration>12:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nov 29 · Math news</title>
       <guid isPermaLink="false">math/2026-11-29</guid>

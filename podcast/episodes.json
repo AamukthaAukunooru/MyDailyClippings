@@ -1500,6 +1500,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/ai-2026-11-29.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "ai/2026-11-30": {
+   "bytes": 1785115,
+   "date": "2026-11-30",
+   "duration": 297,
+   "guid": "ai/2026-11-30",
+   "hash": "02ac0dd314db5bb6",
+   "kind": "news",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/ai/2026-11-30/",
+   "published": "2026-11-30T06:30:00+05:30",
+   "show": "ai",
+   "summary": "The AI landscape continues its rapid evolution, with significant developments spanning fundamental research, regulatory scrutiny, and the expanding practical applications of large language models. This past week saw a ma",
+   "title": "Nov 30 · AI and Technology news",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/ai-2026-11-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy-explained/2026-10-19": {
    "bytes": 5011226,
    "date": "2026-10-19",
@@ -2128,6 +2143,21 @@
    "summary": "Imagine you're floating in the vast, silent vacuum of space, far from any planet or star. You want to move from point A to point B, but there's nothing to push against. No air, no ground, no current. How do you do it? Th",
    "title": "Nov 29 · Explainer: Spacecraft Propulsion: How We Get Around the Cosmos",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/astronomy-explained-2026-11-29.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "astronomy-explained/2026-11-30": {
+   "bytes": 4368354,
+   "date": "2026-11-30",
+   "duration": 727,
+   "guid": "astronomy-explained/2026-11-30",
+   "hash": "ad05522fd3945e8b",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-11-30/",
+   "published": "2026-11-30T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Imagine a moon, a solid, spherical world, orbiting its planet. What happens if this moon gets too close? Does it simply crash into the planet, creating a spectacular impact? Or does it get caught in a stable, very low or",
+   "title": "Nov 30 · Explainer: The Roche Limit: Cosmic Shredding and Ring Formation",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/astronomy-explained-2026-11-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "astronomy/2026-08-18": {
@@ -3615,6 +3645,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/astronomy-2026-11-29.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy/2026-11-30": {
+   "bytes": 2144163,
+   "date": "2026-11-30",
+   "duration": 357,
+   "guid": "astronomy/2026-11-30",
+   "hash": "230fc3e548e4922b",
+   "kind": "news",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy/2026-11-30/",
+   "published": "2026-11-30T06:30:00+05:30",
+   "show": "astronomy",
+   "summary": "What a truly astounding few days it has been in the cosmos, offering us glimpses into both the universe's earliest moments and the intricate dance of our own solar system. From colossal black holes shaping the fabric of",
+   "title": "Nov 30 · Astronomy news",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/astronomy-2026-11-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "dsa-patterns/2026-11-03": {
    "bytes": 5537207,
    "date": "2026-11-03",
@@ -4020,6 +4065,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/dsa-patterns-2026-11-29.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "dsa-patterns/2026-11-30": {
+   "bytes": 5692719,
+   "date": "2026-11-30",
+   "duration": 948,
+   "guid": "dsa-patterns/2026-11-30",
+   "hash": "f27913d4e96f87f4",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-11-30/",
+   "published": "2026-11-30T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Imagine you're walking down a path, following a trail of breadcrumbs. Each breadcrumb points to the next one, leading you forward. Now, what if you suddenly needed to walk *backwards* along that exact same path, but the",
+   "title": "Nov 30 · Explainer: Reverse Linked List",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/dsa-patterns-2026-11-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "eng-blogs/2026-11-22": {
    "bytes": 3748358,
    "date": "2026-11-22",
@@ -4138,6 +4198,21 @@
    "summary": "Here's your daily audio digest for My Daily Clippings. Today, we're hearing from Spotify, Grab Engineering, Microsoft, and Cloudflare.",
    "title": "Nov 29 · Engineering Blogs news",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/eng-blogs-2026-11-29.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "eng-blogs/2026-11-30": {
+   "bytes": 898487,
+   "date": "2026-11-30",
+   "duration": 149,
+   "guid": "eng-blogs/2026-11-30",
+   "hash": "b83b3f658b76891d",
+   "kind": "news",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/eng-blogs/2026-11-30/",
+   "published": "2026-11-30T06:30:00+05:30",
+   "show": "eng-blogs",
+   "summary": "Here's today's episode, covering recent incidents at Delta Airlines and OKX Europe.",
+   "title": "Nov 30 · Engineering Blogs news",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/eng-blogs-2026-11-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "geopolitics/2026-08-18": {
@@ -5565,6 +5640,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/geopolitics-2026-11-29.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "geopolitics/2026-11-30": {
+   "bytes": 1895663,
+   "date": "2026-11-30",
+   "duration": 315,
+   "guid": "geopolitics/2026-11-30",
+   "hash": "01f5e1d227da3fa2",
+   "kind": "news",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/geopolitics/2026-11-30/",
+   "published": "2026-11-30T06:30:00+05:30",
+   "show": "geopolitics",
+   "summary": "Today's geopolitical landscape features significant diplomatic movements in East Asia, a notable shift in European politics, and ongoing tensions in the Middle East. **North Korea's Kim Jong Un** is set to visit **China*",
+   "title": "Nov 30 · Geopolitics news",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/geopolitics-2026-11-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "headlines/2026-11-03": {
    "bytes": 1175798,
    "date": "2026-11-03",
@@ -5968,6 +6058,21 @@
    "summary": "Good morning, and welcome to My Daily Clippings on Sunday, November twenty-ninth, two thousand twenty-six.",
    "title": "Nov 29 · Headlines",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/headlines-2026-11-29.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "headlines/2026-11-30": {
+   "bytes": 1261420,
+   "date": "2026-11-30",
+   "duration": 210,
+   "guid": "headlines/2026-11-30",
+   "hash": "0411c8efbda28bbe",
+   "kind": "briefing",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/headlines/2026-11-30/",
+   "published": "2026-11-30T06:40:00+05:30",
+   "show": "headlines",
+   "summary": "Good morning, and welcome to My Daily Clippings on Monday, November 30th, 2026.",
+   "title": "Nov 30 · Headlines",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/headlines-2026-11-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "history/2026-10-19": {
@@ -6600,6 +6705,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/history-2026-11-29.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-11-30": {
+   "bytes": 5290581,
+   "date": "2026-11-30",
+   "duration": 881,
+   "guid": "history/2026-11-30",
+   "hash": "63cce0e3e714674d",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-11-30/",
+   "published": "2026-11-30T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine a globalized world, thriving with sophisticated trade, advanced cities, and powerful empires. Then, within the span of just a few decades, almost all of it crumbles. Cities burn, trade routes vanish, and entire c",
+   "title": "Nov 30 · Explainer: The Bronze Age Collapse: A World System Failure",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/history-2026-11-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -6988,6 +7108,21 @@
    "summary": "Have you ever needed to process a sequence of items, one by one, without caring how those items are actually stored or generated? Perhaps you're sending out daily appointment reminders for a busy salon, or generating a r",
    "title": "Nov 29 · Explainer: Iterator Pattern: Traversing Collections with IEnumerable and Yield",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/lld-2026-11-29.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "lld/2026-11-30": {
+   "bytes": 5306172,
+   "date": "2026-11-30",
+   "duration": 883,
+   "guid": "lld/2026-11-30",
+   "hash": "87a19e9808a4f2f8",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-11-30/",
+   "published": "2026-11-30T06:20:00+05:30",
+   "show": "lld",
+   "summary": "Imagine a bustling salon and spa, a place where appointments are made, services are rendered, and payments are processed. Now, picture the software system that manages all this. When a client books a new appointment, sev",
+   "title": "Nov 30 · Explainer: Mediator Pattern and MediatR: Taming Complex Interactions",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/lld-2026-11-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math-explained/2026-10-19": {
@@ -7620,6 +7755,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/math-explained-2026-11-29.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "math-explained/2026-11-30": {
+   "bytes": 4467230,
+   "date": "2026-11-30",
+   "duration": 744,
+   "guid": "math-explained/2026-11-30",
+   "hash": "bd67d0530225963d",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-11-30/",
+   "published": "2026-11-30T06:20:00+05:30",
+   "show": "math",
+   "summary": "Imagine you're driving on a perfectly straight highway. You see another car driving parallel to you, in the lane next to yours. In your mind, those two cars, those two lines, will never meet. They'll just continue side-b",
+   "title": "Nov 30 · Explainer: Non-Euclidean Geometry: Bending the Rules of Space",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/math-explained-2026-11-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "math/2026-10-19": {
    "bytes": 1645271,
    "date": "2026-10-19",
@@ -8248,6 +8398,21 @@
    "summary": "Here are today's clippings, offering a glimpse into the world of mathematics. While the daily drumbeat of major mathematical breakthroughs is often quiet, we're always on the lookout for developments that reshape our und",
    "title": "Nov 29 · Math news",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/math-2026-11-29.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math/2026-11-30": {
+   "bytes": 2111577,
+   "date": "2026-11-30",
+   "duration": 351,
+   "guid": "math/2026-11-30",
+   "hash": "08ea2cfe749390e1",
+   "kind": "news",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math/2026-11-30/",
+   "published": "2026-11-30T06:30:00+05:30",
+   "show": "math",
+   "summary": "The world of mathematics is currently experiencing a seismic shift, largely driven by the accelerating capabilities of artificial intelligence. In the past few days, we've seen further developments in the monumental task",
+   "title": "Nov 30 · Math news",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/math-2026-11-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience-explained/2026-10-19": {
@@ -8880,6 +9045,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/neuroscience-explained-2026-11-29.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "neuroscience-explained/2026-11-30": {
+   "bytes": 4136421,
+   "date": "2026-11-30",
+   "duration": 689,
+   "guid": "neuroscience-explained/2026-11-30",
+   "hash": "28da59b4e8f014df",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-11-30/",
+   "published": "2026-11-30T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Have you ever found yourself tapping your foot perfectly in sync with a song, or perhaps caught a ball thrown at you with uncanny precision? Or maybe you've experienced the peculiar phenomenon where a minute spent waitin",
+   "title": "Nov 30 · Explainer: How Your Brain Keeps Time (Short Intervals)",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/neuroscience-explained-2026-11-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "neuroscience/2026-10-19": {
    "bytes": 1607089,
    "date": "2026-10-19",
@@ -9508,6 +9688,21 @@
    "summary": "Here are today's clippings, focusing on the latest in neuroscience. We're seeing some interesting developments this week, from new insights into the brain's waste clearance systems to advancements in understanding neurol",
    "title": "Nov 29 · Neuroscience news",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/neuroscience-2026-11-29.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience/2026-11-30": {
+   "bytes": 2054079,
+   "date": "2026-11-30",
+   "duration": 342,
+   "guid": "neuroscience/2026-11-30",
+   "hash": "c7b7c8564b5e0e93",
+   "kind": "news",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience/2026-11-30/",
+   "published": "2026-11-30T06:30:00+05:30",
+   "show": "neuroscience",
+   "summary": "Here are today's clippings, hot off the press, covering some intriguing developments in our understanding of the brain. We're looking at new insights into how our brains process sensory information, a potential biomarker",
+   "title": "Nov 30 · Neuroscience news",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/neuroscience-2026-11-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "physics/2026-08-18": {
@@ -11040,6 +11235,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/physics-2026-11-29.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "physics/2026-11-30": {
+   "bytes": 2087222,
+   "date": "2026-11-30",
+   "duration": 347,
+   "guid": "physics/2026-11-30",
+   "hash": "03c6ddd476d8496b",
+   "kind": "news",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/physics/2026-11-30/",
+   "published": "2026-11-30T06:30:00+05:30",
+   "show": "physics",
+   "summary": "Welcome to \"My Daily Clippings,\" your regular dive into the most compelling breakthroughs from the world of physics. Today, we're looking at some truly exciting developments that span the quantum realm to the cosmic scal",
+   "title": "Nov 30 · Physics news",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/physics-2026-11-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "questions/2026-10-19-why-sky-is-blue": {
    "bytes": 1730768,
    "date": "2026-10-19",
@@ -11458,6 +11668,21 @@
    "summary": "4.  Handle misspellings and provide search suggestions or auto-completion.",
    "title": "Nov 29 · Interview: Design Google Search",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/system-design-interviews-2026-11-29.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
+  "system-design-interviews/2026-11-30": {
+   "bytes": 7665926,
+   "date": "2026-11-30",
+   "duration": 1276,
+   "guid": "system-design-interviews/2026-11-30",
+   "hash": "6bb891436c1797e6",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-11-30/",
+   "published": "2026-11-30T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "For requests per second, with one hundred million daily active users, let's assume each user performs, on average, ten requests per day. That's one billion requests per day. Dividing that by eighty-six thousand four hund",
+   "title": "Nov 30 · Interview: Design an E-commerce Store",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/system-design-interviews-2026-11-30.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
   "system-design/2026-10-19": {
@@ -12088,6 +12313,21 @@
    "summary": "Imagine you're trying to call a popular restaurant to make a reservation. You dial, it rings busy. What do you do? Most likely, you'd hang up and try again. But if it's still busy, you wouldn't call back *immediately* a",
    "title": "Nov 29 · Explainer: Retries, exponential backoff, and jitter for robust systems",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/system-design-2026-11-29.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-11-30": {
+   "bytes": 5923101,
+   "date": "2026-11-30",
+   "duration": 986,
+   "guid": "system-design/2026-11-30",
+   "hash": "0eaee97dd6f97431",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-11-30/",
+   "published": "2026-11-30T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine a massive ocean liner, a truly colossal ship designed to withstand the harshest storms. Now, picture a small leak, perhaps a minor hull breach. If that leak were to flood just one compartment, the ship would like",
+   "title": "Nov 30 · Explainer: Bulkhead Pattern: Isolating Failure in Distributed Systems",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/system-design-2026-11-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {

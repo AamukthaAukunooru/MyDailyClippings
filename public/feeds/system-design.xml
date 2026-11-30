@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/system-design.xml" rel="self" type="application/rss+xml"/>
     <description>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:54:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:28:54 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/system-design.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Nov 30 · Explainer: Bulkhead Pattern: Isolating Failure in Distributed Systems</title>
+      <guid isPermaLink="false">system-design/2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-11-30/</link>
+      <description><![CDATA[Imagine a massive ocean liner, a truly colossal ship designed to withstand the harshest storms. Now, picture a small leak, perhaps a minor hull breach. If that leak were to flood just one compartment, the ship would like<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-11-30/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/system-design-2026-11-30.mp3" length="5923101" type="audio/mpeg"/>
+      <itunes:duration>16:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nov 29 · Explainer: Retries, exponential backoff, and jitter for robust systems</title>
       <guid isPermaLink="false">system-design/2026-11-29</guid>

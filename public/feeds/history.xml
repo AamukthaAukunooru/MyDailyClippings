@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/history.xml" rel="self" type="application/rss+xml"/>
     <description>One history topic explained every day, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:54:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:28:54 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One history topic explained every day, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/history.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Nov 30 · Explainer: The Bronze Age Collapse: A World System Failure</title>
+      <guid isPermaLink="false">history/2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-11-30/</link>
+      <description><![CDATA[Imagine a globalized world, thriving with sophisticated trade, advanced cities, and powerful empires. Then, within the span of just a few decades, almost all of it crumbles. Cities burn, trade routes vanish, and entire c<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-11-30/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/history-2026-11-30.mp3" length="5290581" type="audio/mpeg"/>
+      <itunes:duration>14:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nov 29 · Explainer: The Invention of the Alphabet: Engineering Universal Literacy</title>
       <guid isPermaLink="false">history/2026-11-29</guid>

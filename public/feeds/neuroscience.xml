@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/neuroscience.xml" rel="self" type="application/rss+xml"/>
     <description>Daily neuroscience news plus a daily explainer, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:54:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:28:54 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily neuroscience news plus a daily explainer, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/neuroscience.png"/>
@@ -14,6 +14,26 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Nov 30 · Neuroscience news</title>
+      <guid isPermaLink="false">neuroscience/2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience/2026-11-30/</link>
+      <description><![CDATA[Here are today's clippings, hot off the press, covering some intriguing developments in our understanding of the brain. We're looking at new insights into how our brains process sensory information, a potential biomarker<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience/2026-11-30/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/neuroscience-2026-11-30.mp3" length="2054079" type="audio/mpeg"/>
+      <itunes:duration>5:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Nov 30 · Explainer: How Your Brain Keeps Time (Short Intervals)</title>
+      <guid isPermaLink="false">neuroscience-explained/2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-11-30/</link>
+      <description><![CDATA[Have you ever found yourself tapping your foot perfectly in sync with a song, or perhaps caught a ball thrown at you with uncanny precision? Or maybe you've experienced the peculiar phenomenon where a minute spent waitin<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-11-30/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/neuroscience-explained-2026-11-30.mp3" length="4136421" type="audio/mpeg"/>
+      <itunes:duration>11:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nov 29 · Neuroscience news</title>
       <guid isPermaLink="false">neuroscience/2026-11-29</guid>

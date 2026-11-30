@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/eng-blogs.xml" rel="self" type="application/rss+xml"/>
     <description>New posts from company engineering blogs (Netflix, Meta, Cloudflare, Google, Microsoft, Flipkart, Swiggy, Razorpay and more) and every public outage postmortem, explained. Only on days something new is published.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:54:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:28:54 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>New posts from company engineering blogs (Netflix, Meta, Cloudflare, Google, Microsoft, Flipkart, Swiggy, Razorpay and more) and every public outage postmortem, explained. Only on days something new is published.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/eng-blogs.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Nov 30 · Engineering Blogs news</title>
+      <guid isPermaLink="false">eng-blogs/2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/eng-blogs/2026-11-30/</link>
+      <description><![CDATA[Here's today's episode, covering recent incidents at Delta Airlines and OKX Europe.<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/eng-blogs/2026-11-30/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/eng-blogs-2026-11-30.mp3" length="898487" type="audio/mpeg"/>
+      <itunes:duration>2:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nov 29 · Engineering Blogs news</title>
       <guid isPermaLink="false">eng-blogs/2026-11-29</guid>
