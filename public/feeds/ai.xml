@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/ai.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI and technology news from My Daily Clippings, read aloud.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 04:28:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:42:59 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily AI and technology news from My Daily Clippings, read aloud.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/ai.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 1 · AI and Technology news</title>
+      <guid isPermaLink="false">ai/2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 06:30:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/ai/2026-12-01/</link>
+      <description><![CDATA[Here are today's clippings, offering a sharp look at the latest in AI and machine learning. The past 48 hours have been dominated by critical discussions around AI safety and governance, exemplified by a major player's s<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/ai/2026-12-01/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/ai-2026-12-01.mp3" length="1799960" type="audio/mpeg"/>
+      <itunes:duration>4:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nov 30 · AI and Technology news</title>
       <guid isPermaLink="false">ai/2026-11-30</guid>

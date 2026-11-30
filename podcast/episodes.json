@@ -1515,6 +1515,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/ai-2026-11-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "ai/2026-12-01": {
+   "bytes": 1799960,
+   "date": "2026-12-01",
+   "duration": 299,
+   "guid": "ai/2026-12-01",
+   "hash": "138b9a603a45f3f1",
+   "kind": "news",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/ai/2026-12-01/",
+   "published": "2026-12-01T06:30:00+05:30",
+   "show": "ai",
+   "summary": "Here are today's clippings, offering a sharp look at the latest in AI and machine learning. The past 48 hours have been dominated by critical discussions around AI safety and governance, exemplified by a major player's s",
+   "title": "Dec 1 · AI and Technology news",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/ai-2026-12-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy-explained/2026-10-19": {
    "bytes": 5011226,
    "date": "2026-10-19",
@@ -2158,6 +2173,21 @@
    "summary": "Imagine a moon, a solid, spherical world, orbiting its planet. What happens if this moon gets too close? Does it simply crash into the planet, creating a spectacular impact? Or does it get caught in a stable, very low or",
    "title": "Nov 30 · Explainer: The Roche Limit: Cosmic Shredding and Ring Formation",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/astronomy-explained-2026-11-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "astronomy-explained/2026-12-01": {
+   "bytes": 4868821,
+   "date": "2026-12-01",
+   "duration": 810,
+   "guid": "astronomy-explained/2026-12-01",
+   "hash": "3339bce5b1e998e7",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-01/",
+   "published": "2026-12-01T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "How do we truly know what's happening deep inside the Sun? We can see its surface, feel its warmth, and study the light it emits, but its fiery core, where all its energy is generated, is hidden beneath layers of plasma.",
+   "title": "Dec 1 · Explainer: The Solar Neutrino Problem: A Cosmic Detective Story",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-01.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "astronomy/2026-08-18": {
@@ -3660,6 +3690,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/astronomy-2026-11-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy/2026-12-01": {
+   "bytes": 1941352,
+   "date": "2026-12-01",
+   "duration": 323,
+   "guid": "astronomy/2026-12-01",
+   "hash": "5dc00cf5e94925b4",
+   "kind": "news",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy/2026-12-01/",
+   "published": "2026-12-01T06:30:00+05:30",
+   "show": "astronomy",
+   "summary": "Good morning, fellow sky-gazers! Today, we're diving into some of the universe's most profound mysteries and exciting advancements. From the elusive hunt for **dark matter** that shapes the cosmos, to the tantalizing pos",
+   "title": "Dec 1 · Astronomy news",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-2026-12-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "dsa-patterns/2026-11-03": {
    "bytes": 5537207,
    "date": "2026-11-03",
@@ -4080,6 +4125,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/dsa-patterns-2026-11-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "dsa-patterns/2026-12-01": {
+   "bytes": 3846253,
+   "date": "2026-12-01",
+   "duration": 640,
+   "guid": "dsa-patterns/2026-12-01",
+   "hash": "8614233db82cbb86",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-01/",
+   "published": "2026-12-01T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Imagine you're organizing a big event, and you have a list of all the attendees. Before printing badges, you need to make sure no one accidentally signed up twice. Or perhaps you're managing a database of product IDs, an",
+   "title": "Dec 1 · Explainer: Checking for Duplicates with Hash Sets",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "eng-blogs/2026-11-22": {
    "bytes": 3748358,
    "date": "2026-11-22",
@@ -4213,6 +4273,21 @@
    "summary": "Here's today's episode, covering recent incidents at Delta Airlines and OKX Europe.",
    "title": "Nov 30 · Engineering Blogs news",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/eng-blogs-2026-11-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "eng-blogs/2026-12-01": {
+   "bytes": 8515343,
+   "date": "2026-12-01",
+   "duration": 1418,
+   "guid": "eng-blogs/2026-12-01",
+   "hash": "de77cfecd46992a0",
+   "kind": "news",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/eng-blogs/2026-12-01/",
+   "published": "2026-12-01T06:30:00+05:30",
+   "show": "eng-blogs",
+   "summary": "Today, we have significant updates from Microsoft, Datadog, Razorpay, Netflix, and Azure SQL, covering recent outages and deep dives into performance engineering and system design.",
+   "title": "Dec 1 · Engineering Blogs news",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/eng-blogs-2026-12-01.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "geopolitics/2026-08-18": {
@@ -5655,6 +5730,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/geopolitics-2026-11-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "geopolitics/2026-12-01": {
+   "bytes": 1750942,
+   "date": "2026-12-01",
+   "duration": 291,
+   "guid": "geopolitics/2026-12-01",
+   "hash": "c7ab4586ed503fdd",
+   "kind": "news",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/geopolitics/2026-12-01/",
+   "published": "2026-12-01T06:30:00+05:30",
+   "show": "geopolitics",
+   "summary": "Today, December first, 2026, global attention is drawn to significant political shifts in Europe, including a landmark legal decision in **France** and notable electoral outcomes in **Spain** and **Sweden**. Concurrently",
+   "title": "Dec 1 · Geopolitics news",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/geopolitics-2026-12-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "headlines/2026-11-03": {
    "bytes": 1175798,
    "date": "2026-11-03",
@@ -6073,6 +6163,21 @@
    "summary": "Good morning, and welcome to My Daily Clippings on Monday, November 30th, 2026.",
    "title": "Nov 30 · Headlines",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/headlines-2026-11-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "headlines/2026-12-01": {
+   "bytes": 1200591,
+   "date": "2026-12-01",
+   "duration": 200,
+   "guid": "headlines/2026-12-01",
+   "hash": "2c379100b33003ee",
+   "kind": "briefing",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/headlines/2026-12-01/",
+   "published": "2026-12-01T06:40:00+05:30",
+   "show": "headlines",
+   "summary": "Good morning, and welcome to My Daily Clippings on Tuesday, December first, 2026.",
+   "title": "Dec 1 · Headlines",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/headlines-2026-12-01.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "history/2026-10-19": {
@@ -6720,6 +6825,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/history-2026-11-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-01": {
+   "bytes": 5307169,
+   "date": "2026-12-01",
+   "duration": 883,
+   "guid": "history/2026-12-01",
+   "hash": "0f8221d27a15ccea",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-01/",
+   "published": "2026-12-01T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine for a moment you are running a bustling software startup. You have clients, employees, servers, and investors. Money is flowing in and out constantly. Now, imagine trying to keep track of all this without any acc",
+   "title": "Dec 1 · Explainer: Double-Entry Bookkeeping: Engineering Financial Transparency",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -7123,6 +7243,21 @@
    "summary": "Imagine a bustling salon and spa, a place where appointments are made, services are rendered, and payments are processed. Now, picture the software system that manages all this. When a client books a new appointment, sev",
    "title": "Nov 30 · Explainer: Mediator Pattern and MediatR: Taming Complex Interactions",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/lld-2026-11-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "lld/2026-12-01": {
+   "bytes": 4060496,
+   "date": "2026-12-01",
+   "duration": 676,
+   "guid": "lld/2026-12-01",
+   "hash": "cfe6958b2f9f43b3",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-01/",
+   "published": "2026-12-01T06:20:00+05:30",
+   "show": "lld",
+   "summary": "Have you ever been deep into configuring a complex appointment in your salon and spa booking system, perhaps adding multiple services, assigning specific stylists, and adjusting timings, only to realize you've made a mis",
+   "title": "Dec 1 · Explainer: Memento Pattern: Saving and Restoring State Without Breaking Encapsulation",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-01.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math-explained/2026-10-19": {
@@ -7770,6 +7905,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/math-explained-2026-11-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "math-explained/2026-12-01": {
+   "bytes": 4946362,
+   "date": "2026-12-01",
+   "duration": 823,
+   "guid": "math-explained/2026-12-01",
+   "hash": "2f0074fc4bb5b0af",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-01/",
+   "published": "2026-12-01T06:20:00+05:30",
+   "show": "math",
+   "summary": "Imagine you have a secret, a really important one. Maybe it's the password to a super-secure vault, or the answer to a complex puzzle. Now, imagine you need to prove to someone that you know this secret, but without ever",
+   "title": "Dec 1 · Explainer: Zero-Knowledge Proofs: Proving Without Revealing",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "math/2026-10-19": {
    "bytes": 1645271,
    "date": "2026-10-19",
@@ -8413,6 +8563,21 @@
    "summary": "The world of mathematics is currently experiencing a seismic shift, largely driven by the accelerating capabilities of artificial intelligence. In the past few days, we've seen further developments in the monumental task",
    "title": "Nov 30 · Math news",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/math-2026-11-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math/2026-12-01": {
+   "bytes": 2130026,
+   "date": "2026-12-01",
+   "duration": 354,
+   "guid": "math/2026-12-01",
+   "hash": "82c6f2a7b2929386",
+   "kind": "news",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math/2026-12-01/",
+   "published": "2026-12-01T06:30:00+05:30",
+   "show": "math",
+   "summary": "The world of mathematics is currently experiencing a seismic shift, as artificial intelligence systems continue to achieve breakthroughs that were once considered the exclusive domain of human genius. In the past few day",
+   "title": "Dec 1 · Math news",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-2026-12-01.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience-explained/2026-10-19": {
@@ -9060,6 +9225,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/neuroscience-explained-2026-11-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "neuroscience-explained/2026-12-01": {
+   "bytes": 5282231,
+   "date": "2026-12-01",
+   "duration": 879,
+   "guid": "neuroscience-explained/2026-12-01",
+   "hash": "7c574e060ea88453",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-01/",
+   "published": "2026-12-01T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine you're trying to understand how a complex computer program works, but all you can observe are the tiny electrical pulses zipping along its circuits. You see spikes of voltage, waves of activity, and periods of si",
+   "title": "Dec 1 · Explainer: The Neural Code: How Your Brain Represents Information",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "neuroscience/2026-10-19": {
    "bytes": 1607089,
    "date": "2026-10-19",
@@ -9703,6 +9883,21 @@
    "summary": "Here are today's clippings, hot off the press, covering some intriguing developments in our understanding of the brain. We're looking at new insights into how our brains process sensory information, a potential biomarker",
    "title": "Nov 30 · Neuroscience news",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/neuroscience-2026-11-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience/2026-12-01": {
+   "bytes": 1338259,
+   "date": "2026-12-01",
+   "duration": 223,
+   "guid": "neuroscience/2026-12-01",
+   "hash": "2f6f09f0a5f8b506",
+   "kind": "news",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience/2026-12-01/",
+   "published": "2026-12-01T06:30:00+05:30",
+   "show": "neuroscience",
+   "summary": "Here are today's clippings, bringing you the latest in neuroscience. We're looking at some intriguing new findings, from the subtle yet significant sex differences in brain function to earlier indicators of Alzheimer's d",
+   "title": "Dec 1 · Neuroscience news",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-2026-12-01.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "physics/2026-08-18": {
@@ -11250,6 +11445,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/physics-2026-11-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "physics/2026-12-01": {
+   "bytes": 1345312,
+   "date": "2026-12-01",
+   "duration": 224,
+   "guid": "physics/2026-12-01",
+   "hash": "564b32fa2f8c243c",
+   "kind": "news",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/physics/2026-12-01/",
+   "published": "2026-12-01T06:30:00+05:30",
+   "show": "physics",
+   "summary": "Greetings, physics enthusiasts, and welcome to your daily dose of the universe's latest revelations. Today, we're diving into some truly remarkable advancements, from clocking the fastest X-ray pulses ever directly measu",
+   "title": "Dec 1 · Physics news",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/physics-2026-12-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "questions/2026-10-19-why-sky-is-blue": {
    "bytes": 1730768,
    "date": "2026-10-19",
@@ -11683,6 +11893,21 @@
    "summary": "For requests per second, with one hundred million daily active users, let's assume each user performs, on average, ten requests per day. That's one billion requests per day. Dividing that by eighty-six thousand four hund",
    "title": "Nov 30 · Interview: Design an E-commerce Store",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/system-design-interviews-2026-11-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
+  "system-design-interviews/2026-12-01": {
+   "bytes": 10089261,
+   "date": "2026-12-01",
+   "duration": 1680,
+   "guid": "system-design-interviews/2026-12-01",
+   "hash": "58902a8c8c6523e4",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-01/",
+   "published": "2026-12-01T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "1.  **Merchant Management:** Allowing merchants to register, create, and manage their stores.",
+   "title": "Dec 1 · Interview: Design Shopify",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-01.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
   "system-design/2026-10-19": {
@@ -12330,6 +12555,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/system-design-2026-11-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "system-design/2026-12-01": {
+   "bytes": 6744856,
+   "date": "2026-12-01",
+   "duration": 1123,
+   "guid": "system-design/2026-12-01",
+   "hash": "62464947605d573c",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-01/",
+   "published": "2026-12-01T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine you're building a bustling city, but instead of buildings, you have hundreds of independent services: an authentication service, a product catalog, a recommendation engine, a payment gateway, and so on. Now, imag",
+   "title": "Dec 1 · Explainer: Service Discovery and the Service Mesh (Sidecars)",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "watchlist/2026-10-19": {
    "bytes": 305318,
    "date": "2026-10-19",
@@ -12853,6 +13093,21 @@
    "summary": "Today's updates cover November cyclone for the Chennai–Puducherry coast.",
    "title": "Nov 29 · Watchlist news",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-11/watchlist-2026-11-29.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "watchlist/2026-12-01": {
+   "bytes": 370326,
+   "date": "2026-12-01",
+   "duration": 61,
+   "guid": "watchlist/2026-12-01",
+   "hash": "613215ef8762eb55",
+   "kind": "news",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/watchlist/2026-12-01/",
+   "published": "2026-12-01T06:30:00+05:30",
+   "show": "watchlist",
+   "summary": "Today, we have updates on November cyclone for the Chennai–Puducherry coast.",
+   "title": "Dec 1 · Watchlist news",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/watchlist-2026-12-01.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   }
  },

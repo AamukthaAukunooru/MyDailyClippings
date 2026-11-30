@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/history.xml" rel="self" type="application/rss+xml"/>
     <description>One history topic explained every day, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 04:28:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:42:59 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One history topic explained every day, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/history.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 1 · Explainer: Double-Entry Bookkeeping: Engineering Financial Transparency</title>
+      <guid isPermaLink="false">history/2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-01/</link>
+      <description><![CDATA[Imagine for a moment you are running a bustling software startup. You have clients, employees, servers, and investors. Money is flowing in and out constantly. Now, imagine trying to keep track of all this without any acc<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-01/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-01.mp3" length="5307169" type="audio/mpeg"/>
+      <itunes:duration>14:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nov 30 · Explainer: The Bronze Age Collapse: A World System Failure</title>
       <guid isPermaLink="false">history/2026-11-30</guid>

@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/eng-blogs.xml" rel="self" type="application/rss+xml"/>
     <description>New posts from company engineering blogs (Netflix, Meta, Cloudflare, Google, Microsoft, Flipkart, Swiggy, Razorpay and more) and every public outage postmortem, explained. Only on days something new is published.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 04:28:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:42:59 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>New posts from company engineering blogs (Netflix, Meta, Cloudflare, Google, Microsoft, Flipkart, Swiggy, Razorpay and more) and every public outage postmortem, explained. Only on days something new is published.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/eng-blogs.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 1 · Engineering Blogs news</title>
+      <guid isPermaLink="false">eng-blogs/2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 06:30:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/eng-blogs/2026-12-01/</link>
+      <description><![CDATA[Today, we have significant updates from Microsoft, Datadog, Razorpay, Netflix, and Azure SQL, covering recent outages and deep dives into performance engineering and system design.<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/eng-blogs/2026-12-01/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/eng-blogs-2026-12-01.mp3" length="8515343" type="audio/mpeg"/>
+      <itunes:duration>23:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nov 30 · Engineering Blogs news</title>
       <guid isPermaLink="false">eng-blogs/2026-11-30</guid>
