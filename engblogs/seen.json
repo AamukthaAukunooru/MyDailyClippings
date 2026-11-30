@@ -79,7 +79,15 @@
   "https://blog.cloudflare.com/search-for-agents",
   "https://engineering.grab.com/part-2-ads-simulation-blogpost",
   "https://news.google.com/rss/articles/cbmijwfbvv95cuxqnlo2vkxvu1vfbluwzjbjdxlicxvrvnfnaze4bzlhbnfhul9yuw03txzsy19yvzv1b050q3bwcuxyyw0zclnvvfnfq0pebnruqu11ukxmz2zidfpau0vssfvzvwpxzzhmyk5ucktqexvmnexnmxnvrkpmt3zcotjslvhtme9gwuwtqk1rdxhkvq",
-  "https://news.google.com/rss/articles/cbmijwfbvv95cuxnzurpvljssjzbc3hxm1b4tw81b1d1wg9lvurfvddhafd3uwlrv1lbmvvioguzdg1atgvyqm5yme9keelmykjhmtbaq1u5a2tsoujvthpnbk5ma28ynm0zcusyx1fyalzpmglzx0w0wetazkdzrdzwcna3zk9oethfqk50m3nintd1mtjvbmfqzw"
+  "https://news.google.com/rss/articles/cbmijwfbvv95cuxnzurpvljssjzbc3hxm1b4tw81b1d1wg9lvurfvddhafd3uwlrv1lbmvvioguzdg1atgvyqm5yme9keelmykjhmtbaq1u5a2tsoujvthpnbk5ma28ynm0zcusyx1fyalzpmglzx0w0wetazkdzrdzwcna3zk9oethfqk50m3nintd1mtjvbmfqzw",
+  "https://news.google.com/rss/articles/cbmiqafbvv95cuxobkxmwvy2qw1icms5cy1ttvozr0rubevmugxebkhxdxdosk1yqkrxuvjyb25qqnpur1bsrk5erjlcdvixvc1pskxysxr3vwfgvffbslzvtmrum2dwsdjqs211cfdntu9rwdiyd0fyzwdvuenzmjvqzvnnskhwu3o5rkfldhzfyud1oeduvmrvulixcdlicflrmmfpr1nfrtrecvzmnffsmzc",
+  "https://news.google.com/rss/articles/cbmiigfbvv95cuxoc3ntzg4zsvrjndferuhteemwqnjfb3iwahnxrfhyrujvx1g3bzvpoelutzd1dkllsu5ot3lkr2pvdjnycxjdwwxdu1rwtwxktknqq1pty3k2qzryvhzgt3hntzhvaulev2c1enu2dwjedfhoytrqujc3y2xpmddzauqywjncrjnkvxc",
+  "https://news.google.com/rss/articles/cbmimafbvv95cuxqymd2ylpgzjbmcdlftzlmafnibjfpnm0yztzrzk9ibjj0clh6aed6mdnlt0zxweiyam9brzzimwn5wuxidzlksmtwzlu2zklzekzxvg1hwmjmwfm2t25ux2qynzjoqi1gbzljnmozeuuzxzqtyuzxczf5ef9kzutpmfjxrnrvmhvvb1zkovjvdvkzt3dhdxfsqw",
+  "https://www.datadoghq.com/blog/engineering/distributed-datafusion-metrics-queries",
+  "https://engineering.razorpay.com/inside-razorpays-ad-network-from-offline-campaigns-to-real-time-ad-serving-ad64dcb8599c",
+  "https://devblogs.microsoft.com/azure-sql/your-server-wasnt-slow-it-was-waiting-we-fixed-it-with-this-paper",
+  "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+  "https://www.allthingsdistributed.com/2026/11/the-story-of-14-reinvent-t-shirts.html"
  ],
  "feeds": {}
 }
