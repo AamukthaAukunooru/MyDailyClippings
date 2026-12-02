@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/system-design.xml" rel="self" type="application/rss+xml"/>
     <description>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:42:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:51:25 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/system-design.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 2 · Explainer: Blue-Green and Canary Deployments</title>
+      <guid isPermaLink="false">system-design/2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-02/</link>
+      <description><![CDATA[Picture this, it is a Friday afternoon, and your team is pushing a major database migration and code update to production. You merge the pull request, watch the automated pipeline turn green, and close your laptop to gra<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-02/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-02.mp3" length="4498068" type="audio/mpeg"/>
+      <itunes:duration>12:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 1 · Explainer: Service Discovery and the Service Mesh (Sidecars)</title>
       <guid isPermaLink="false">system-design/2026-12-01</guid>

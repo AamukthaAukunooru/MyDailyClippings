@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/lld.xml" rel="self" type="application/rss+xml"/>
     <description>SOLID, the classic design patterns in C#, then low-level design mock interviews: parking lot, lift, BookMyShow and more.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:42:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:51:25 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>SOLID, the classic design patterns in C#, then low-level design mock interviews: parking lot, lift, BookMyShow and more.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/lld.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 2 · Explainer: The Visitor Pattern in C# and .NET</title>
+      <guid isPermaLink="false">lld/2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-02/</link>
+      <description><![CDATA[Welcome back to LLD Explained, the daily learning series for My Daily Clippings. I am your host, and today we are tackling one of the most misunderstood and fascinating patterns in the Gang of Four catalog: the **Visitor<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-02/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-02.mp3" length="3053754" type="audio/mpeg"/>
+      <itunes:duration>8:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 1 · Explainer: Memento Pattern: Saving and Restoring State Without Breaking Encapsulation</title>
       <guid isPermaLink="false">lld/2026-12-01</guid>

@@ -2190,6 +2190,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-01.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-02": {
+   "bytes": 3348670,
+   "date": "2026-12-02",
+   "duration": 557,
+   "guid": "astronomy-explained/2026-12-02",
+   "hash": "c0facbd7259778c4",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-02/",
+   "published": "2026-12-02T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Welcome back to Astronomy Explained, your daily audio guide to the universe. I am your host, and today we are looking at a topic that blends celestial mechanics, engineering, and cosmic real estate. Imagine you are taske",
+   "title": "Dec 2 · Explainer: Lagrange Points: The Parking Spots of Space",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-02.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4138,6 +4153,21 @@
    "summary": "Imagine you're organizing a big event, and you have a list of all the attendees. Before printing badges, you need to make sure no one accidentally signed up twice. Or perhaps you're managing a database of product IDs, an",
    "title": "Dec 1 · Explainer: Checking for Duplicates with Hash Sets",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-02": {
+   "bytes": 3872048,
+   "date": "2026-12-02",
+   "duration": 644,
+   "guid": "dsa-patterns/2026-12-02",
+   "hash": "f191af538e81b422",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-02/",
+   "published": "2026-12-02T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, your daily audio guide to mastering data structures and algorithms one problem at a time. I am your host, and today we are tackling LeetCode problem number two hundred th",
+   "title": "Dec 2 · Explainer: Palindrome Linked List Explained",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-02.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -6840,6 +6870,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-01.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-02": {
+   "bytes": 3918501,
+   "date": "2026-12-02",
+   "duration": 652,
+   "guid": "history/2026-12-02",
+   "hash": "d4a58bba3498f5b7",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-02/",
+   "published": "2026-12-02T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine walking into a massive distributed system where every node has its own proprietary protocol. Service A expects XML, Service B expects binary, and Service C makes up its own rules on the fly. When a dispute arises",
+   "title": "Dec 2 · Explainer: The Code of Hammurabi: Engineering Legal Scalability in Ancient Mesopotamia",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-02.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -7258,6 +7303,21 @@
    "summary": "Have you ever been deep into configuring a complex appointment in your salon and spa booking system, perhaps adding multiple services, assigning specific stylists, and adjusting timings, only to realize you've made a mis",
    "title": "Dec 1 · Explainer: Memento Pattern: Saving and Restoring State Without Breaking Encapsulation",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "lld/2026-12-02": {
+   "bytes": 3053754,
+   "date": "2026-12-02",
+   "duration": 508,
+   "guid": "lld/2026-12-02",
+   "hash": "f3e0df0327dc052e",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-02/",
+   "published": "2026-12-02T06:20:00+05:30",
+   "show": "lld",
+   "summary": "Welcome back to LLD Explained, the daily learning series for My Daily Clippings. I am your host, and today we are tackling one of the most misunderstood and fascinating patterns in the Gang of Four catalog: the **Visitor",
+   "title": "Dec 2 · Explainer: The Visitor Pattern in C# and .NET",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-02.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math-explained/2026-10-19": {
@@ -7918,6 +7978,21 @@
    "summary": "Imagine you have a secret, a really important one. Maybe it's the password to a super-secure vault, or the answer to a complex puzzle. Now, imagine you need to prove to someone that you know this secret, but without ever",
    "title": "Dec 1 · Explainer: Zero-Knowledge Proofs: Proving Without Revealing",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math-explained/2026-12-02": {
+   "bytes": 3713788,
+   "date": "2026-12-02",
+   "duration": 618,
+   "guid": "math-explained/2026-12-02",
+   "hash": "610e51b954ec9bc3",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-02/",
+   "published": "2026-12-02T06:20:00+05:30",
+   "show": "math",
+   "summary": "Welcome back to Math Explained, your daily drop of mathematical intuition for your commute. I am your host, and today we are looking at a data structure and probabilistic algorithm that sits quietly at the heart of moder",
+   "title": "Dec 2 · Explainer: Bloom Filters: Testing Membership with Tiny Memory",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-02.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math/2026-10-19": {
@@ -9238,6 +9313,21 @@
    "summary": "Imagine you're trying to understand how a complex computer program works, but all you can observe are the tiny electrical pulses zipping along its circuits. You see spikes of voltage, waves of activity, and periods of si",
    "title": "Dec 1 · Explainer: The Neural Code: How Your Brain Represents Information",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-02": {
+   "bytes": 2860596,
+   "date": "2026-12-02",
+   "duration": 476,
+   "guid": "neuroscience-explained/2026-12-02",
+   "hash": "e46ff55d5a4d8479",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-02/",
+   "published": "2026-12-02T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine watching a tightrope walker stumble slightly on a cable high above the ground. Even though you are sitting safely on your couch, your stomach might drop, your hands might tighten into fists, and your muscles migh",
+   "title": "Dec 2 · Explainer: Mirror Neurons: How We Simulate Others",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-02.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -11910,6 +12000,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-01.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-02": {
+   "bytes": 5089770,
+   "date": "2026-12-02",
+   "duration": 847,
+   "guid": "system-design-interviews/2026-12-02",
+   "hash": "9a76065fe9cffaec",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-02/",
+   "published": "2026-12-02T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "Here are the four key terms and patterns to remember from this session:",
+   "title": "Dec 2 · Interview: Design Airbnb",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-02.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -12568,6 +12673,21 @@
    "summary": "Imagine you're building a bustling city, but instead of buildings, you have hundreds of independent services: an authentication service, a product catalog, a recommendation engine, a payment gateway, and so on. Now, imag",
    "title": "Dec 1 · Explainer: Service Discovery and the Service Mesh (Sidecars)",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-02": {
+   "bytes": 4498068,
+   "date": "2026-12-02",
+   "duration": 749,
+   "guid": "system-design/2026-12-02",
+   "hash": "c381632b79f6d7f9",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-02/",
+   "published": "2026-12-02T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Picture this, it is a Friday afternoon, and your team is pushing a major database migration and code update to production. You merge the pull request, watch the automated pipeline turn green, and close your laptop to gra",
+   "title": "Dec 2 · Explainer: Blue-Green and Canary Deployments",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-02.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {
