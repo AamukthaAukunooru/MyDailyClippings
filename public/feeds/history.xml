@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/history.xml" rel="self" type="application/rss+xml"/>
     <description>One history topic explained every day, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:51:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:18:09 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One history topic explained every day, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/history.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 3 · Explainer: The Rosetta Stone: Engineering the Key to Ancient Egypt</title>
+      <guid isPermaLink="false">history/2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-03/</link>
+      <description><![CDATA[Imagine you are an engineer standing in a dusty room in Cairo in the year eighteen hundred and nine. You are holding a slab of dark, fine-grained rock, roughly the size of a low coffee table, covered in three distinct ba<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-03/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-03.mp3" length="3730661" type="audio/mpeg"/>
+      <itunes:duration>10:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 2 · Explainer: The Code of Hammurabi: Engineering Legal Scalability in Ancient Mesopotamia</title>
       <guid isPermaLink="false">history/2026-12-02</guid>

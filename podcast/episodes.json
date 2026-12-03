@@ -2205,6 +2205,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-02.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-03": {
+   "bytes": 3981609,
+   "date": "2026-12-03",
+   "duration": 663,
+   "guid": "astronomy-explained/2026-12-03",
+   "hash": "8004f1bf96ddc707",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-03/",
+   "published": "2026-12-03T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Imagine a city the size of Manhattan compressed into a sphere just twenty kilometers across, packed with more mass than our entire Sun. Now imagine taking that object, spinning it hundreds of times every single second, a",
+   "title": "Dec 3 · Explainer: Magnetars: The Universe's Most Extreme Magnets",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-03.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4168,6 +4183,21 @@
    "summary": "Welcome back to another episode of DSA Explained, your daily audio guide to mastering data structures and algorithms one problem at a time. I am your host, and today we are tackling LeetCode problem number two hundred th",
    "title": "Dec 2 · Explainer: Palindrome Linked List Explained",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-02.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-03": {
+   "bytes": 3772873,
+   "date": "2026-12-03",
+   "duration": 628,
+   "guid": "dsa-patterns/2026-12-03",
+   "hash": "6769e9bdc08b9524",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-03/",
+   "published": "2026-12-03T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, the daily series from My Daily Clippings where we master data structures and algorithms from first principles. I am your host, and today we are tackling a classic intervi",
+   "title": "Dec 3 · Explainer: Meeting Rooms (LeetCode 252)",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-03.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -6885,6 +6915,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-02.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-03": {
+   "bytes": 3730661,
+   "date": "2026-12-03",
+   "duration": 621,
+   "guid": "history/2026-12-03",
+   "hash": "c481db947c52df4e",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-03/",
+   "published": "2026-12-03T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine you are an engineer standing in a dusty room in Cairo in the year eighteen hundred and nine. You are holding a slab of dark, fine-grained rock, roughly the size of a low coffee table, covered in three distinct ba",
+   "title": "Dec 3 · Explainer: The Rosetta Stone: Engineering the Key to Ancient Egypt",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-03.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -7318,6 +7363,21 @@
    "summary": "Welcome back to LLD Explained, the daily learning series for My Daily Clippings. I am your host, and today we are tackling one of the most misunderstood and fascinating patterns in the Gang of Four catalog: the **Visitor",
    "title": "Dec 2 · Explainer: The Visitor Pattern in C# and .NET",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-02.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "lld/2026-12-03": {
+   "bytes": 3282232,
+   "date": "2026-12-03",
+   "duration": 546,
+   "guid": "lld/2026-12-03",
+   "hash": "0c55a9a28465c1aa",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-03/",
+   "published": "2026-12-03T06:20:00+05:30",
+   "show": "lld",
+   "summary": "Welcome back to LLD Explained with My Daily Clippings. I am your host, and today we are tackling two heavy hitters of data access architecture, the **Repository pattern** and the **Unit of Work pattern**. Imagine you are",
+   "title": "Dec 3 · Explainer: Repository and Unit of Work Patterns in .NET",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-03.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math-explained/2026-10-19": {
@@ -7993,6 +8053,21 @@
    "summary": "Welcome back to Math Explained, your daily drop of mathematical intuition for your commute. I am your host, and today we are looking at a data structure and probabilistic algorithm that sits quietly at the heart of moder",
    "title": "Dec 2 · Explainer: Bloom Filters: Testing Membership with Tiny Memory",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-02.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math-explained/2026-12-03": {
+   "bytes": 3367706,
+   "date": "2026-12-03",
+   "duration": 561,
+   "guid": "math-explained/2026-12-03",
+   "hash": "e1097db8bf549d5f",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-03/",
+   "published": "2026-12-03T06:20:00+05:30",
+   "show": "math",
+   "summary": "Welcome back to Math Explained, your daily drop of mathematical intuition for the commute. I am your host, and today we are looking at a concept that shapes almost every logistical decision in the modern world.",
+   "title": "Dec 3 · Explainer: The Simplex Method and Duality: Two Sides of Every Choice",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-03.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math/2026-10-19": {
@@ -9328,6 +9403,21 @@
    "summary": "Imagine watching a tightrope walker stumble slightly on a cable high above the ground. Even though you are sitting safely on your couch, your stomach might drop, your hands might tighten into fists, and your muscles migh",
    "title": "Dec 2 · Explainer: Mirror Neurons: How We Simulate Others",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-02.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-03": {
+   "bytes": 3862850,
+   "date": "2026-12-03",
+   "duration": 643,
+   "guid": "neuroscience-explained/2026-12-03",
+   "hash": "1ce5de34077cf299",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-03/",
+   "published": "2026-12-03T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine sitting at your desk, deep in a complex debugging session, when a shadow suddenly darts across the corner of your vision. Before you even have time to consciously register what the shadow is, your heart is poundi",
+   "title": "Dec 3 · Explainer: The Amygdala: Your Brain's Threat Detector and Alarm System",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-03.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -12015,6 +12105,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-02.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-03": {
+   "bytes": 4245391,
+   "date": "2026-12-03",
+   "duration": 707,
+   "guid": "system-design-interviews/2026-12-03",
+   "hash": "ed1ebe8d3c1c8652",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-03/",
+   "published": "2026-12-03T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "1. Pessimistic locking: acquiring an exclusive database row lock to prevent race conditions during concurrent updates.",
+   "title": "Dec 3 · Interview: Design a Flight Booking System",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-03.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -12688,6 +12793,21 @@
    "summary": "Picture this, it is a Friday afternoon, and your team is pushing a major database migration and code update to production. You merge the pull request, watch the automated pipeline turn green, and close your laptop to gra",
    "title": "Dec 2 · Explainer: Blue-Green and Canary Deployments",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-02.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-03": {
+   "bytes": 3919924,
+   "date": "2026-12-03",
+   "duration": 652,
+   "guid": "system-design/2026-12-03",
+   "hash": "08ab1a8e11446ca7",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-03/",
+   "published": "2026-12-03T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine you are on-call at midnight. A critical checkout service starts throwing five hundred internal server errors, but your CPU graphs look completely normal, your memory usage is flat, and your database has plenty of",
+   "title": "Dec 3 · Explainer: Observability: metrics, logs, traces, SLIs and SLOs",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-03.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {

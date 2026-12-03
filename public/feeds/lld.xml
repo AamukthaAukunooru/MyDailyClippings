@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/lld.xml" rel="self" type="application/rss+xml"/>
     <description>SOLID, the classic design patterns in C#, then low-level design mock interviews: parking lot, lift, BookMyShow and more.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:51:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:18:09 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>SOLID, the classic design patterns in C#, then low-level design mock interviews: parking lot, lift, BookMyShow and more.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/lld.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 3 · Explainer: Repository and Unit of Work Patterns in .NET</title>
+      <guid isPermaLink="false">lld/2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-03/</link>
+      <description><![CDATA[Welcome back to LLD Explained with My Daily Clippings. I am your host, and today we are tackling two heavy hitters of data access architecture, the **Repository pattern** and the **Unit of Work pattern**. Imagine you are<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-03/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-03.mp3" length="3282232" type="audio/mpeg"/>
+      <itunes:duration>9:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 2 · Explainer: The Visitor Pattern in C# and .NET</title>
       <guid isPermaLink="false">lld/2026-12-02</guid>
