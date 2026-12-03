@@ -2220,6 +2220,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-03.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-04": {
+   "bytes": 3395673,
+   "date": "2026-12-04",
+   "duration": 565,
+   "guid": "astronomy-explained/2026-12-04",
+   "hash": "226c46f4c841c85b",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-04/",
+   "published": "2026-12-04T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Welcome back to Astronomy Explained, your daily drop of the cosmos for your commute. I am your host, and today we are looking up at the night sky with a slightly tilted perspective.",
+   "title": "Dec 4 · Explainer: Stellar Aberration: Why the Stars Shift Their Positions",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-04.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4198,6 +4213,21 @@
    "summary": "Welcome back to another episode of DSA Explained, the daily series from My Daily Clippings where we master data structures and algorithms from first principles. I am your host, and today we are tackling a classic intervi",
    "title": "Dec 3 · Explainer: Meeting Rooms (LeetCode 252)",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-03.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-04": {
+   "bytes": 4300031,
+   "date": "2026-12-04",
+   "duration": 716,
+   "guid": "dsa-patterns/2026-12-04",
+   "hash": "1e5b1dc1791cee20",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-04/",
+   "published": "2026-12-04T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, your daily audio guide to mastering data structures and algorithms one concept at a time. I am your host, and today we are tackling a deceptively simple problem that pack",
+   "title": "Dec 4 · Explainer: Counting Bits: Dynamic Programming at the Bit Level",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-04.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -6930,6 +6960,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-03.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-04": {
+   "bytes": 4198138,
+   "date": "2026-12-04",
+   "duration": 699,
+   "guid": "history/2026-12-04",
+   "hash": "7445322af88b5701",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-04/",
+   "published": "2026-12-04T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine walking through a leafy, sun-dappled archaeological park in south Delhi. You stop in front of a slender, dark metal column that rises twenty-three feet into the air. It has stood outdoors, exposed to the blisteri",
+   "title": "Dec 4 · Explainer: The Iron Pillar of Delhi: Ancient India's Rustless Metallurgy Masterclass",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-04.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -7378,6 +7423,21 @@
    "summary": "Welcome back to LLD Explained with My Daily Clippings. I am your host, and today we are tackling two heavy hitters of data access architecture, the **Repository pattern** and the **Unit of Work pattern**. Imagine you are",
    "title": "Dec 3 · Explainer: Repository and Unit of Work Patterns in .NET",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-03.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "lld/2026-12-04": {
+   "bytes": 3938675,
+   "date": "2026-12-04",
+   "duration": 656,
+   "guid": "lld/2026-12-04",
+   "hash": "256949f1b9bbcc18",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-04/",
+   "published": "2026-12-04T06:20:00+05:30",
+   "show": "lld",
+   "summary": "Welcome back to LLD Explained, the daily series for My Daily Clippings where we take software design apart and put it back together, one concept at a time. I am your host, and today we are looking at the big picture, the",
+   "title": "Dec 4 · Explainer: Layered, MVC, Clean, and Hexagonal Architecture in .NET",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-04.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math-explained/2026-10-19": {
@@ -8068,6 +8128,21 @@
    "summary": "Welcome back to Math Explained, your daily drop of mathematical intuition for the commute. I am your host, and today we are looking at a concept that shapes almost every logistical decision in the modern world.",
    "title": "Dec 3 · Explainer: The Simplex Method and Duality: Two Sides of Every Choice",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-03.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math-explained/2026-12-04": {
+   "bytes": 4046180,
+   "date": "2026-12-04",
+   "duration": 673,
+   "guid": "math-explained/2026-12-04",
+   "hash": "62f71f37e8679cb1",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-04/",
+   "published": "2026-12-04T06:20:00+05:30",
+   "show": "math",
+   "summary": "Welcome back to Math Explained, the daily learning series for My Daily Clippings. I am your host, and today we are looking at an idea that fundamentally changed how humans find information.",
+   "title": "Dec 4 · Explainer: PageRank: The Algorithm That Organized the Web",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-04.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math/2026-10-19": {
@@ -9418,6 +9493,21 @@
    "summary": "Imagine sitting at your desk, deep in a complex debugging session, when a shadow suddenly darts across the corner of your vision. Before you even have time to consciously register what the shadow is, your heart is poundi",
    "title": "Dec 3 · Explainer: The Amygdala: Your Brain's Threat Detector and Alarm System",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-03.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-04": {
+   "bytes": 4382624,
+   "date": "2026-12-04",
+   "duration": 730,
+   "guid": "neuroscience-explained/2026-12-04",
+   "hash": "32763e1729915af7",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-04/",
+   "published": "2026-12-04T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine you are looking at a sheet of paper with a gradient of gray shades, transitioning slowly from dark on the left to light on the right. You know scientifically that the transition is smooth. Yet, if you look closel",
+   "title": "Dec 4 · Explainer: Lateral Inhibition: The Brain's Contrast Enhancer",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-04.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -12120,6 +12210,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-03.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-04": {
+   "bytes": 4113065,
+   "date": "2026-12-04",
+   "duration": 685,
+   "guid": "system-design-interviews/2026-12-04",
+   "hash": "d5f464ab869e98fb",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-04/",
+   "published": "2026-12-04T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "The key terms and patterns to remember from this problem are:",
+   "title": "Dec 4 · Interview: Design an Online Code Editor",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-04.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -12808,6 +12913,21 @@
    "summary": "Imagine you are on-call at midnight. A critical checkout service starts throwing five hundred internal server errors, but your CPU graphs look completely normal, your memory usage is flat, and your database has plenty of",
    "title": "Dec 3 · Explainer: Observability: metrics, logs, traces, SLIs and SLOs",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-03.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-04": {
+   "bytes": 3927852,
+   "date": "2026-12-04",
+   "duration": 654,
+   "guid": "system-design/2026-12-04",
+   "hash": "bf063740d3dbde5e",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-04/",
+   "published": "2026-12-04T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Welcome back to System Design Explained. I am your host, and today we are looking at a metric that quietly ruins user experiences across the internet every single day.",
+   "title": "Dec 4 · Explainer: Tail Latency: Why p99 Matters More Than the Average",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-04.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {

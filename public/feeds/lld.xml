@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/lld.xml" rel="self" type="application/rss+xml"/>
     <description>SOLID, the classic design patterns in C#, then low-level design mock interviews: parking lot, lift, BookMyShow and more.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:18:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:37:19 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>SOLID, the classic design patterns in C#, then low-level design mock interviews: parking lot, lift, BookMyShow and more.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/lld.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 4 · Explainer: Layered, MVC, Clean, and Hexagonal Architecture in .NET</title>
+      <guid isPermaLink="false">lld/2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-04/</link>
+      <description><![CDATA[Welcome back to LLD Explained, the daily series for My Daily Clippings where we take software design apart and put it back together, one concept at a time. I am your host, and today we are looking at the big picture, the<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-04/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-04.mp3" length="3938675" type="audio/mpeg"/>
+      <itunes:duration>10:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 3 · Explainer: Repository and Unit of Work Patterns in .NET</title>
       <guid isPermaLink="false">lld/2026-12-03</guid>
