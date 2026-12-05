@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/system-design.xml" rel="self" type="application/rss+xml"/>
     <description>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 22:37:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:47:38 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/system-design.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 5 · Explainer: When Your Entire Redis Cluster Goes Down</title>
+      <guid isPermaLink="false">system-design/2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-05/</link>
+      <description><![CDATA[Imagine it is three in the morning. Your phone starts vibrating off the nightstand. PagerDuty is screaming. You roll out of bed, open your laptop, and look at the dashboards. Every single API request is failing with a fi<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-05/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-05.mp3" length="3879265" type="audio/mpeg"/>
+      <itunes:duration>10:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 4 · Explainer: Tail Latency: Why p99 Matters More Than the Average</title>
       <guid isPermaLink="false">system-design/2026-12-04</guid>

@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/sd-interviews.xml" rel="self" type="application/rss+xml"/>
     <description>A daily mock system design interview for two voices, from URL shortener to YouTube and Uber. Same answer template every time, with every pattern named out loud.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 22:37:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:47:38 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>A daily mock system design interview for two voices, from URL shortener to YouTube and Uber. Same answer template every time, with every pattern named out loud.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/sd-interviews.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 5 · Interview: Design a Payment System</title>
+      <guid isPermaLink="false">system-design-interviews/2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-05/</link>
+      <description><![CDATA[Dec 5 · Interview: Design a Payment System<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-05/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-05.mp3" length="5734104" type="audio/mpeg"/>
+      <itunes:duration>15:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 4 · Interview: Design an Online Code Editor</title>
       <guid isPermaLink="false">system-design-interviews/2026-12-04</guid>
