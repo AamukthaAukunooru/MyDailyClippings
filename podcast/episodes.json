@@ -2250,6 +2250,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-05.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-06": {
+   "bytes": 3743486,
+   "date": "2026-12-06",
+   "duration": 623,
+   "guid": "astronomy-explained/2026-12-06",
+   "hash": "f2702be20e262e76",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-06/",
+   "published": "2026-12-06T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Imagine standing on a moving train and looking out the window at a distant mountain. The mountain seems to creep along the horizon at a snail's pace, while a telephone pole right beside the track flashes past in a blur.",
+   "title": "Dec 6 · Explainer: Stellar Parallax: The Geometry of Cosmic Distance",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-06.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4258,6 +4273,21 @@
    "summary": "Welcome back to another episode of DSA Explained, right here on My Daily Clippings. I am your guide through the fascinating world of data structures and algorithms, and today we are tackling a classic interview favorite,",
    "title": "Dec 5 · Explainer: Diameter of Binary Tree: First Principles and Tree Recursion",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-05.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-06": {
+   "bytes": 3294311,
+   "date": "2026-12-06",
+   "duration": 548,
+   "guid": "dsa-patterns/2026-12-06",
+   "hash": "6ba1a5a47a90c4ac",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-06/",
+   "published": "2026-12-06T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, right here on My Daily Clippings. I am your guide as we break down data structures and algorithms from first principles, one classic problem at a time. Today, we are tack",
+   "title": "Dec 6 · Explainer: Backspace String Compare",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-06.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7020,6 +7050,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-05.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-06": {
+   "bytes": 3943862,
+   "date": "2026-12-06",
+   "duration": 656,
+   "guid": "history/2026-12-06",
+   "hash": "2f057959f3164bcf",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-06/",
+   "published": "2026-12-06T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine you are an architect and a systems designer. Your assignment is to build a massive, thriving metropolis in the middle of a semi-arid, drought-prone, boulder-strewn landscape in southern India. Your city must supp",
+   "title": "Dec 6 · Explainer: The Vijayanagara Empire: Engineering a Resilient South Indian Power",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-06.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -7498,6 +7543,21 @@
    "summary": "Welcome back to LLD Explained, the daily learning series for My Daily Clippings. I am your host, and today we are tackling microservice patterns.",
    "title": "Dec 5 · Explainer: Microservice Patterns for Distributed Systems in .NET",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-05.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "lld/2026-12-06": {
+   "bytes": 3296093,
+   "date": "2026-12-06",
+   "duration": 549,
+   "guid": "lld/2026-12-06",
+   "hash": "55edfef7e61fcd64",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-06/",
+   "published": "2026-12-06T06:20:00+05:30",
+   "show": "lld",
+   "summary": "Picture this scenario at your salon and spa appointment booking platform. Two clients are sitting on their separate mobile phones, looking at the exact same time slot for a premium ninety-minute massage with your top the",
+   "title": "Dec 6 · Explainer: Concurrency in LLD: Locks, Thread Safety, and Race Conditions in C#",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-06.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math-explained/2026-10-19": {
@@ -8218,6 +8278,21 @@
    "summary": "Welcome back to Math Explained, your daily drop of mathematical intuition for your commute. I am your host, and today we are venturing into a piece of cryptography that sounds like science fiction. Imagine you have a sen",
    "title": "Dec 5 · Explainer: Homomorphic Encryption: Computing on Ciphertext Without Decrypting It",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-05.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math-explained/2026-12-06": {
+   "bytes": 4632279,
+   "date": "2026-12-06",
+   "duration": 771,
+   "guid": "math-explained/2026-12-06",
+   "hash": "208a63a7cf8d0e3e",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-06/",
+   "published": "2026-12-06T06:20:00+05:30",
+   "show": "math",
+   "summary": "Imagine you are running a software infrastructure team. You have two products to host, a high-performance database and a real-time streaming engine. Each product consumes memory and network bandwidth in different proport",
+   "title": "Dec 6 · Explainer: The Simplex Method: Navigating High-Dimensional Choices",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-06.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math/2026-10-19": {
@@ -9598,6 +9673,21 @@
    "summary": "Have you ever tried to feel a tiny splinter on your palm using the back of your hand, only to find you cannot locate it until you use your fingertips? Or have you noticed how intensely sensitive your lips are to a hot cu",
    "title": "Dec 5 · Explainer: The Somatosensory Cortex: Your Brain's Full-Body Touch Screen",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-05.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-06": {
+   "bytes": 4240098,
+   "date": "2026-12-06",
+   "duration": 706,
+   "guid": "neuroscience-explained/2026-12-06",
+   "hash": "7b4649b7ce504216",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-06/",
+   "published": "2026-12-06T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine you are fast asleep in a quiet room, exhausted after a long week. A freight train rumbles past your window, or a siren wails outside, and your brain ignores it completely, keeping you deep in slumber. But the mom",
+   "title": "Dec 6 · Explainer: The Reticular Activating System: Your Brain's Master Volume and Wakefulness Engine",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-06.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -12330,6 +12420,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-05.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-06": {
+   "bytes": 4033060,
+   "date": "2026-12-06",
+   "duration": 671,
+   "guid": "system-design-interviews/2026-12-06",
+   "hash": "7ee69d726406bb89",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-06/",
+   "published": "2026-12-06T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "Here are the four key terms and patterns to remember from this problem. First, double-entry bookkeeping, ensuring every transaction has an equal debit and credit to maintain global ledger balance. Second, the Saga patter",
+   "title": "Dec 6 · Interview: Design a Digital Wallet",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-06.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -13048,6 +13153,21 @@
    "summary": "Imagine it is three in the morning. Your phone starts vibrating off the nightstand. PagerDuty is screaming. You roll out of bed, open your laptop, and look at the dashboards. Every single API request is failing with a fi",
    "title": "Dec 5 · Explainer: When Your Entire Redis Cluster Goes Down",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-05.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-06": {
+   "bytes": 4789419,
+   "date": "2026-12-06",
+   "duration": 797,
+   "guid": "system-design/2026-12-06",
+   "hash": "3433a43d2f6b8d3c",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-06/",
+   "published": "2026-12-06T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Welcome back to System Design Explained. I am your host, and today we are looking at a classic concurrency nightmare in logistics and food delivery platforms like Swiggy or DoorDash.",
+   "title": "Dec 6 · Explainer: Two Swiggy Agents Accept the Same Order: Preventing Double Assignment",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-06.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {

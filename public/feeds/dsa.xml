@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/dsa.xml" rel="self" type="application/rss+xml"/>
     <description>Grind 169, one LeetCode problem a day, explained by ear: the brute force, the key insight and its pattern, the optimal approach, complexity and follow-ups.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:47:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:13:11 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Grind 169, one LeetCode problem a day, explained by ear: the brute force, the key insight and its pattern, the optimal approach, complexity and follow-ups.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/dsa.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 6 · Explainer: Backspace String Compare</title>
+      <guid isPermaLink="false">dsa-patterns/2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-06/</link>
+      <description><![CDATA[Welcome back to another episode of DSA Explained, right here on My Daily Clippings. I am your guide as we break down data structures and algorithms from first principles, one classic problem at a time. Today, we are tack<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-06/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-06.mp3" length="3294311" type="audio/mpeg"/>
+      <itunes:duration>9:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 5 · Explainer: Diameter of Binary Tree: First Principles and Tree Recursion</title>
       <guid isPermaLink="false">dsa-patterns/2026-12-05</guid>

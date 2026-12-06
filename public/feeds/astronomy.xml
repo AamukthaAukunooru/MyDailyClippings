@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/astronomy.xml" rel="self" type="application/rss+xml"/>
     <description>Daily astronomy news plus a daily explainer, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:47:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:13:11 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily astronomy news plus a daily explainer, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/astronomy.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 6 · Explainer: Stellar Parallax: The Geometry of Cosmic Distance</title>
+      <guid isPermaLink="false">astronomy-explained/2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-06/</link>
+      <description><![CDATA[Imagine standing on a moving train and looking out the window at a distant mountain. The mountain seems to creep along the horizon at a snail's pace, while a telephone pole right beside the track flashes past in a blur.<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-06/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-06.mp3" length="3743486" type="audio/mpeg"/>
+      <itunes:duration>10:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 5 · Explainer: Cosmic Ray Spallation: How the Universe Manufactures Rare Elements</title>
       <guid isPermaLink="false">astronomy-explained/2026-12-05</guid>
