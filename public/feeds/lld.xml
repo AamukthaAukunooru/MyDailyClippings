@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/lld.xml" rel="self" type="application/rss+xml"/>
     <description>SOLID, the classic design patterns in C#, then low-level design mock interviews: parking lot, lift, BookMyShow and more.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 04:13:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:35:01 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>SOLID, the classic design patterns in C#, then low-level design mock interviews: parking lot, lift, BookMyShow and more.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/lld.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 7 · Interview: Design a Parking Lot in C Sharp and dotNET</title>
+      <guid isPermaLink="false">lld/2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-07/</link>
+      <description><![CDATA[Let us dive straight into it. Today we are designing a multi-level parking lot system in C Sharp and dotNET for a high traffic commercial property, with multiple entry and exit gates, different vehicle sizes, and dynamic<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-07/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-07.mp3" length="3995311" type="audio/mpeg"/>
+      <itunes:duration>11:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 6 · Explainer: Concurrency in LLD: Locks, Thread Safety, and Race Conditions in C#</title>
       <guid isPermaLink="false">lld/2026-12-06</guid>

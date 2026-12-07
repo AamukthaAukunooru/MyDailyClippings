@@ -2265,6 +2265,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-06.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-07": {
+   "bytes": 3870487,
+   "date": "2026-12-07",
+   "duration": 644,
+   "guid": "astronomy-explained/2026-12-07",
+   "hash": "c7549710fa37d967",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-07/",
+   "published": "2026-12-07T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Welcome back to Astronomy Explained, your daily briefing on the cosmos for your morning commute. I am your guide, and today we are looking at a clever piece of detective work that bridges the gap between massive data set",
+   "title": "Dec 7 · Explainer: Transit Timing Variations: Catching Unseen Worlds with Math",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-07.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4288,6 +4303,21 @@
    "summary": "Welcome back to another episode of DSA Explained, right here on My Daily Clippings. I am your guide as we break down data structures and algorithms from first principles, one classic problem at a time. Today, we are tack",
    "title": "Dec 6 · Explainer: Backspace String Compare",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-06.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-07": {
+   "bytes": 4482650,
+   "date": "2026-12-07",
+   "duration": 746,
+   "guid": "dsa-patterns/2026-12-07",
+   "hash": "7957d2820391cef6",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-07/",
+   "published": "2026-12-07T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to DSA Explained, your daily audio guide to mastering data structures and algorithms from first principles. I am your host, and today we are tackling a classic interview favourite, the **Middle of the Linked",
+   "title": "Dec 7 · Explainer: Middle of the Linked List (LeetCode 876)",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-07.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7065,6 +7095,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-06.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-07": {
+   "bytes": 4122314,
+   "date": "2026-12-07",
+   "duration": 686,
+   "guid": "history/2026-12-07",
+   "hash": "a1c6426202e661bc",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-07/",
+   "published": "2026-12-07T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine sitting in a quiet room, and someone tells you that within a decade, people will routinely travel across oceans in heavy metal tubes flying thousands of feet in the air. To an engineer, this sounds like a violati",
+   "title": "Dec 7 · Explainer: The Wright Brothers: Engineering Powered Flight from First Principles",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-07.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -7559,6 +7604,21 @@
    "title": "Dec 6 · Explainer: Concurrency in LLD: Locks, Thread Safety, and Race Conditions in C#",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-06.mp3",
    "voice": "en-US-AvaMultilingualNeural"
+  },
+  "lld/2026-12-07": {
+   "bytes": 3995311,
+   "date": "2026-12-07",
+   "duration": 665,
+   "guid": "lld/2026-12-07",
+   "hash": "8906bd3065ad8464",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-07/",
+   "published": "2026-12-07T06:20:00+05:30",
+   "show": "lld",
+   "summary": "Let us dive straight into it. Today we are designing a multi-level parking lot system in C Sharp and dotNET for a high traffic commercial property, with multiple entry and exit gates, different vehicle sizes, and dynamic",
+   "title": "Dec 7 · Interview: Design a Parking Lot in C Sharp and dotNET",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-07.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
   "math-explained/2026-10-19": {
    "bytes": 4494169,
@@ -8293,6 +8353,21 @@
    "summary": "Imagine you are running a software infrastructure team. You have two products to host, a high-performance database and a real-time streaming engine. Each product consumes memory and network bandwidth in different proport",
    "title": "Dec 6 · Explainer: The Simplex Method: Navigating High-Dimensional Choices",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-06.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math-explained/2026-12-07": {
+   "bytes": 3864429,
+   "date": "2026-12-07",
+   "duration": 643,
+   "guid": "math-explained/2026-12-07",
+   "hash": "833bda6fd160ee03",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-07/",
+   "published": "2026-12-07T06:20:00+05:30",
+   "show": "math",
+   "summary": "Imagine you are driving a car on a completely dark, foggy night. You are lost, but your GPS says you are near the bottom of a bowl-shaped valley, and your only goal is to find the absolute lowest point to park safely. Yo",
+   "title": "Dec 7 · Explainer: Convex Optimization: The Hidden Engine of Modern Engineering",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-07.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math/2026-10-19": {
@@ -9688,6 +9763,21 @@
    "summary": "Imagine you are fast asleep in a quiet room, exhausted after a long week. A freight train rumbles past your window, or a siren wails outside, and your brain ignores it completely, keeping you deep in slumber. But the mom",
    "title": "Dec 6 · Explainer: The Reticular Activating System: Your Brain's Master Volume and Wakefulness Engine",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-06.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-07": {
+   "bytes": 3888653,
+   "date": "2026-12-07",
+   "duration": 647,
+   "guid": "neuroscience-explained/2026-12-07",
+   "hash": "e17ba824c0cef2ac",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-07/",
+   "published": "2026-12-07T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine looking at a digital photograph on your computer screen. If you zoom in close enough, you will see that the image is just a grid of individual pixels, and each pixel has a single numerical value representing its",
+   "title": "Dec 7 · Explainer: Receptive Fields: The Building Blocks of Sensory Computation",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-07.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -12435,6 +12525,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-06.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-07": {
+   "bytes": 4349613,
+   "date": "2026-12-07",
+   "duration": 724,
+   "guid": "system-design-interviews/2026-12-07",
+   "hash": "41230d97c760e937",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-07/",
+   "published": "2026-12-07T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "",
+   "title": "Dec 7 · Interview: Design an Ad Server like Amazon Ads",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-07.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -13168,6 +13273,21 @@
    "summary": "Welcome back to System Design Explained. I am your host, and today we are looking at a classic concurrency nightmare in logistics and food delivery platforms like Swiggy or DoorDash.",
    "title": "Dec 6 · Explainer: Two Swiggy Agents Accept the Same Order: Preventing Double Assignment",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-06.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-07": {
+   "bytes": 4097350,
+   "date": "2026-12-07",
+   "duration": 682,
+   "guid": "system-design/2026-12-07",
+   "hash": "acb7f008e09ce665",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-07/",
+   "published": "2026-12-07T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Welcome back to System Design Explained. I am your host, and today we are looking at a feature you have probably used dozens of times without thinking twice about it. When you get into an Uber, your driver often asks you",
+   "title": "Dec 7 · Explainer: Why Uber makes a new OTP every ride",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-07.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {
