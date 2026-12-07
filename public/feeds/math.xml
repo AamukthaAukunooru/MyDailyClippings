@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/math.xml" rel="self" type="application/rss+xml"/>
     <description>Daily math news plus a daily explainer, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:35:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:58:27 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily math news plus a daily explainer, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/math.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 8 · Explainer: The Birthday Paradox: When Intuition Collides with Combinatorics</title>
+      <guid isPermaLink="false">math-explained/2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-08/</link>
+      <description><![CDATA[Welcome back to Math Explained, your daily drop of mathematical intuition for your commute. I am your host, and today we are looking at a classic piece of math that breaks our brains every single time we hear it.<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-08/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-08.mp3" length="3821046" type="audio/mpeg"/>
+      <itunes:duration>10:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 7 · Explainer: Convex Optimization: The Hidden Engine of Modern Engineering</title>
       <guid isPermaLink="false">math-explained/2026-12-07</guid>

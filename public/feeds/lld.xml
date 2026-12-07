@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/lld.xml" rel="self" type="application/rss+xml"/>
     <description>SOLID, the classic design patterns in C#, then low-level design mock interviews: parking lot, lift, BookMyShow and more.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:35:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:58:27 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>SOLID, the classic design patterns in C#, then low-level design mock interviews: parking lot, lift, BookMyShow and more.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/lld.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 8 · Interview: Design an Elevator System in C# and .NET</title>
+      <guid isPermaLink="false">lld/2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-08/</link>
+      <description><![CDATA[We have forty-five minutes. Let us design an elevator system for a commercial building, focusing on multiple elevators, up and down requests, and low-level object-oriented design in C sharp. Take it away.<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-08/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-08.mp3" length="4011164" type="audio/mpeg"/>
+      <itunes:duration>11:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 7 · Interview: Design a Parking Lot in C Sharp and dotNET</title>
       <guid isPermaLink="false">lld/2026-12-07</guid>

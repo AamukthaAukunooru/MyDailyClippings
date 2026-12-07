@@ -2280,6 +2280,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-07.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-08": {
+   "bytes": 2946380,
+   "date": "2026-12-08",
+   "duration": 490,
+   "guid": "astronomy-explained/2026-12-08",
+   "hash": "d672aeb7a7f319c0",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-08/",
+   "published": "2026-12-08T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Welcome back to Astronomy Explained, your daily briefing on the universe for your commute. I am your host, and today we are looking at a technique that sounds like science fiction, but relies on some of the most precise",
+   "title": "Dec 8 · Explainer: Stellar Occultation: Measuring the Invisible with Starlight",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-08.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4318,6 +4333,21 @@
    "summary": "Welcome back to DSA Explained, your daily audio guide to mastering data structures and algorithms from first principles. I am your host, and today we are tackling a classic interview favourite, the **Middle of the Linked",
    "title": "Dec 7 · Explainer: Middle of the Linked List (LeetCode 876)",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-07.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-08": {
+   "bytes": 4170431,
+   "date": "2026-12-08",
+   "duration": 694,
+   "guid": "dsa-patterns/2026-12-08",
+   "hash": "f0f2ac190fc970ef",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-08/",
+   "published": "2026-12-08T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, right here on My Daily Clippings. I am your guide through the wonderful world of data structures and algorithms, designed for your commute. Today, we are looking at a cla",
+   "title": "Dec 8 · Explainer: Palindrome Number (LeetCode 9, Easy)",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-08.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7110,6 +7140,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-07.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-08": {
+   "bytes": 3973120,
+   "date": "2026-12-08",
+   "duration": 661,
+   "guid": "history/2026-12-08",
+   "hash": "829ae7672250236a",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-08/",
+   "published": "2026-12-08T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine standing at the base of a wall of concrete that rises seven hundred and forty feet into the air. That is taller than a fifty story skyscraper. Now imagine that this wall is holding back an artificial lake contain",
+   "title": "Dec 8 · Explainer: The Bhakra Nangal Dam: Engineering Modern India's Water Lifeline",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-08.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -7618,6 +7663,21 @@
    "summary": "Let us dive straight into it. Today we are designing a multi-level parking lot system in C Sharp and dotNET for a high traffic commercial property, with multiple entry and exit gates, different vehicle sizes, and dynamic",
    "title": "Dec 7 · Interview: Design a Parking Lot in C Sharp and dotNET",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-07.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
+  "lld/2026-12-08": {
+   "bytes": 4011164,
+   "date": "2026-12-08",
+   "duration": 668,
+   "guid": "lld/2026-12-08",
+   "hash": "b948825e7e708f5a",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-08/",
+   "published": "2026-12-08T06:20:00+05:30",
+   "show": "lld",
+   "summary": "We have forty-five minutes. Let us design an elevator system for a commercial building, focusing on multiple elevators, up and down requests, and low-level object-oriented design in C sharp. Take it away.",
+   "title": "Dec 8 · Interview: Design an Elevator System in C# and .NET",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-08.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
   "math-explained/2026-10-19": {
@@ -8368,6 +8428,21 @@
    "summary": "Imagine you are driving a car on a completely dark, foggy night. You are lost, but your GPS says you are near the bottom of a bowl-shaped valley, and your only goal is to find the absolute lowest point to park safely. Yo",
    "title": "Dec 7 · Explainer: Convex Optimization: The Hidden Engine of Modern Engineering",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-07.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math-explained/2026-12-08": {
+   "bytes": 3821046,
+   "date": "2026-12-08",
+   "duration": 636,
+   "guid": "math-explained/2026-12-08",
+   "hash": "798cdbc3b7aac618",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-08/",
+   "published": "2026-12-08T06:20:00+05:30",
+   "show": "math",
+   "summary": "Welcome back to Math Explained, your daily drop of mathematical intuition for your commute. I am your host, and today we are looking at a classic piece of math that breaks our brains every single time we hear it.",
+   "title": "Dec 8 · Explainer: The Birthday Paradox: When Intuition Collides with Combinatorics",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-08.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math/2026-10-19": {
@@ -9778,6 +9853,21 @@
    "summary": "Imagine looking at a digital photograph on your computer screen. If you zoom in close enough, you will see that the image is just a grid of individual pixels, and each pixel has a single numerical value representing its",
    "title": "Dec 7 · Explainer: Receptive Fields: The Building Blocks of Sensory Computation",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-07.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-08": {
+   "bytes": 3967361,
+   "date": "2026-12-08",
+   "duration": 660,
+   "guid": "neuroscience-explained/2026-12-08",
+   "hash": "5eecc025d7d08215",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-08/",
+   "published": "2026-12-08T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine a software system running a critical production service. Suddenly, a core database server suffers a catastrophic hardware failure. A massive chunk of the infrastructure goes offline. In traditional computing, if",
+   "title": "Dec 8 · Explainer: Neuroplasticity in Recovery: How the Brain Bypasses Stroke Damage",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-08.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -12540,6 +12630,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-07.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-08": {
+   "bytes": 5426951,
+   "date": "2026-12-08",
+   "duration": 903,
+   "guid": "system-design-interviews/2026-12-08",
+   "hash": "3218cb5658fec4a4",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-08/",
+   "published": "2026-12-08T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "Here are the four key terms and patterns to remember from this problem:",
+   "title": "Dec 8 · Interview: Design a Location-Based Service like Yelp",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-08.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -13288,6 +13393,21 @@
    "summary": "Welcome back to System Design Explained. I am your host, and today we are looking at a feature you have probably used dozens of times without thinking twice about it. When you get into an Uber, your driver often asks you",
    "title": "Dec 7 · Explainer: Why Uber makes a new OTP every ride",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-07.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-08": {
+   "bytes": 3964195,
+   "date": "2026-12-08",
+   "duration": 660,
+   "guid": "system-design/2026-12-08",
+   "hash": "2e0d8107c89ccd7a",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-08/",
+   "published": "2026-12-08T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Welcome back to System Design Explained. I am your host, and today we are looking at a system that processes over thirteen billion transactions every single month. That is more than four hundred million transactions a da",
+   "title": "Dec 8 · Explainer: How UPI Works End to End: Architecture of a Billion-Transaction System",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-08.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {

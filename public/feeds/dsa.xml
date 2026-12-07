@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/dsa.xml" rel="self" type="application/rss+xml"/>
     <description>Grind 169, one LeetCode problem a day, explained by ear: the brute force, the key insight and its pattern, the optimal approach, complexity and follow-ups.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:35:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:58:27 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Grind 169, one LeetCode problem a day, explained by ear: the brute force, the key insight and its pattern, the optimal approach, complexity and follow-ups.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/dsa.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 8 · Explainer: Palindrome Number (LeetCode 9, Easy)</title>
+      <guid isPermaLink="false">dsa-patterns/2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-08/</link>
+      <description><![CDATA[Welcome back to another episode of DSA Explained, right here on My Daily Clippings. I am your guide through the wonderful world of data structures and algorithms, designed for your commute. Today, we are looking at a cla<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-08/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-08.mp3" length="4170431" type="audio/mpeg"/>
+      <itunes:duration>11:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 7 · Explainer: Middle of the Linked List (LeetCode 876)</title>
       <guid isPermaLink="false">dsa-patterns/2026-12-07</guid>
