@@ -2295,6 +2295,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-08.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-09": {
+   "bytes": 3747811,
+   "date": "2026-12-09",
+   "duration": 624,
+   "guid": "astronomy-explained/2026-12-09",
+   "hash": "d04a08c82176052b",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-09/",
+   "published": "2026-12-09T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Imagine a multi-ton boulder tumbling through the cold vacuum of deep space. No engines are firing, no rocket fuel is burning, and no magnetic fields are pushing it. Yet, over millions of years, this rock slowly alters it",
+   "title": "Dec 9 · Explainer: The Yarkovsky Effect: How Sunlight Moves Asteroids",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-09.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4348,6 +4363,21 @@
    "summary": "Welcome back to another episode of DSA Explained, right here on My Daily Clippings. I am your guide through the wonderful world of data structures and algorithms, designed for your commute. Today, we are looking at a cla",
    "title": "Dec 8 · Explainer: Palindrome Number (LeetCode 9, Easy)",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-08.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-09": {
+   "bytes": 4346743,
+   "date": "2026-12-09",
+   "duration": 724,
+   "guid": "dsa-patterns/2026-12-09",
+   "hash": "27c34defcf5b0ea5",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-09/",
+   "published": "2026-12-09T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, your daily audio guide to mastering data structures and algorithms for coding interviews. I am your host, and today we are tackling a classic problem from the Grind 169 l",
+   "title": "Dec 9 · Explainer: Symmetric Tree: Mirroring Binary Trees from First Principles",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-09.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7155,6 +7185,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-08.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-09": {
+   "bytes": 3896854,
+   "date": "2026-12-09",
+   "duration": 649,
+   "guid": "history/2026-12-09",
+   "hash": "5eba372f7a639a58",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-09/",
+   "published": "2026-12-09T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine you are the captain of a massive container ship sitting in the Atlantic Ocean, and your cargo is desperately needed in San Francisco. Your choices are stark. You can steam north and navigate the freezing, treache",
+   "title": "Dec 9 · Explainer: The Panama Canal: Engineering a Continental Divide",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-09.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -7678,6 +7723,21 @@
    "summary": "We have forty-five minutes. Let us design an elevator system for a commercial building, focusing on multiple elevators, up and down requests, and low-level object-oriented design in C sharp. Take it away.",
    "title": "Dec 8 · Interview: Design an Elevator System in C# and .NET",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-08.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
+  "lld/2026-12-09": {
+   "bytes": 3956394,
+   "date": "2026-12-09",
+   "duration": 659,
+   "guid": "lld/2026-12-09",
+   "hash": "c84406ea121e75a7",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-09/",
+   "published": "2026-12-09T06:20:00+05:30",
+   "show": "lld",
+   "summary": "Let us jump straight in. We need an object-oriented design for a modern smart vending machine in C Sharp and .NET. Take it away.",
+   "title": "Dec 9 · Interview: Design a Vending Machine in C Sharp and .NET",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-09.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
   "math-explained/2026-10-19": {
@@ -8443,6 +8503,21 @@
    "summary": "Welcome back to Math Explained, your daily drop of mathematical intuition for your commute. I am your host, and today we are looking at a classic piece of math that breaks our brains every single time we hear it.",
    "title": "Dec 8 · Explainer: The Birthday Paradox: When Intuition Collides with Combinatorics",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-08.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math-explained/2026-12-09": {
+   "bytes": 4549963,
+   "date": "2026-12-09",
+   "duration": 757,
+   "guid": "math-explained/2026-12-09",
+   "hash": "d784c6ea3a86f843",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-09/",
+   "published": "2026-12-09T06:20:00+05:30",
+   "show": "math",
+   "summary": "Imagine you are a lifeguard standing on a hot, sunny beach. Out in the water, exactly fifty meters to your right and thirty meters out, someone is struggling in the waves. You want to save them as fast as possible. Now,",
+   "title": "Dec 9 · Explainer: The Principle of Least Action: Nature is Lazy",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-09.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math/2026-10-19": {
@@ -9868,6 +9943,21 @@
    "summary": "Imagine a software system running a critical production service. Suddenly, a core database server suffers a catastrophic hardware failure. A massive chunk of the infrastructure goes offline. In traditional computing, if",
    "title": "Dec 8 · Explainer: Neuroplasticity in Recovery: How the Brain Bypasses Stroke Damage",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-08.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-09": {
+   "bytes": 3987802,
+   "date": "2026-12-09",
+   "duration": 664,
+   "guid": "neuroscience-explained/2026-12-09",
+   "hash": "73c56697877ff84e",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-09/",
+   "published": "2026-12-09T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine zooming in on a map of your own body, but the scale makes no sense. On this map, your hands are the size of a minivan, your lips and tongue take up half the continent, and your entire back and torso are flattened",
+   "title": "Dec 9 · Explainer: Somatotopy: The Brain's Distortion Map",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-09.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -12645,6 +12735,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-08.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-09": {
+   "bytes": 3993739,
+   "date": "2026-12-09",
+   "duration": 665,
+   "guid": "system-design-interviews/2026-12-09",
+   "hash": "6e3bed893955d24d",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-09/",
+   "published": "2026-12-09T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "",
+   "title": "Dec 9 · Interview: Design Uber: Surge Pricing, APIs, and Database Schema",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-09.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -13408,6 +13513,21 @@
    "summary": "Welcome back to System Design Explained. I am your host, and today we are looking at a system that processes over thirteen billion transactions every single month. That is more than four hundred million transactions a da",
    "title": "Dec 8 · Explainer: How UPI Works End to End: Architecture of a Billion-Transaction System",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-08.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-09": {
+   "bytes": 3451147,
+   "date": "2026-12-09",
+   "duration": 574,
+   "guid": "system-design/2026-12-09",
+   "hash": "7663fa9aa5c4a34a",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-09/",
+   "published": "2026-12-09T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine you are watching a live stream on YouTube. A popular creator announces a surprise giveaway, and within one second, half a million people type \"me\" into the chat box. On your screen, the chat window transforms int",
+   "title": "Dec 9 · Explainer: YouTube live comments at scale",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-09.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {
