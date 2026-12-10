@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/system-design.xml" rel="self" type="application/rss+xml"/>
     <description>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:36:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:27:18 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/system-design.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 10 · Explainer: Exactly-once delivery: myth and practice</title>
+      <guid isPermaLink="false">system-design/2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-10/</link>
+      <description><![CDATA[Welcome back to System Design Explained by My Daily Clippings. I am your host, and today we are tackling one of the most stubborn myths in distributed systems: exactly-once delivery.<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-10/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-10.mp3" length="3457356" type="audio/mpeg"/>
+      <itunes:duration>9:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 9 · Explainer: YouTube live comments at scale</title>
       <guid isPermaLink="false">system-design/2026-12-09</guid>

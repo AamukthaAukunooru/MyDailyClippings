@@ -2310,6 +2310,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-09.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-10": {
+   "bytes": 3794677,
+   "date": "2026-12-10",
+   "duration": 632,
+   "guid": "astronomy-explained/2026-12-10",
+   "hash": "77fb1a774f02d588",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-10/",
+   "published": "2026-12-10T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Welcome back to Astronomy Explained, your daily audio journey through the cosmos. I am your host, and today we are looking at a piece of celestial clockwork that sounds like science fiction, but actually shapes the archi",
+   "title": "Dec 10 · Explainer: The Kozai Mechanism: How Gravity Reshapes Orbits in Three Dimensions",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-10.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4378,6 +4393,21 @@
    "summary": "Welcome back to another episode of DSA Explained, your daily audio guide to mastering data structures and algorithms for coding interviews. I am your host, and today we are tackling a classic problem from the Grind 169 l",
    "title": "Dec 9 · Explainer: Symmetric Tree: Mirroring Binary Trees from First Principles",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-09.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-10": {
+   "bytes": 3559138,
+   "date": "2026-12-10",
+   "duration": 592,
+   "guid": "dsa-patterns/2026-12-10",
+   "hash": "f1572b86688116d4",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-10/",
+   "published": "2026-12-10T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, your daily audio guide to mastering data structures and algorithms for coding interviews. I am your host, and today we are looking at LeetCode problem number 108, Convert",
+   "title": "Dec 10 · Explainer: Convert Sorted Array to Binary Search Tree (LeetCode 108)",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-10.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7200,6 +7230,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-09.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-10": {
+   "bytes": 3611896,
+   "date": "2026-12-10",
+   "duration": 601,
+   "guid": "history/2026-12-10",
+   "hash": "aa94c9c1343f0888",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-10/",
+   "published": "2026-12-10T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine walking into a high performance data center where the servers are suddenly processing one hundred times more transactions per second, with zero extra hardware, running on the exact same power grid. To an engineer",
+   "title": "Dec 10 · Explainer: The Green Revolution: Engineering India's Agricultural Survival",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-10.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -7738,6 +7783,21 @@
    "summary": "Let us jump straight in. We need an object-oriented design for a modern smart vending machine in C Sharp and .NET. Take it away.",
    "title": "Dec 9 · Interview: Design a Vending Machine in C Sharp and .NET",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-09.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
+  "lld/2026-12-10": {
+   "bytes": 4069414,
+   "date": "2026-12-10",
+   "duration": 677,
+   "guid": "lld/2026-12-10",
+   "hash": "78bd3372e335d47c",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-10/",
+   "published": "2026-12-10T06:20:00+05:30",
+   "show": "lld",
+   "summary": "Three to five key terms and patterns to remember from this problem are:",
+   "title": "Dec 10 · Interview: Design a Library Management System in C Sharp and .NET",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-10.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
   "math-explained/2026-10-19": {
@@ -8518,6 +8578,21 @@
    "summary": "Imagine you are a lifeguard standing on a hot, sunny beach. Out in the water, exactly fifty meters to your right and thirty meters out, someone is struggling in the waves. You want to save them as fast as possible. Now,",
    "title": "Dec 9 · Explainer: The Principle of Least Action: Nature is Lazy",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-09.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math-explained/2026-12-10": {
+   "bytes": 4794885,
+   "date": "2026-12-10",
+   "duration": 798,
+   "guid": "math-explained/2026-12-10",
+   "hash": "ff902abd51841519",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-10/",
+   "published": "2026-12-10T06:20:00+05:30",
+   "show": "math",
+   "summary": "Welcome back to Math Explained, your daily stop for the elegant ideas that run our digital world. I am your host, and today we are looking at a topic that sounds like science fiction, but sits quietly at the heart of mod",
+   "title": "Dec 10 · Explainer: The Reservoir Computing Paradigm: Taming Recurrent Neural Networks",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-10.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math/2026-10-19": {
@@ -9958,6 +10033,21 @@
    "summary": "Imagine zooming in on a map of your own body, but the scale makes no sense. On this map, your hands are the size of a minivan, your lips and tongue take up half the continent, and your entire back and torso are flattened",
    "title": "Dec 9 · Explainer: Somatotopy: The Brain's Distortion Map",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-09.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-10": {
+   "bytes": 4418088,
+   "date": "2026-12-10",
+   "duration": 735,
+   "guid": "neuroscience-explained/2026-12-10",
+   "hash": "b4c5670d7e80f965",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-10/",
+   "published": "2026-12-10T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine you are looking at a massive, highly optimized server farm. Millions of individual computers are hard at work, passing data back and forth through fiber optic cables at blinding speeds. Every cable carries a prec",
+   "title": "Dec 10 · Explainer: Neuromodulation: Your Brain's Global Broadcast System",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-10.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -12750,6 +12840,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-09.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-10": {
+   "bytes": 5598480,
+   "date": "2026-12-10",
+   "duration": 932,
+   "guid": "system-design-interviews/2026-12-10",
+   "hash": "ac5c83cbd15a241d",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-10/",
+   "published": "2026-12-10T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "",
+   "title": "Dec 10 · Interview: Design a Food Delivery App like Swiggy",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-10.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -13528,6 +13633,21 @@
    "summary": "Imagine you are watching a live stream on YouTube. A popular creator announces a surprise giveaway, and within one second, half a million people type \"me\" into the chat box. On your screen, the chat window transforms int",
    "title": "Dec 9 · Explainer: YouTube live comments at scale",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-09.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-10": {
+   "bytes": 3457356,
+   "date": "2026-12-10",
+   "duration": 575,
+   "guid": "system-design/2026-12-10",
+   "hash": "53391a4422248619",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-10/",
+   "published": "2026-12-10T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Welcome back to System Design Explained by My Daily Clippings. I am your host, and today we are tackling one of the most stubborn myths in distributed systems: exactly-once delivery.",
+   "title": "Dec 10 · Explainer: Exactly-once delivery: myth and practice",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-10.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {
