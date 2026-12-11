@@ -2325,6 +2325,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-10.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-11": {
+   "bytes": 3784001,
+   "date": "2026-12-11",
+   "duration": 630,
+   "guid": "astronomy-explained/2026-12-11",
+   "hash": "4da53741779ebc99",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-11/",
+   "published": "2026-12-11T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Welcome back to Astronomy Explained, your daily briefing on the cosmos for people who love how things work. I am your host, and today we are looking at a puzzle that baffled orbital mechanics for over two centuries.",
+   "title": "Dec 11 · Explainer: Lagrange Point Stability: The Coriolis Magic of Halo Orbits",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-11.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4408,6 +4423,21 @@
    "summary": "Welcome back to another episode of DSA Explained, your daily audio guide to mastering data structures and algorithms for coding interviews. I am your host, and today we are looking at LeetCode problem number 108, Convert",
    "title": "Dec 10 · Explainer: Convert Sorted Array to Binary Search Tree (LeetCode 108)",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-10.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-11": {
+   "bytes": 4136704,
+   "date": "2026-12-11",
+   "duration": 689,
+   "guid": "dsa-patterns/2026-12-11",
+   "hash": "cce6cea2ccbe1f80",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-11/",
+   "published": "2026-12-11T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome to another episode of DSA Explained, right here on My Daily Clippings. I am your guide through the world of data structures and algorithms, designed to be heard, understood, and remembered, even while you are sta",
+   "title": "Dec 11 · Explainer: Reverse Bits: Bit Manipulation Mastery",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-11.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7245,6 +7275,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-10.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-11": {
+   "bytes": 4119288,
+   "date": "2026-12-11",
+   "duration": 686,
+   "guid": "history/2026-12-11",
+   "hash": "4cec1fe4341cad01",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-11/",
+   "published": "2026-12-11T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine walking into a bustling marketplace in fourteenth century Europe. You want to buy a bolt of cloth and a sack of grain. To record the transaction, the merchant pulls out a ledger and writes the numbers using **Rom",
+   "title": "Dec 11 · Explainer: The Indo-Arabic Numeral System: Rewriting the Language of Calculation",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-11.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -7798,6 +7843,21 @@
    "summary": "Three to five key terms and patterns to remember from this problem are:",
    "title": "Dec 10 · Interview: Design a Library Management System in C Sharp and .NET",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-10.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
+  "lld/2026-12-11": {
+   "bytes": 3650962,
+   "date": "2026-12-11",
+   "duration": 608,
+   "guid": "lld/2026-12-11",
+   "hash": "51c2d0d0715cb2e0",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-11/",
+   "published": "2026-12-11T06:20:00+05:30",
+   "show": "lld",
+   "summary": "Here are the four key terms and patterns to remember from this problem:",
+   "title": "Dec 11 · Interview: Design a Movie Ticket Booking System Like BookMyShow",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-11.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
   "math-explained/2026-10-19": {
@@ -8593,6 +8653,21 @@
    "summary": "Welcome back to Math Explained, your daily stop for the elegant ideas that run our digital world. I am your host, and today we are looking at a topic that sounds like science fiction, but sits quietly at the heart of mod",
    "title": "Dec 10 · Explainer: The Reservoir Computing Paradigm: Taming Recurrent Neural Networks",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-10.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math-explained/2026-12-11": {
+   "bytes": 4544502,
+   "date": "2026-12-11",
+   "duration": 756,
+   "guid": "math-explained/2026-12-11",
+   "hash": "b277eaf900919574",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-11/",
+   "published": "2026-12-11T06:20:00+05:30",
+   "show": "math",
+   "summary": "Welcome back to Math Explained, your daily drop of mathematical intuition for the curious mind. I am your host, and today we are looking at a brilliant piece of applied probability that lives quietly inside almost every",
+   "title": "Dec 11 · Explainer: Bloom Filters: Probabilistic Data Structures for Fast Lookups",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-11.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math/2026-10-19": {
@@ -10048,6 +10123,21 @@
    "summary": "Imagine you are looking at a massive, highly optimized server farm. Millions of individual computers are hard at work, passing data back and forth through fiber optic cables at blinding speeds. Every cable carries a prec",
    "title": "Dec 10 · Explainer: Neuromodulation: Your Brain's Global Broadcast System",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-10.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-11": {
+   "bytes": 4133272,
+   "date": "2026-12-11",
+   "duration": 688,
+   "guid": "neuroscience-explained/2026-12-11",
+   "hash": "04374b20250f56c8",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-11/",
+   "published": "2026-12-11T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine you are sitting at your desk, looking at your glowing computer monitor. The light hits your eyes, your retina fires electrical signals down the optic nerve, and your brain processes the input. It feels like you a",
+   "title": "Dec 11 · Explainer: The Brain's Error-Correction Code: Predictive Coding and Inference",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-11.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -12855,6 +12945,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-10.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-11": {
+   "bytes": 5463569,
+   "date": "2026-12-11",
+   "duration": 909,
+   "guid": "system-design-interviews/2026-12-11",
+   "hash": "62902eec1ce8dd25",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-11/",
+   "published": "2026-12-11T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "First, atomic Lua scripts in Redis for compare-and-swap seat reservations without race conditions.",
+   "title": "Dec 11 · Interview: Design a Ticket Booking System like BookMyShow",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-11.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -13648,6 +13753,21 @@
    "summary": "Welcome back to System Design Explained by My Daily Clippings. I am your host, and today we are tackling one of the most stubborn myths in distributed systems: exactly-once delivery.",
    "title": "Dec 10 · Explainer: Exactly-once delivery: myth and practice",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-10.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-11": {
+   "bytes": 3803328,
+   "date": "2026-12-11",
+   "duration": 633,
+   "guid": "system-design/2026-12-11",
+   "hash": "df73b76a9766ba4e",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-11/",
+   "published": "2026-12-11T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine you are running a fleet of ten thousand electric delivery vehicles. Each vehicle reports its speed, battery temperature, motor vibration, and GPS coordinates every single second. That is ten thousand data points",
+   "title": "Dec 11 · Explainer: Time-Series Databases: Inside the Engine Built for Speed and Scale",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-11.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {

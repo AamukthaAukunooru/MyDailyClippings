@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/system-design.xml" rel="self" type="application/rss+xml"/>
     <description>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:27:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:38:38 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/system-design.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 11 · Explainer: Time-Series Databases: Inside the Engine Built for Speed and Scale</title>
+      <guid isPermaLink="false">system-design/2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-11/</link>
+      <description><![CDATA[Imagine you are running a fleet of ten thousand electric delivery vehicles. Each vehicle reports its speed, battery temperature, motor vibration, and GPS coordinates every single second. That is ten thousand data points<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-11/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-11.mp3" length="3803328" type="audio/mpeg"/>
+      <itunes:duration>10:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 10 · Explainer: Exactly-once delivery: myth and practice</title>
       <guid isPermaLink="false">system-design/2026-12-10</guid>
