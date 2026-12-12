@@ -2340,6 +2340,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-11.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-12": {
+   "bytes": 4154456,
+   "date": "2026-12-12",
+   "duration": 692,
+   "guid": "astronomy-explained/2026-12-12",
+   "hash": "ae7577826ee7e322",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-12/",
+   "published": "2026-12-12T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Welcome back to Astronomy Explained, your daily tour of the cosmos from first principles. I am your guide, and today we are looking at something that feels straight out of science fiction, but is grounded in very real, v",
+   "title": "Dec 12 · Explainer: Lagrangian Coherent Structures: The Invisible Highways of Space",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-12.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4438,6 +4453,21 @@
    "summary": "Welcome to another episode of DSA Explained, right here on My Daily Clippings. I am your guide through the world of data structures and algorithms, designed to be heard, understood, and remembered, even while you are sta",
    "title": "Dec 11 · Explainer: Reverse Bits: Bit Manipulation Mastery",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-11.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-12": {
+   "bytes": 4328268,
+   "date": "2026-12-12",
+   "duration": 720,
+   "guid": "dsa-patterns/2026-12-12",
+   "hash": "932f53f94cb88f28",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-12/",
+   "published": "2026-12-12T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, your daily audio guide to mastering data structures and algorithms one concept at a time. I am your host, and today we are tackling a deceptively simple problem from the",
+   "title": "Dec 12 · Explainer: Missing Number (LeetCode 268, Easy)",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-12.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7290,6 +7320,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-11.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-12": {
+   "bytes": 3345109,
+   "date": "2026-12-12",
+   "duration": 557,
+   "guid": "history/2026-12-12",
+   "hash": "9dd08e6341b7da16",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-12/",
+   "published": "2026-12-12T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine you are standing in a bustling market square in the Gangetic plains of northern India around the fifth century before Christ. Merchants are haggling over bales of fine cotton, spices, and lapis lazuli. There are",
+   "title": "Dec 12 · Explainer: The Iron Age Punch-Marked Coins of Ancient India: The First Distributed Ledger of Value",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-12.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -7858,6 +7903,21 @@
    "summary": "Here are the four key terms and patterns to remember from this problem:",
    "title": "Dec 11 · Interview: Design a Movie Ticket Booking System Like BookMyShow",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-11.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
+  "lld/2026-12-12": {
+   "bytes": 4292103,
+   "date": "2026-12-12",
+   "duration": 714,
+   "guid": "lld/2026-12-12",
+   "hash": "68700c6aaacad251",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-12/",
+   "published": "2026-12-12T06:20:00+05:30",
+   "show": "lld",
+   "summary": "Here are the four key terms and patterns to remember from this session:",
+   "title": "Dec 12 · Interview: Design a salon appointment booking system",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-12.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
   "math-explained/2026-10-19": {
@@ -8668,6 +8728,21 @@
    "summary": "Welcome back to Math Explained, your daily drop of mathematical intuition for the curious mind. I am your host, and today we are looking at a brilliant piece of applied probability that lives quietly inside almost every",
    "title": "Dec 11 · Explainer: Bloom Filters: Probabilistic Data Structures for Fast Lookups",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-11.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math-explained/2026-12-12": {
+   "bytes": 4701197,
+   "date": "2026-12-12",
+   "duration": 783,
+   "guid": "math-explained/2026-12-12",
+   "hash": "79ce7bb710ce379c",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-12/",
+   "published": "2026-12-12T06:20:00+05:30",
+   "show": "math",
+   "summary": "Imagine you are sitting at a massive data pipeline, watching a continuous, never-ending firehose of incoming logs, user clicks, or sensor readings flow past your servers. Now, imagine a product manager walks up to your d",
+   "title": "Dec 12 · Explainer: Reservoir Sampling: How to Pick a Random Sample from an Infinite Stream",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-12.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math/2026-10-19": {
@@ -10138,6 +10213,21 @@
    "summary": "Imagine you are sitting at your desk, looking at your glowing computer monitor. The light hits your eyes, your retina fires electrical signals down the optic nerve, and your brain processes the input. It feels like you a",
    "title": "Dec 11 · Explainer: The Brain's Error-Correction Code: Predictive Coding and Inference",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-11.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-12": {
+   "bytes": 3869038,
+   "date": "2026-12-12",
+   "duration": 644,
+   "guid": "neuroscience-explained/2026-12-12",
+   "hash": "cdfd156b3e5eefd7",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-12/",
+   "published": "2026-12-12T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Welcome back to Neuroscience Explained, your daily look at how the brain and nervous system work from first principles. I am your host, and today we are looking at a biological marvel that separates a sluggish, back-of-t",
+   "title": "Dec 12 · Explainer: Myelin: The Brain's High-Speed Fiber-Optic Cable",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-12.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -12960,6 +13050,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-11.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-12": {
+   "bytes": 5301812,
+   "date": "2026-12-12",
+   "duration": 883,
+   "guid": "system-design-interviews/2026-12-12",
+   "hash": "e1fc5735a8e84f32",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-12/",
+   "published": "2026-12-12T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "1. Operational Transformation, the algorithm for transforming concurrent edits against each other so all clients converge to the exact same text state.",
+   "title": "Dec 12 · Interview: Design Google Docs",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-12.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -13768,6 +13873,21 @@
    "summary": "Imagine you are running a fleet of ten thousand electric delivery vehicles. Each vehicle reports its speed, battery temperature, motor vibration, and GPS coordinates every single second. That is ten thousand data points",
    "title": "Dec 11 · Explainer: Time-Series Databases: Inside the Engine Built for Speed and Scale",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-11.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-12": {
+   "bytes": 3821635,
+   "date": "2026-12-12",
+   "duration": 636,
+   "guid": "system-design/2026-12-12",
+   "hash": "1d9dd43e2103e954",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-12/",
+   "published": "2026-12-12T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Picture this. You are running a massive multiplayer online game, and you need to track which players are currently online. Every time a player moves, clicks, or chats, their client sends a heartbeat to your backend serve",
+   "title": "Dec 12 · Explainer: Time-To-Live and Data Expiry: The Engineering of Automatic Deletion",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-12.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {

@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/system-design.xml" rel="self" type="application/rss+xml"/>
     <description>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 02:38:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:36:55 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/system-design.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 12 · Explainer: Time-To-Live and Data Expiry: The Engineering of Automatic Deletion</title>
+      <guid isPermaLink="false">system-design/2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-12/</link>
+      <description><![CDATA[Picture this. You are running a massive multiplayer online game, and you need to track which players are currently online. Every time a player moves, clicks, or chats, their client sends a heartbeat to your backend serve<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-12/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-12.mp3" length="3821635" type="audio/mpeg"/>
+      <itunes:duration>10:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 11 · Explainer: Time-Series Databases: Inside the Engine Built for Speed and Scale</title>
       <guid isPermaLink="false">system-design/2026-12-11</guid>
