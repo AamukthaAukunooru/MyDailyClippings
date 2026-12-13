@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/lld.xml" rel="self" type="application/rss+xml"/>
     <description>SOLID, the classic design patterns in C#, then low-level design mock interviews: parking lot, lift, BookMyShow and more.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 02:36:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:10:57 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>SOLID, the classic design patterns in C#, then low-level design mock interviews: parking lot, lift, BookMyShow and more.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/lld.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 13 · Interview: Design an ATM in C# and .NET</title>
+      <guid isPermaLink="false">lld/2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-13/</link>
+      <description><![CDATA[Here are the key terms and patterns to remember from this problem:<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-13/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-13.mp3" length="3993135" type="audio/mpeg"/>
+      <itunes:duration>11:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 12 · Interview: Design a salon appointment booking system</title>
       <guid isPermaLink="false">lld/2026-12-12</guid>

@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/math.xml" rel="self" type="application/rss+xml"/>
     <description>Daily math news plus a daily explainer, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 02:36:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:10:57 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily math news plus a daily explainer, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/math.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 13 · Explainer: Reservoir Sampling: How to Pick a Random Sample from an Infinite Stream</title>
+      <guid isPermaLink="false">math-explained/2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-13/</link>
+      <description><![CDATA[Imagine you are running a telemetry service for a massive cloud provider, and billions of server logs stream past your servers every single second. Your boss walks up to your desk and asks for a simple favor, to keep a u<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-13/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-13.mp3" length="4144224" type="audio/mpeg"/>
+      <itunes:duration>11:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 12 · Explainer: Reservoir Sampling: How to Pick a Random Sample from an Infinite Stream</title>
       <guid isPermaLink="false">math-explained/2026-12-12</guid>
