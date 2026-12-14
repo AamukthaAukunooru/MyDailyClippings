@@ -2370,6 +2370,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-13.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-14": {
+   "bytes": 4109475,
+   "date": "2026-12-14",
+   "duration": 684,
+   "guid": "astronomy-explained/2026-12-14",
+   "hash": "d3e18cf59ea606ec",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-14/",
+   "published": "2026-12-14T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Welcome back to Astronomy Explained, the series for curious minds who like to understand how the universe actually works from the ground up. I am your guide, and today we are looking at a subtle, beautiful optical illusi",
+   "title": "Dec 14 · Explainer: Stellar Aberration: Why the Stars Shift Their Positions",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-14.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4498,6 +4513,21 @@
    "summary": "Welcome back to DSA Explained, your daily audio guide to mastering data structures and algorithms one problem at a time. I am your host, and today we are looking at LeetCode problem number two hundred eighty-three, Move",
    "title": "Dec 13 · Explainer: Move Zeroes (LeetCode 283)",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-13.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-14": {
+   "bytes": 3175408,
+   "date": "2026-12-14",
+   "duration": 529,
+   "guid": "dsa-patterns/2026-12-14",
+   "hash": "a5dbc505087d83d3",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-14/",
+   "published": "2026-12-14T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to **DSA Explained**, your daily audio guide to mastering data structures and algorithms one pattern at a time. I am your host, and today we are tackling **Subtree of Another Tree**, LeetCode problem number",
+   "title": "Dec 14 · Explainer: Subtree of Another Tree (LeetCode 572)",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-14.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7380,6 +7410,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-13.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-14": {
+   "bytes": 4893350,
+   "date": "2026-12-14",
+   "duration": 815,
+   "guid": "history/2026-12-14",
+   "hash": "682fe0e5217e0a1d",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-14/",
+   "published": "2026-12-14T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine you are handed a massive, sheer cliff of solid, unyielding volcanic basalt. Now imagine you are told to carve a sprawling cathedral, complete with soaring vaulted ceilings, towering pillars, intricate sculptures,",
+   "title": "Dec 14 · Explainer: The Ajanta Caves: Engineering Ancient India's Masterpiece from the Inside Out",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-14.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -7978,6 +8023,21 @@
    "summary": "Here are the key terms and patterns to remember from this problem:",
    "title": "Dec 13 · Interview: Design an ATM in C# and .NET",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-13.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
+  "lld/2026-12-14": {
+   "bytes": 4080637,
+   "date": "2026-12-14",
+   "duration": 679,
+   "guid": "lld/2026-12-14",
+   "hash": "ab95d3e1fb3e9d9f",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-14/",
+   "published": "2026-12-14T06:20:00+05:30",
+   "show": "lld",
+   "summary": "Here are the key terms and patterns to remember from this problem.",
+   "title": "Dec 14 · Interview: Design a Chess Game in C# and .NET",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-14.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
   "math-explained/2026-10-19": {
@@ -8818,6 +8878,21 @@
    "summary": "Imagine you are running a telemetry service for a massive cloud provider, and billions of server logs stream past your servers every single second. Your boss walks up to your desk and asks for a simple favor, to keep a u",
    "title": "Dec 13 · Explainer: Reservoir Sampling: How to Pick a Random Sample from an Infinite Stream",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-13.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math-explained/2026-12-14": {
+   "bytes": 3786463,
+   "date": "2026-12-14",
+   "duration": 630,
+   "guid": "math-explained/2026-12-14",
+   "hash": "34586d219570c420",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-14/",
+   "published": "2026-12-14T06:20:00+05:30",
+   "show": "math",
+   "summary": "Welcome back to Math Explained, your daily drop of mathematical intuition. I am your host, and today we are tackling a problem that every software engineer working with big data eventually faces. Imagine you are running",
+   "title": "Dec 14 · Explainer: Reservoir Sampling: The Art of Picking a Fair Sample from a Streaming World",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-14.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math/2026-10-19": {
@@ -10318,6 +10393,21 @@
    "summary": "Welcome back to Neuroscience Explained, your daily briefing from My Daily Clippings. I am your host, and today we are looking at a neural mechanism that reads almost like science fiction. It is a trick of biological timi",
    "title": "Dec 13 · Explainer: Phase Precession: How Your Brain Stamps Time Into Space",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-13.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-14": {
+   "bytes": 4176085,
+   "date": "2026-12-14",
+   "duration": 695,
+   "guid": "neuroscience-explained/2026-12-14",
+   "hash": "591e1cd8edf2925b",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-14/",
+   "published": "2026-12-14T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine you are looking at a line of code on your monitor. Your brain perceives that line as a continuous, elegant stroke. But if you zoom in past the screen glass, you find a grid of isolated pixels, each only knowing i",
+   "title": "Dec 14 · Explainer: Neural Receptive Fields: The Brain's Hierarchical Computation Engine",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-14.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -13170,6 +13260,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-13.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-14": {
+   "bytes": 5030238,
+   "date": "2026-12-14",
+   "duration": 837,
+   "guid": "system-design-interviews/2026-12-14",
+   "hash": "a9096a450e6eadf3",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-14/",
+   "published": "2026-12-14T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "1. Selective Forwarding Unit, or SFU: A media server architecture that routes raw RTP packets from clients without transcoding, saving massive server CPU.",
+   "title": "Dec 14 · Interview: Design Zoom",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-14.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -14008,6 +14113,21 @@
    "summary": "Welcome back to System Design Explained. Imagine you are building a storage engine for a high throughput database, and your application writes a tiny four byte integer update to a user profile. It is just one small write",
    "title": "Dec 13 · Explainer: Write-Amplification: The Hidden Cost of Modern Storage Engines",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-13.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-14": {
+   "bytes": 3639577,
+   "date": "2026-12-14",
+   "duration": 606,
+   "guid": "system-design/2026-12-14",
+   "hash": "b5a3a1c394026057",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-14/",
+   "published": "2026-12-14T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine you are running a busy restaurant, and every single customer who wants to order a cup of coffee insists on walking all the way to the coffee bean farm, buying the beans, planting them, growing them, harvesting th",
+   "title": "Dec 14 · Explainer: Connection Pooling: Managing TCP Handshakes and Resource Limits",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-14.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {

@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/system-design.xml" rel="self" type="application/rss+xml"/>
     <description>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 01:10:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:51:54 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/system-design.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 14 · Explainer: Connection Pooling: Managing TCP Handshakes and Resource Limits</title>
+      <guid isPermaLink="false">system-design/2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-14/</link>
+      <description><![CDATA[Imagine you are running a busy restaurant, and every single customer who wants to order a cup of coffee insists on walking all the way to the coffee bean farm, buying the beans, planting them, growing them, harvesting th<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-14/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-14.mp3" length="3639577" type="audio/mpeg"/>
+      <itunes:duration>10:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 13 · Explainer: Write-Amplification: The Hidden Cost of Modern Storage Engines</title>
       <guid isPermaLink="false">system-design/2026-12-13</guid>

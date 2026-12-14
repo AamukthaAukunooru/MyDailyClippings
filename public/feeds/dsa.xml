@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/dsa.xml" rel="self" type="application/rss+xml"/>
     <description>Grind 169, one LeetCode problem a day, explained by ear: the brute force, the key insight and its pattern, the optimal approach, complexity and follow-ups.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 01:10:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:51:54 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Grind 169, one LeetCode problem a day, explained by ear: the brute force, the key insight and its pattern, the optimal approach, complexity and follow-ups.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/dsa.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 14 · Explainer: Subtree of Another Tree (LeetCode 572)</title>
+      <guid isPermaLink="false">dsa-patterns/2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-14/</link>
+      <description><![CDATA[Welcome back to **DSA Explained**, your daily audio guide to mastering data structures and algorithms one pattern at a time. I am your host, and today we are tackling **Subtree of Another Tree**, LeetCode problem number<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-14/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-14.mp3" length="3175408" type="audio/mpeg"/>
+      <itunes:duration>8:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 13 · Explainer: Move Zeroes (LeetCode 283)</title>
       <guid isPermaLink="false">dsa-patterns/2026-12-13</guid>

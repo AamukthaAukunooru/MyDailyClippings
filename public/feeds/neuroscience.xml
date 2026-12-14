@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/neuroscience.xml" rel="self" type="application/rss+xml"/>
     <description>Daily neuroscience news plus a daily explainer, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 01:10:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:51:54 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily neuroscience news plus a daily explainer, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/neuroscience.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 14 · Explainer: Neural Receptive Fields: The Brain's Hierarchical Computation Engine</title>
+      <guid isPermaLink="false">neuroscience-explained/2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-14/</link>
+      <description><![CDATA[Imagine you are looking at a line of code on your monitor. Your brain perceives that line as a continuous, elegant stroke. But if you zoom in past the screen glass, you find a grid of isolated pixels, each only knowing i<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-14/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-14.mp3" length="4176085" type="audio/mpeg"/>
+      <itunes:duration>11:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 13 · Explainer: Phase Precession: How Your Brain Stamps Time Into Space</title>
       <guid isPermaLink="false">neuroscience-explained/2026-12-13</guid>
