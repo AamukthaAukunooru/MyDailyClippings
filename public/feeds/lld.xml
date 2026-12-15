@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/lld.xml" rel="self" type="application/rss+xml"/>
     <description>SOLID, the classic design patterns in C#, then low-level design mock interviews: parking lot, lift, BookMyShow and more.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:51:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:08:44 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>SOLID, the classic design patterns in C#, then low-level design mock interviews: parking lot, lift, BookMyShow and more.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/lld.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 15 · Interview: Design Splitwise in C# and .NET</title>
+      <guid isPermaLink="false">lld/2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-15/</link>
+      <description><![CDATA[Here are the four key terms and patterns to remember from this problem. First, the Strategy Pattern, used here to decouple debt simplification algorithms from core business logic. Second, Pessimistic Locking, essential f<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-15/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-15.mp3" length="3099301" type="audio/mpeg"/>
+      <itunes:duration>8:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 14 · Interview: Design a Chess Game in C# and .NET</title>
       <guid isPermaLink="false">lld/2026-12-14</guid>

@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/history.xml" rel="self" type="application/rss+xml"/>
     <description>One history topic explained every day, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:51:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:08:44 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One history topic explained every day, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/history.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 15 · Explainer: The Census of British India: Engineering a Data-Driven Empire</title>
+      <guid isPermaLink="false">history/2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-15/</link>
+      <description><![CDATA[Imagine you are handed an entire subcontinent in the late nineteenth century. Hundreds of millions of people live there, speaking hundreds of languages, practicing thousands of caste sub-divisions, moving across vast riv<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-15/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-15.mp3" length="4394163" type="audio/mpeg"/>
+      <itunes:duration>12:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 14 · Explainer: The Ajanta Caves: Engineering Ancient India's Masterpiece from the Inside Out</title>
       <guid isPermaLink="false">history/2026-12-14</guid>

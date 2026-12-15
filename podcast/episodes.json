@@ -2385,6 +2385,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-14.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-15": {
+   "bytes": 3899615,
+   "date": "2026-12-15",
+   "duration": 649,
+   "guid": "astronomy-explained/2026-12-15",
+   "hash": "597d1c2119b8fc20",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-15/",
+   "published": "2026-12-15T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Imagine pouring a thick layer of heavy motor oil on top of a pool of light water, and then flipping the container upside down. If you do this in a lab on Earth, gravity immediately tries to pull the heavy fluid down and",
+   "title": "Dec 15 · Explainer: The Rayleigh-Taylor Instability: How Fluid Dynamics Shapes the Cosmos",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-15.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4528,6 +4543,21 @@
    "summary": "Welcome back to **DSA Explained**, your daily audio guide to mastering data structures and algorithms one pattern at a time. I am your host, and today we are tackling **Subtree of Another Tree**, LeetCode problem number",
    "title": "Dec 14 · Explainer: Subtree of Another Tree (LeetCode 572)",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-14.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-15": {
+   "bytes": 3998168,
+   "date": "2026-12-15",
+   "duration": 665,
+   "guid": "dsa-patterns/2026-12-15",
+   "hash": "9e4e44de12e73a0b",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-15/",
+   "published": "2026-12-15T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, your daily audio guide to mastering data structures and algorithms for your next software engineering interview. I am your host, and today we are looking at LeetCode prob",
+   "title": "Dec 15 · Explainer: Squares of a Sorted Array",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-15.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7425,6 +7455,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-14.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-15": {
+   "bytes": 4394163,
+   "date": "2026-12-15",
+   "duration": 731,
+   "guid": "history/2026-12-15",
+   "hash": "2a22072844d3e068",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-15/",
+   "published": "2026-12-15T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine you are handed an entire subcontinent in the late nineteenth century. Hundreds of millions of people live there, speaking hundreds of languages, practicing thousands of caste sub-divisions, moving across vast riv",
+   "title": "Dec 15 · Explainer: The Census of British India: Engineering a Data-Driven Empire",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-15.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -8038,6 +8083,21 @@
    "summary": "Here are the key terms and patterns to remember from this problem.",
    "title": "Dec 14 · Interview: Design a Chess Game in C# and .NET",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-14.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
+  "lld/2026-12-15": {
+   "bytes": 3099301,
+   "date": "2026-12-15",
+   "duration": 516,
+   "guid": "lld/2026-12-15",
+   "hash": "50a52fe973d21766",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-15/",
+   "published": "2026-12-15T06:20:00+05:30",
+   "show": "lld",
+   "summary": "Here are the four key terms and patterns to remember from this problem. First, the Strategy Pattern, used here to decouple debt simplification algorithms from core business logic. Second, Pessimistic Locking, essential f",
+   "title": "Dec 15 · Interview: Design Splitwise in C# and .NET",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-15.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
   "math-explained/2026-10-19": {
@@ -8893,6 +8953,21 @@
    "summary": "Welcome back to Math Explained, your daily drop of mathematical intuition. I am your host, and today we are tackling a problem that every software engineer working with big data eventually faces. Imagine you are running",
    "title": "Dec 14 · Explainer: Reservoir Sampling: The Art of Picking a Fair Sample from a Streaming World",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-14.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math-explained/2026-12-15": {
+   "bytes": 4266434,
+   "date": "2026-12-15",
+   "duration": 710,
+   "guid": "math-explained/2026-12-15",
+   "hash": "5fd1e662954745dd",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-15/",
+   "published": "2026-12-15T06:20:00+05:30",
+   "show": "math",
+   "summary": "Imagine you are building the world's next great web browser, and you want to protect your users from malicious websites. Every time a user types a URL, your browser needs to check that address against a blacklist of mill",
+   "title": "Dec 15 · Explainer: Bloom Filters and Probabilistic Data Structures",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-15.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math/2026-10-19": {
@@ -10408,6 +10483,21 @@
    "summary": "Imagine you are looking at a line of code on your monitor. Your brain perceives that line as a continuous, elegant stroke. But if you zoom in past the screen glass, you find a grid of isolated pixels, each only knowing i",
    "title": "Dec 14 · Explainer: Neural Receptive Fields: The Brain's Hierarchical Computation Engine",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-14.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-15": {
+   "bytes": 3889241,
+   "date": "2026-12-15",
+   "duration": 647,
+   "guid": "neuroscience-explained/2026-12-15",
+   "hash": "45900c3ada6e978d",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-15/",
+   "published": "2026-12-15T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine building a distributed software system where every component follows a strict routing protocol, data flows exclusively from client to server, and request handlers always return responses down the exact same call",
+   "title": "Dec 15 · Explainer: Endocannabinoids: The Brain's Backward-Traveling Retrograde Messengers",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-15.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -13275,6 +13365,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-14.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-15": {
+   "bytes": 5910122,
+   "date": "2026-12-15",
+   "duration": 984,
+   "guid": "system-design-interviews/2026-12-15",
+   "hash": "2cc8847ba6bf5a40",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-15/",
+   "published": "2026-12-15T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "To remember from this problem, keep these four key terms and patterns in mind:",
+   "title": "Dec 15 · Interview: Design a File Sharing System like Dropbox",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-15.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -14128,6 +14233,21 @@
    "summary": "Imagine you are running a busy restaurant, and every single customer who wants to order a cup of coffee insists on walking all the way to the coffee bean farm, buying the beans, planting them, growing them, harvesting th",
    "title": "Dec 14 · Explainer: Connection Pooling: Managing TCP Handshakes and Resource Limits",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-14.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-15": {
+   "bytes": 4050669,
+   "date": "2026-12-15",
+   "duration": 674,
+   "guid": "system-design/2026-12-15",
+   "hash": "d4207b9037961281",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-15/",
+   "published": "2026-12-15T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine you are running a critical distributed database across two data centers, one in Virginia and one in Oregon, connected by a dedicated submarine fiber optic cable. Suddenly, a backhoe cuts through the fiber line in",
+   "title": "Dec 15 · Explainer: Split-Brain Syndrome: When Partitioned Clusters Go Rogue",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-15.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {
