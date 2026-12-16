@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/system-design.xml" rel="self" type="application/rss+xml"/>
     <description>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:08:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:40:57 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/system-design.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 16 · Explainer: Fence Tokens: Preventing Zombie Leaders in Distributed Systems</title>
+      <guid isPermaLink="false">system-design/2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-16/</link>
+      <description><![CDATA[Welcome to another episode of System Design Explained, your daily deep dive into the architecture of large scale distributed systems. I am your host, and today we are looking at a classic distributed systems ghost story.<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-16/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-16.mp3" length="3596910" type="audio/mpeg"/>
+      <itunes:duration>9:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 15 · Explainer: Split-Brain Syndrome: When Partitioned Clusters Go Rogue</title>
       <guid isPermaLink="false">system-design/2026-12-15</guid>

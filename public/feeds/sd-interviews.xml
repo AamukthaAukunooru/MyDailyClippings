@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/sd-interviews.xml" rel="self" type="application/rss+xml"/>
     <description>A daily mock system design interview for two voices, from URL shortener to YouTube and Uber. Same answer template every time, with every pattern named out loud.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:08:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:40:57 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>A daily mock system design interview for two voices, from URL shortener to YouTube and Uber. Same answer template every time, with every pattern named out loud.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/sd-interviews.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 16 · Interview: Design a Distributed Web Crawler</title>
+      <guid isPermaLink="false">system-design-interviews/2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-16/</link>
+      <description><![CDATA[Here are the four key terms and patterns to remember from this session. First, the two-tier frontier pattern, separating global priority from host-level politeness queues. Second, bloom filters, for memory-efficient set<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-16/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-16.mp3" length="4482944" type="audio/mpeg"/>
+      <itunes:duration>12:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 15 · Interview: Design a File Sharing System like Dropbox</title>
       <guid isPermaLink="false">system-design-interviews/2026-12-15</guid>

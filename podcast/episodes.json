@@ -2400,6 +2400,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-15.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-16": {
+   "bytes": 3863568,
+   "date": "2026-12-16",
+   "duration": 643,
+   "guid": "astronomy-explained/2026-12-16",
+   "hash": "1b7b89e79ab9fb3b",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-16/",
+   "published": "2026-12-16T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Welcome back to Astronomy Explained, your daily briefing on the universe for engineers, builders, and the technically curious. I am your host, and today we are looking at a branch of physics that governs almost everythin",
+   "title": "Dec 16 · Explainer: Magnetohydrodynamics: The Fluid Dynamics of Cosmic Plasmas",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-16.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4558,6 +4573,21 @@
    "summary": "Welcome back to another episode of DSA Explained, your daily audio guide to mastering data structures and algorithms for your next software engineering interview. I am your host, and today we are looking at LeetCode prob",
    "title": "Dec 15 · Explainer: Squares of a Sorted Array",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-15.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-16": {
+   "bytes": 4230995,
+   "date": "2026-12-16",
+   "duration": 704,
+   "guid": "dsa-patterns/2026-12-16",
+   "hash": "83caf1799fe80caa",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-16/",
+   "published": "2026-12-16T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to DSA Explained, your daily audio guide to mastering data structures and algorithms for coding interviews. I am your host, and today we are tackling one of the most famous medium problems on LeetCode, probl",
+   "title": "Dec 16 · Explainer: Longest Substring Without Repeating Characters (LeetCode 3)",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-16.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7470,6 +7500,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-15.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-16": {
+   "bytes": 5028986,
+   "date": "2026-12-16",
+   "duration": 837,
+   "guid": "history/2026-12-16",
+   "hash": "560020a5ad112e12",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-16/",
+   "published": "2026-12-16T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine walking into a massive, multi-level digital simulation where the developer faces a recurring bug. Every few thousand years, the user base drifts away from the core rules, exploits the physics engine, and creates",
+   "title": "Dec 16 · Explainer: The Dashavataras of Indian Gaming: State Machines, Rebirth, and Algorithms",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-16.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -8098,6 +8143,21 @@
    "summary": "Here are the four key terms and patterns to remember from this problem. First, the Strategy Pattern, used here to decouple debt simplification algorithms from core business logic. Second, Pessimistic Locking, essential f",
    "title": "Dec 15 · Interview: Design Splitwise in C# and .NET",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-15.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
+  "lld/2026-12-16": {
+   "bytes": 3257855,
+   "date": "2026-12-16",
+   "duration": 542,
+   "guid": "lld/2026-12-16",
+   "hash": "5f52c375644627b6",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-16/",
+   "published": "2026-12-16T06:20:00+05:30",
+   "show": "lld",
+   "summary": "Here are the four key terms and patterns to remember from this problem. First, the State pattern, which is essential for managing entity lifecycles and preventing illegal state transitions like renting an already cancell",
+   "title": "Dec 16 · Interview: Design a Car Rental System",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-16.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
   "math-explained/2026-10-19": {
@@ -8968,6 +9028,21 @@
    "summary": "Imagine you are building the world's next great web browser, and you want to protect your users from malicious websites. Every time a user types a URL, your browser needs to check that address against a blacklist of mill",
    "title": "Dec 15 · Explainer: Bloom Filters and Probabilistic Data Structures",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-15.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math-explained/2026-12-16": {
+   "bytes": 5442236,
+   "date": "2026-12-16",
+   "duration": 906,
+   "guid": "math-explained/2026-12-16",
+   "hash": "2c1964db6c9f324a",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-16/",
+   "published": "2026-12-16T06:20:00+05:30",
+   "show": "math",
+   "summary": "Imagine you are sitting at your desk, writing code to parse a massive log file. You need to find every email address, every IP address, and every timestamp. You reach for your favorite tool, a **regular expression**, and",
+   "title": "Dec 16 · Explainer: Regular Expressions and Finite Automata: The Math of Text Matching",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-16.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math/2026-10-19": {
@@ -10498,6 +10573,21 @@
    "summary": "Imagine building a distributed software system where every component follows a strict routing protocol, data flows exclusively from client to server, and request handlers always return responses down the exact same call",
    "title": "Dec 15 · Explainer: Endocannabinoids: The Brain's Backward-Traveling Retrograde Messengers",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-15.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-16": {
+   "bytes": 4190489,
+   "date": "2026-12-16",
+   "duration": 698,
+   "guid": "neuroscience-explained/2026-12-16",
+   "hash": "6706d092a0cd7bb8",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-16/",
+   "published": "2026-12-16T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine sitting at your desk, deep in a complex debugging session, when a faint whiff of cinnamon rolls drifts into the room. Instantly, before you even consciously realize what you are smelling, you are six years old ag",
+   "title": "Dec 16 · Explainer: The Olfactory Bulb: Your Brain's Direct High-Speed Router",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-16.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -13380,6 +13470,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-15.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-16": {
+   "bytes": 4482944,
+   "date": "2026-12-16",
+   "duration": 746,
+   "guid": "system-design-interviews/2026-12-16",
+   "hash": "e5bb58726282dd08",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-16/",
+   "published": "2026-12-16T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "Here are the four key terms and patterns to remember from this session. First, the two-tier frontier pattern, separating global priority from host-level politeness queues. Second, bloom filters, for memory-efficient set",
+   "title": "Dec 16 · Interview: Design a Distributed Web Crawler",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-16.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -14248,6 +14353,21 @@
    "summary": "Imagine you are running a critical distributed database across two data centers, one in Virginia and one in Oregon, connected by a dedicated submarine fiber optic cable. Suddenly, a backhoe cuts through the fiber line in",
    "title": "Dec 15 · Explainer: Split-Brain Syndrome: When Partitioned Clusters Go Rogue",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-15.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-16": {
+   "bytes": 3596910,
+   "date": "2026-12-16",
+   "duration": 599,
+   "guid": "system-design/2026-12-16",
+   "hash": "f8962491b0094ac7",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-16/",
+   "published": "2026-12-16T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Welcome to another episode of System Design Explained, your daily deep dive into the architecture of large scale distributed systems. I am your host, and today we are looking at a classic distributed systems ghost story.",
+   "title": "Dec 16 · Explainer: Fence Tokens: Preventing Zombie Leaders in Distributed Systems",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-16.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {
