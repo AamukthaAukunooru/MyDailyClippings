@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/dsa.xml" rel="self" type="application/rss+xml"/>
     <description>Grind 169, one LeetCode problem a day, explained by ear: the brute force, the key insight and its pattern, the optimal approach, complexity and follow-ups.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:40:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:07:17 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Grind 169, one LeetCode problem a day, explained by ear: the brute force, the key insight and its pattern, the optimal approach, complexity and follow-ups.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/dsa.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 17 · Explainer: Maximum Subarray: Kadane's Algorithm Explained</title>
+      <guid isPermaLink="false">dsa-patterns/2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-17/</link>
+      <description><![CDATA[Welcome back to another episode of DSA Explained, your daily audio guide to mastering data structures and algorithms for coding interviews, right here on My Daily Clippings. I am your host, and today we are tackling a tr<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-17/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-17.mp3" length="4791270" type="audio/mpeg"/>
+      <itunes:duration>13:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 16 · Explainer: Longest Substring Without Repeating Characters (LeetCode 3)</title>
       <guid isPermaLink="false">dsa-patterns/2026-12-16</guid>

@@ -2415,6 +2415,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-16.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-17": {
+   "bytes": 3325190,
+   "date": "2026-12-17",
+   "duration": 553,
+   "guid": "astronomy-explained/2026-12-17",
+   "hash": "14c3fad2febf8e34",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-17/",
+   "published": "2026-12-17T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Welcome back to Astronomy Explained, your daily briefing on the universe for curious minds on the move. I am your host, and today we are looking at something happening right now inside every star in the sky, including ou",
+   "title": "Dec 17 · Explainer: Stellar Rotation and Differential Rotation: How Stars Spin",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-17.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4588,6 +4603,21 @@
    "summary": "Welcome back to DSA Explained, your daily audio guide to mastering data structures and algorithms for coding interviews. I am your host, and today we are tackling one of the most famous medium problems on LeetCode, probl",
    "title": "Dec 16 · Explainer: Longest Substring Without Repeating Characters (LeetCode 3)",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-16.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-17": {
+   "bytes": 4791270,
+   "date": "2026-12-17",
+   "duration": 798,
+   "guid": "dsa-patterns/2026-12-17",
+   "hash": "8e09b449c9134f13",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-17/",
+   "published": "2026-12-17T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, your daily audio guide to mastering data structures and algorithms for coding interviews, right here on My Daily Clippings. I am your host, and today we are tackling a tr",
+   "title": "Dec 17 · Explainer: Maximum Subarray: Kadane's Algorithm Explained",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-17.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7515,6 +7545,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-16.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-17": {
+   "bytes": 4226399,
+   "date": "2026-12-17",
+   "duration": 703,
+   "guid": "history/2026-12-17",
+   "hash": "072b43f9a9edd4df",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-17/",
+   "published": "2026-12-17T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine walking up to a river crossing that has stood for over two hundred years, bearing the weight of modern traffic, built entirely out of a material that everyone in your civilization knows sinks like a stone in wate",
+   "title": "Dec 17 · Explainer: The Iron Bridge of Coalbrookdale: Engineering the Industrial Era's First Monument",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-17.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -8158,6 +8203,21 @@
    "summary": "Here are the four key terms and patterns to remember from this problem. First, the State pattern, which is essential for managing entity lifecycles and preventing illegal state transitions like renting an already cancell",
    "title": "Dec 16 · Interview: Design a Car Rental System",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-16.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
+  "lld/2026-12-17": {
+   "bytes": 3840644,
+   "date": "2026-12-17",
+   "duration": 639,
+   "guid": "lld/2026-12-17",
+   "hash": "f5430808ae150734",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-17/",
+   "published": "2026-12-17T06:20:00+05:30",
+   "show": "lld",
+   "summary": "Three to five key terms and patterns to remember from this problem are:",
+   "title": "Dec 17 · Interview: Design a Logging Framework in C# and .NET",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-17.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
   "math-explained/2026-10-19": {
@@ -9043,6 +9103,21 @@
    "summary": "Imagine you are sitting at your desk, writing code to parse a massive log file. You need to find every email address, every IP address, and every timestamp. You reach for your favorite tool, a **regular expression**, and",
    "title": "Dec 16 · Explainer: Regular Expressions and Finite Automata: The Math of Text Matching",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-16.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math-explained/2026-12-17": {
+   "bytes": 4398770,
+   "date": "2026-12-17",
+   "duration": 732,
+   "guid": "math-explained/2026-12-17",
+   "hash": "c79d2ee0ebea7d58",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-17/",
+   "published": "2026-12-17T06:20:00+05:30",
+   "show": "math",
+   "summary": "Welcome back to Math Explained, the podcast from My Daily Clippings where we take a walk through the beautiful architecture of mathematics, designed specifically for engineers on the move. I am your host, and today we ar",
+   "title": "Dec 17 · Explainer: The Viterbi Algorithm: Finding the Most Likely Hidden Path",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-17.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math/2026-10-19": {
@@ -10588,6 +10663,21 @@
    "summary": "Imagine sitting at your desk, deep in a complex debugging session, when a faint whiff of cinnamon rolls drifts into the room. Instantly, before you even consciously realize what you are smelling, you are six years old ag",
    "title": "Dec 16 · Explainer: The Olfactory Bulb: Your Brain's Direct High-Speed Router",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-16.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-17": {
+   "bytes": 3896573,
+   "date": "2026-12-17",
+   "duration": 649,
+   "guid": "neuroscience-explained/2026-12-17",
+   "hash": "e9ad6a5f2cd31788",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-17/",
+   "published": "2026-12-17T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine walking down a city street and suddenly catching the faint scent of a specific childhood perfume or a particular brand of pipe tobacco. Instantly, before you even have time to consciously process what you are sme",
+   "title": "Dec 17 · Explainer: The Olfactory System: How Scent Bypass The Thalamus",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-17.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -13485,6 +13575,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-16.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-17": {
+   "bytes": 5073501,
+   "date": "2026-12-17",
+   "duration": 845,
+   "guid": "system-design-interviews/2026-12-17",
+   "hash": "416735a1141c065f",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-17/",
+   "published": "2026-12-17T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "",
+   "title": "Dec 17 · Interview: Design a Code Deployment System",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-17.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -14368,6 +14473,21 @@
    "summary": "Welcome to another episode of System Design Explained, your daily deep dive into the architecture of large scale distributed systems. I am your host, and today we are looking at a classic distributed systems ghost story.",
    "title": "Dec 16 · Explainer: Fence Tokens: Preventing Zombie Leaders in Distributed Systems",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-16.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-17": {
+   "bytes": 4586330,
+   "date": "2026-12-17",
+   "duration": 763,
+   "guid": "system-design/2026-12-17",
+   "hash": "e2c19971e74d0ad7",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-17/",
+   "published": "2026-12-17T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine you are building a photo search engine for a billion users. Someone types in the query, \"a golden retriever playing in autumn leaves.\" Your database does not contain a tag that says golden retriever, nor does it",
+   "title": "Dec 17 · Explainer: Vector Search and Approximate Nearest Neighbors: How AI Finds Meaning at Scale",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-17.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {

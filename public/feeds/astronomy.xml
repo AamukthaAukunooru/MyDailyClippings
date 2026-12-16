@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/astronomy.xml" rel="self" type="application/rss+xml"/>
     <description>Daily astronomy news plus a daily explainer, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:40:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:07:17 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily astronomy news plus a daily explainer, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/astronomy.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 17 · Explainer: Stellar Rotation and Differential Rotation: How Stars Spin</title>
+      <guid isPermaLink="false">astronomy-explained/2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-17/</link>
+      <description><![CDATA[Welcome back to Astronomy Explained, your daily briefing on the universe for curious minds on the move. I am your host, and today we are looking at something happening right now inside every star in the sky, including ou<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-17/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-17.mp3" length="3325190" type="audio/mpeg"/>
+      <itunes:duration>9:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 16 · Explainer: Magnetohydrodynamics: The Fluid Dynamics of Cosmic Plasmas</title>
       <guid isPermaLink="false">astronomy-explained/2026-12-16</guid>
