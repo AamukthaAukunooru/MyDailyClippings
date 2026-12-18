@@ -2430,6 +2430,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-17.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-18": {
+   "bytes": 4044618,
+   "date": "2026-12-18",
+   "duration": 673,
+   "guid": "astronomy-explained/2026-12-18",
+   "hash": "f2e237645c2d0c83",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-18/",
+   "published": "2026-12-18T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Welcome back to Astronomy Explained, your daily audio journey through the cosmos. I am your host, and today we are looking at something every software engineer can appreciate, which is a massive, highly distributed, conc",
+   "title": "Dec 18 · Explainer: Stellar Kinematics: Reading the Milky Way's Clockwork in Motion",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-18.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4618,6 +4633,21 @@
    "summary": "Welcome back to another episode of DSA Explained, your daily audio guide to mastering data structures and algorithms for coding interviews, right here on My Daily Clippings. I am your host, and today we are tackling a tr",
    "title": "Dec 17 · Explainer: Maximum Subarray: Kadane's Algorithm Explained",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-17.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-18": {
+   "bytes": 4278965,
+   "date": "2026-12-18",
+   "duration": 712,
+   "guid": "dsa-patterns/2026-12-18",
+   "hash": "3c77f62d6767edc5",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-18/",
+   "published": "2026-12-18T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, your daily audio guide to mastering data structures and algorithms for coding interviews. I am your host, and today we are tackling a classic interview favorite, **Insert",
+   "title": "Dec 18 · Explainer: Insert Interval (LeetCode 57)",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-18.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7560,6 +7590,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-17.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-18": {
+   "bytes": 3735734,
+   "date": "2026-12-18",
+   "duration": 622,
+   "guid": "history/2026-12-18",
+   "hash": "64a13a5dade4e79e",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-18/",
+   "published": "2026-12-18T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine you are a systems architect sitting in a high-rise office. You have a sprawling, distributed network of microservices spread across continents. Suddenly, a distant node on the edge of the network starts dropping",
+   "title": "Dec 18 · Explainer: The Laccadive Islands Expedition: Chola Naval Power Projection in the Indian Ocean",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-18.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -8218,6 +8263,21 @@
    "summary": "Three to five key terms and patterns to remember from this problem are:",
    "title": "Dec 17 · Interview: Design a Logging Framework in C# and .NET",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-17.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
+  "lld/2026-12-18": {
+   "bytes": 3996764,
+   "date": "2026-12-18",
+   "duration": 665,
+   "guid": "lld/2026-12-18",
+   "hash": "227add3ecd293b79",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-18/",
+   "published": "2026-12-18T06:20:00+05:30",
+   "show": "lld",
+   "summary": "",
+   "title": "Dec 18 · Interview: Design an Extensible Calculator in C Sharp and dotNet",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-18.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
   "math-explained/2026-10-19": {
@@ -9118,6 +9178,21 @@
    "summary": "Welcome back to Math Explained, the podcast from My Daily Clippings where we take a walk through the beautiful architecture of mathematics, designed specifically for engineers on the move. I am your host, and today we ar",
    "title": "Dec 17 · Explainer: The Viterbi Algorithm: Finding the Most Likely Hidden Path",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-17.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math-explained/2026-12-18": {
+   "bytes": 5494292,
+   "date": "2026-12-18",
+   "duration": 915,
+   "guid": "math-explained/2026-12-18",
+   "hash": "4acbeb13586c4b23",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-18/",
+   "published": "2026-12-18T06:20:00+05:30",
+   "show": "math",
+   "summary": "Imagine you are sitting at your desk, tasked with a seemingly simple puzzle. You manage a server farm. You have two types of virtual machines you can spin up, standard instances and memory optimized instances. Each stand",
+   "title": "Dec 18 · Explainer: The Simplex Method and Interior Point Methods: How We Navigate High-Dimensional Shapes",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-18.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math/2026-10-19": {
@@ -10678,6 +10753,21 @@
    "summary": "Imagine walking down a city street and suddenly catching the faint scent of a specific childhood perfume or a particular brand of pipe tobacco. Instantly, before you even have time to consciously process what you are sme",
    "title": "Dec 17 · Explainer: The Olfactory System: How Scent Bypass The Thalamus",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-17.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-18": {
+   "bytes": 3579613,
+   "date": "2026-12-18",
+   "duration": 596,
+   "guid": "neuroscience-explained/2026-12-18",
+   "hash": "292089b450f292f4",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-18/",
+   "published": "2026-12-18T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine sitting in the backseat of a car with your eyes closed. The driver makes a series of turns, winding through city streets, hanging three lefts, two rights, and pulling into a garage. When you open your eyes, you d",
+   "title": "Dec 18 · Explainer: Grid Cells: The Brain's Coordinate System and Vector Mathematics",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-18.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -13590,6 +13680,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-17.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-18": {
+   "bytes": 5322302,
+   "date": "2026-12-18",
+   "duration": 886,
+   "guid": "system-design-interviews/2026-12-18",
+   "hash": "173445f501277aaf",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-18/",
+   "published": "2026-12-18T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "",
+   "title": "Dec 18 · Interview: Design Distributed Cloud Storage like S3",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-18.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -14488,6 +14593,21 @@
    "summary": "Imagine you are building a photo search engine for a billion users. Someone types in the query, \"a golden retriever playing in autumn leaves.\" Your database does not contain a tag that says golden retriever, nor does it",
    "title": "Dec 17 · Explainer: Vector Search and Approximate Nearest Neighbors: How AI Finds Meaning at Scale",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-17.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-18": {
+   "bytes": 3873682,
+   "date": "2026-12-18",
+   "duration": 645,
+   "guid": "system-design/2026-12-18",
+   "hash": "7cae5a422364d52e",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-18/",
+   "published": "2026-12-18T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Welcome back to System Design Explained by My Daily Clippings. I am your host, and today we are looking at the mechanics of traffic shaping and rate control through two classic algorithms, the **token bucket** and the **",
+   "title": "Dec 18 · Explainer: The Token Bucket and Leaky Bucket Algorithms: Traffic Shaping and Rate Control",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-18.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {

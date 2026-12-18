@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/neuroscience.xml" rel="self" type="application/rss+xml"/>
     <description>Daily neuroscience news plus a daily explainer, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:07:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:26:17 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily neuroscience news plus a daily explainer, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/neuroscience.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 18 · Explainer: Grid Cells: The Brain's Coordinate System and Vector Mathematics</title>
+      <guid isPermaLink="false">neuroscience-explained/2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-18/</link>
+      <description><![CDATA[Imagine sitting in the backseat of a car with your eyes closed. The driver makes a series of turns, winding through city streets, hanging three lefts, two rights, and pulling into a garage. When you open your eyes, you d<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-18/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-18.mp3" length="3579613" type="audio/mpeg"/>
+      <itunes:duration>9:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 17 · Explainer: The Olfactory System: How Scent Bypass The Thalamus</title>
       <guid isPermaLink="false">neuroscience-explained/2026-12-17</guid>

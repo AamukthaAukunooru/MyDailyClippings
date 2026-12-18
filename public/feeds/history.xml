@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/history.xml" rel="self" type="application/rss+xml"/>
     <description>One history topic explained every day, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:07:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:26:17 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One history topic explained every day, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/history.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 18 · Explainer: The Laccadive Islands Expedition: Chola Naval Power Projection in the Indian Ocean</title>
+      <guid isPermaLink="false">history/2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-18/</link>
+      <description><![CDATA[Imagine you are a systems architect sitting in a high-rise office. You have a sprawling, distributed network of microservices spread across continents. Suddenly, a distant node on the edge of the network starts dropping<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-18/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-18.mp3" length="3735734" type="audio/mpeg"/>
+      <itunes:duration>10:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 17 · Explainer: The Iron Bridge of Coalbrookdale: Engineering the Industrial Era's First Monument</title>
       <guid isPermaLink="false">history/2026-12-17</guid>
