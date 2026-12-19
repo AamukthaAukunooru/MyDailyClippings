@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/history.xml" rel="self" type="application/rss+xml"/>
     <description>One history topic explained every day, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:26:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:10:27 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One history topic explained every day, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/history.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 19 · Explainer: The Pataliputra Municipal Administration: Ancient India's Urban Operating System</title>
+      <guid isPermaLink="false">history/2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-19/</link>
+      <description><![CDATA[Welcome back to History Explained. Picture yourself standing at the edge of a bustling metropolis in the year three hundred BCE. The city stretches for nine miles along the southern bank of the holy Ganges River in easte<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-19/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-19.mp3" length="4748056" type="audio/mpeg"/>
+      <itunes:duration>13:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 18 · Explainer: The Laccadive Islands Expedition: Chola Naval Power Projection in the Indian Ocean</title>
       <guid isPermaLink="false">history/2026-12-18</guid>
