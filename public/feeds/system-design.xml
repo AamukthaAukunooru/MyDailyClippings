@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/system-design.xml" rel="self" type="application/rss+xml"/>
     <description>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 02:10:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:00:41 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/system-design.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 20 · Explainer: Thread Pools and Resource Exhaustion: Keeping Services Alive Under Load</title>
+      <guid isPermaLink="false">system-design/2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-20/</link>
+      <description><![CDATA[Imagine a bustling restaurant kitchen during the dinner rush. The kitchen has ten chefs on duty, each capable of cooking one meal at a time. Orders pour in from the dining room at a rate of fifty per minute. In the begin<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-20/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-20.mp3" length="3708774" type="audio/mpeg"/>
+      <itunes:duration>10:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 19 · Explainer: Shadow Testing: DeRisking High-Stakes Deployments at Scale</title>
       <guid isPermaLink="false">system-design/2026-12-19</guid>

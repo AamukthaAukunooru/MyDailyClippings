@@ -2460,6 +2460,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-19.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-20": {
+   "bytes": 3374935,
+   "date": "2026-12-20",
+   "duration": 562,
+   "guid": "astronomy-explained/2026-12-20",
+   "hash": "cd1de59a79579ab1",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-20/",
+   "published": "2026-12-20T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Imagine driving a convertible down the highway at seventy miles per hour, holding a giant, loosely packed cloud of cotton candy outside the window. You already know what happens to the cotton candy. The sheer force of th",
+   "title": "Dec 20 · Explainer: Rampressure Stripping: How Galaxy Clusters Wind-Blast Gas Out of Galaxies",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-20.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4678,6 +4693,21 @@
    "summary": "Welcome back to another episode of DSA Explained, your daily audio guide to mastering data structures and algorithms for coding interviews. I am your host, and today we are tackling a wonderful medium difficulty graph pr",
    "title": "Dec 19 · Explainer: 01 Matrix (LeetCode 542): The Multi-Source Shortest Path Pattern",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-19.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-20": {
+   "bytes": 3812512,
+   "date": "2026-12-20",
+   "duration": 635,
+   "guid": "dsa-patterns/2026-12-20",
+   "hash": "42b0fd5bbc4fac8a",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-20/",
+   "published": "2026-12-20T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, the daily learning series from My Daily Clippings. I am your guide as we break down data structures and algorithms from first principles, one problem at a time, for your",
+   "title": "Dec 20 · Explainer: K Closest Points to Origin",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-20.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7650,6 +7680,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-19.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-20": {
+   "bytes": 4435095,
+   "date": "2026-12-20",
+   "duration": 738,
+   "guid": "history/2026-12-20",
+   "hash": "da36321611b6a6ce",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-20/",
+   "published": "2026-12-20T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine you are sitting in a room in Karachi, Pakistan, in the nineteen fifties. You turn on your kitchen tap, and nothing comes out. You look out the window at the vast, green plains of Punjab, the breadbasket of the su",
+   "title": "Dec 20 · Explainer: The Indus Water Treaty: Engineering a Hydrological Peace",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-20.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -8338,6 +8383,21 @@
    "summary": "",
    "title": "Dec 19 · Interview: Design Snake and Ladder",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-19.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
+  "lld/2026-12-20": {
+   "bytes": 5180332,
+   "date": "2026-12-20",
+   "duration": 862,
+   "guid": "lld/2026-12-20",
+   "hash": "115d4c1aa4f938da",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/lld/2026-12-20/",
+   "published": "2026-12-20T06:20:00+05:30",
+   "show": "lld",
+   "summary": "Let us design a rate limiter in C Sharp and dot NET. Focus on a single process instance for now, but keep the architecture clean enough that it could be backed by distributed storage later. We need to support different r",
+   "title": "Dec 20 · Interview: Design an In-Memory Rate Limiter in C Sharp and dot NET",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/lld-2026-12-20.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
   "math-explained/2026-10-19": {
@@ -9268,6 +9328,21 @@
    "summary": "Welcome back to Math Explained, the daily learning series for My Daily Clippings. I am your host, and today we are looking at a brilliant piece of applied mathematics that keeps the internet running smoothly every single",
    "title": "Dec 19 · Explainer: Bloom Filters: Probabilistic Data Structures for Fast Lookups",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-19.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "math-explained/2026-12-20": {
+   "bytes": 5319858,
+   "date": "2026-12-20",
+   "duration": 886,
+   "guid": "math-explained/2026-12-20",
+   "hash": "c08da9152a428834",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-20/",
+   "published": "2026-12-20T06:20:00+05:30",
+   "show": "math",
+   "summary": "Welcome back to Math Explained, your daily audio walkthrough of the ideas that make the digital world tick. I am your host, and today we are looking at a problem that sounds deceptively simple, yet sits at the heart of m",
+   "title": "Dec 20 · Explainer: Reservoir Sampling: The Art of Fair Selection in a Streaming World",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-20.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "math/2026-10-19": {
@@ -10858,6 +10933,21 @@
    "summary": "Welcome back to Neuroscience Explained, the daily series for My Daily Clippings where we pull back the hood on the most complex machine in the known universe, one component at a time. I am your host, and today we are loo",
    "title": "Dec 19 · Explainer: Homeostatic Plasticity: How Your Brain Maintains Stability While Changing",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-19.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-20": {
+   "bytes": 4766073,
+   "date": "2026-12-20",
+   "duration": 793,
+   "guid": "neuroscience-explained/2026-12-20",
+   "hash": "5888888b5de2cf14",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-20/",
+   "published": "2026-12-20T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Welcome back to Neuroscience Explained, your daily look at how the brain and nervous system work from first principles. I am your host, and today we are looking at a hardware interface problem that every software enginee",
+   "title": "Dec 20 · Explainer: Neuromuscular Junctions: The Ultimate Analog-to-Digital Protocol Converter",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-20.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -13800,6 +13890,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-19.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-20": {
+   "bytes": 4156028,
+   "date": "2026-12-20",
+   "duration": 692,
+   "guid": "system-design-interviews/2026-12-20",
+   "hash": "fce32f0ac926c241",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-20/",
+   "published": "2026-12-20T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "Here are the key terms and patterns to remember from this problem:",
+   "title": "Dec 20 · Interview: Design a Voice Assistant like Alexa",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-20.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -14728,6 +14833,21 @@
    "summary": "Welcome back to System Design Explained. Imagine you have completely rewritten the core pricing engine of your e-commerce platform. The old engine was a monolith of legacy code, and the new one is a lean, distributed ser",
    "title": "Dec 19 · Explainer: Shadow Testing: DeRisking High-Stakes Deployments at Scale",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-19.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-20": {
+   "bytes": 3708774,
+   "date": "2026-12-20",
+   "duration": 617,
+   "guid": "system-design/2026-12-20",
+   "hash": "8d0829c260a263f2",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-20/",
+   "published": "2026-12-20T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine a bustling restaurant kitchen during the dinner rush. The kitchen has ten chefs on duty, each capable of cooking one meal at a time. Orders pour in from the dining room at a rate of fifty per minute. In the begin",
+   "title": "Dec 20 · Explainer: Thread Pools and Resource Exhaustion: Keeping Services Alive Under Load",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-20.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {

@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/history.xml" rel="self" type="application/rss+xml"/>
     <description>One history topic explained every day, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 02:10:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:00:41 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One history topic explained every day, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/history.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 20 · Explainer: The Indus Water Treaty: Engineering a Hydrological Peace</title>
+      <guid isPermaLink="false">history/2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-20/</link>
+      <description><![CDATA[Imagine you are sitting in a room in Karachi, Pakistan, in the nineteen fifties. You turn on your kitchen tap, and nothing comes out. You look out the window at the vast, green plains of Punjab, the breadbasket of the su<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-20/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-20.mp3" length="4435095" type="audio/mpeg"/>
+      <itunes:duration>12:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 19 · Explainer: The Pataliputra Municipal Administration: Ancient India's Urban Operating System</title>
       <guid isPermaLink="false">history/2026-12-19</guid>
