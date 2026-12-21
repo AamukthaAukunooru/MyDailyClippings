@@ -2475,6 +2475,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-20.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-21": {
+   "bytes": 3889240,
+   "date": "2026-12-21",
+   "duration": 647,
+   "guid": "astronomy-explained/2026-12-21",
+   "hash": "1a8fa2c71c5f15e2",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-21/",
+   "published": "2026-12-21T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Welcome back to Astronomy Explained, your daily audio journey through the cosmos for the curious software engineer. I am your host, and today we are looking up at something we see every single day, yet take entirely for",
+   "title": "Dec 21 · Explainer: The Rayleigh Scattering Problem: Why the Sky is Blue and Sunsets are Red",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-21.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4708,6 +4723,21 @@
    "summary": "Welcome back to another episode of DSA Explained, the daily learning series from My Daily Clippings. I am your guide as we break down data structures and algorithms from first principles, one problem at a time, for your",
    "title": "Dec 20 · Explainer: K Closest Points to Origin",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-20.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-21": {
+   "bytes": 3893109,
+   "date": "2026-12-21",
+   "duration": 648,
+   "guid": "dsa-patterns/2026-12-21",
+   "hash": "6731f6e95346cbec",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-21/",
+   "published": "2026-12-21T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, right here on My Daily Clippings. I am your guide as we break down data structures and algorithms from first principles, one classic problem at a time. Imagine you are si",
+   "title": "Dec 21 · Explainer: 3Sum: Mastering the Sorted Two Pointer Pattern",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-21.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7695,6 +7725,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-20.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-21": {
+   "bytes": 3456244,
+   "date": "2026-12-21",
+   "duration": 575,
+   "guid": "history/2026-12-21",
+   "hash": "9a84b61f1c86b967",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-21/",
+   "published": "2026-12-21T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine standing outside on a clear summer day, looking up at a brilliant blue dome. Now, ask yourself a deceptively simple question. If the light coming directly from the sun is white, and the gases in our atmosphere ar",
+   "title": "Dec 21 · Explainer: The Tyndall Effect: How a Victorian Physicist Explained the Blue Sky and Global Warming",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-21.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -9345,6 +9390,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-20.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "math-explained/2026-12-21": {
+   "bytes": 4382917,
+   "date": "2026-12-21",
+   "duration": 730,
+   "guid": "math-explained/2026-12-21",
+   "hash": "5e891b3e9af39a75",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-21/",
+   "published": "2026-12-21T06:20:00+05:30",
+   "show": "math",
+   "summary": "Welcome back to Math Explained, the daily series for My Daily Clippings where we pull back the curtain on the mathematics powering our digital world. I am your host, and today we are looking at a brilliant piece of appli",
+   "title": "Dec 21 · Explainer: Bloom Filters: Probabilistic Data Structures for Fast Lookups",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-21.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "math/2026-10-19": {
    "bytes": 1645271,
    "date": "2026-10-19",
@@ -10948,6 +11008,21 @@
    "summary": "Welcome back to Neuroscience Explained, your daily look at how the brain and nervous system work from first principles. I am your host, and today we are looking at a hardware interface problem that every software enginee",
    "title": "Dec 20 · Explainer: Neuromuscular Junctions: The Ultimate Analog-to-Digital Protocol Converter",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-20.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-21": {
+   "bytes": 4282025,
+   "date": "2026-12-21",
+   "duration": 713,
+   "guid": "neuroscience-explained/2026-12-21",
+   "hash": "f19d51391ba6cb9c",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-21/",
+   "published": "2026-12-21T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine writing a massive software application. Every day, you add new features, write helper functions, and spin up experimental modules. If you never delete code, your repository becomes bloated. Unused libraries consu",
+   "title": "Dec 21 · Explainer: Synaptic Pruning: Your Brain's Garbage Collector and Optimizer",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-21.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -13905,6 +13980,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-20.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-21": {
+   "bytes": 4199294,
+   "date": "2026-12-21",
+   "duration": 699,
+   "guid": "system-design-interviews/2026-12-21",
+   "hash": "921693e301a821ca",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-21/",
+   "published": "2026-12-21T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "",
+   "title": "Dec 21 · Interview: Design a Distributed Task Scheduler like Celery or Airflow",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-21.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -14848,6 +14938,21 @@
    "summary": "Imagine a bustling restaurant kitchen during the dinner rush. The kitchen has ten chefs on duty, each capable of cooking one meal at a time. Orders pour in from the dining room at a rate of fifty per minute. In the begin",
    "title": "Dec 20 · Explainer: Thread Pools and Resource Exhaustion: Keeping Services Alive Under Load",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-20.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-21": {
+   "bytes": 4060634,
+   "date": "2026-12-21",
+   "duration": 676,
+   "guid": "system-design/2026-12-21",
+   "hash": "5a4fda691fd167aa",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-21/",
+   "published": "2026-12-21T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine your backend service is cruising along, processing fifty thousand requests per second with room to spare. Suddenly, your p99 latency spikes from ten milliseconds to two seconds. CPU usage drops to near zero for h",
+   "title": "Dec 21 · Explainer: Garbage Collection Tuning and Memory Management in High-Performance Systems",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-21.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {
