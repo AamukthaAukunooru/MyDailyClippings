@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/astronomy.xml" rel="self" type="application/rss+xml"/>
     <description>Daily astronomy news plus a daily explainer, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:05:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:09:40 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily astronomy news plus a daily explainer, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/astronomy.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 22 · Explainer: The Chandrasekhar Mass Limit: Why White Dwarfs Have a Weight Limit</title>
+      <guid isPermaLink="false">astronomy-explained/2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-22/</link>
+      <description><![CDATA[Welcome back to Astronomy Explained, your daily audio guide to the universe. I am your host, and today we are looking at a fundamental speed limit of nature, not for particles racing through space, but for dead stars. If<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-22/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-22.mp3" length="3306459" type="audio/mpeg"/>
+      <itunes:duration>9:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 21 · Explainer: The Rayleigh Scattering Problem: Why the Sky is Blue and Sunsets are Red</title>
       <guid isPermaLink="false">astronomy-explained/2026-12-21</guid>
