@@ -2505,6 +2505,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-22.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-23": {
+   "bytes": 4514827,
+   "date": "2026-12-23",
+   "duration": 752,
+   "guid": "astronomy-explained/2026-12-23",
+   "hash": "e1db48440046027d",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-23/",
+   "published": "2026-12-23T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Welcome back to Astronomy Explained, your daily audio journey through the cosmos. I am your host, and today we are looking at a topic that sits right at the intersection of fluid dynamics, electromagnetism, and the safet",
+   "title": "Dec 23 · Explainer: Magnetopause Reconnection: How Solar Wind Breaches Earth's Magnetic Shield",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-23.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4768,6 +4783,21 @@
    "summary": "Welcome back to DSA Explained, your daily audio guide to mastering data structures and algorithms for coding interviews. I am your host, and today we are looking at a classic interview problem that looks deceptively simp",
    "title": "Dec 22 · Explainer: Validate Binary Search Tree (LeetCode 98, Medium)",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-22.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-23": {
+   "bytes": 4081348,
+   "date": "2026-12-23",
+   "duration": 679,
+   "guid": "dsa-patterns/2026-12-23",
+   "hash": "6e0b86f1c08b91d6",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-23/",
+   "published": "2026-12-23T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Imagine you are standing on the ground, looking up at a magnificent architectural pyramid. You want to count the people inside, but you want to do it systematically. Instead of scrambling wildly from room to room, up and",
+   "title": "Dec 23 · Explainer: Binary Tree Level Order Traversal",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-23.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7785,6 +7815,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-22.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-23": {
+   "bytes": 4087867,
+   "date": "2026-12-23",
+   "duration": 680,
+   "guid": "history/2026-12-23",
+   "hash": "503f4b588cfcd03b",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-23/",
+   "published": "2026-12-23T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine walking through a dusty, open-air archaeological complex in the capital of India. You see ruins, red sandstone arches, and tombs left behind by centuries of conquering dynasties. Standing right in the middle of t",
+   "title": "Dec 23 · Explainer: The Iron Gate of Delhi: Ancient India's Rustless Metallurgy Masterclass",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-23.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -9465,6 +9510,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-22.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "math-explained/2026-12-23": {
+   "bytes": 3870618,
+   "date": "2026-12-23",
+   "duration": 644,
+   "guid": "math-explained/2026-12-23",
+   "hash": "aee0988dd337319c",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-23/",
+   "published": "2026-12-23T06:20:00+05:30",
+   "show": "math",
+   "summary": "Imagine you run the backend for a massive web browser like Chrome, checking every single website a user visits against a global list of known malicious domains. This list has billions of entries. Every time a user clicks",
+   "title": "Dec 23 · Explainer: Bloom Filters: Testing Membership with Tiny Memory",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-23.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "math/2026-10-19": {
    "bytes": 1645271,
    "date": "2026-10-19",
@@ -11098,6 +11158,21 @@
    "summary": "Imagine sitting at your desk, fully engrossed in a dense block of code, when a tiny insect suddenly darts across the corner of your computer screen. Before you even consciously realize what it is, your head whips around",
    "title": "Dec 22 · Explainer: The Optic Tectum: Your Brain's Ancient Target-Tracking Radar",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-22.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-23": {
+   "bytes": 3814859,
+   "date": "2026-12-23",
+   "duration": 635,
+   "guid": "neuroscience-explained/2026-12-23",
+   "hash": "4fba200ba1722bc4",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-23/",
+   "published": "2026-12-23T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine you are walking down a quiet path, deep in thought, when something suddenly darts into the corner of your vision. Before your conscious mind even registers what the object is, your head whips around, your eyes sn",
+   "title": "Dec 23 · Explainer: The Superior Colliculus: Your Brain's Fast Multimodal Reflex Router",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-23.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -14085,6 +14160,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-22.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-23": {
+   "bytes": 4543207,
+   "date": "2026-12-23",
+   "duration": 756,
+   "guid": "system-design-interviews/2026-12-23",
+   "hash": "4ce97ddf6621b83c",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-23/",
+   "published": "2026-12-23T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "1. Conflict-free Replicated Data Types, or CRDTs, for decentralized, lock-free concurrent merging of state.",
+   "title": "Dec 23 · Interview: Design a Collaborative Whiteboard like Miro",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-23.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -15058,6 +15148,21 @@
    "summary": "Picture this. You are building a high frequency trading platform or a modern network proxy that needs to handle millions of requests per second with microsecond predictable latency. You buy a sixty-four core server, writ",
    "title": "Dec 22 · Explainer: Thread-per-Core Architecture: Ditching Threads for Maximum Performance",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-22.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-23": {
+   "bytes": 3714107,
+   "date": "2026-12-23",
+   "duration": 618,
+   "guid": "system-design/2026-12-23",
+   "hash": "116119438b8be8db",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-23/",
+   "published": "2026-12-23T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Picture this. You are running a high-performance trading platform, a real-time messaging gateway, or a massive caching layer. Your hardware has sixty-four physical CPU cores and one hundred twenty-eight gigabytes of RAM.",
+   "title": "Dec 23 · Explainer: Thread-per-Core Architecture: Ditching Threads for Maximum Performance",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-23.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {

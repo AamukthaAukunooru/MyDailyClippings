@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/history.xml" rel="self" type="application/rss+xml"/>
     <description>One history topic explained every day, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:09:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:32:06 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One history topic explained every day, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/history.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 23 · Explainer: The Iron Gate of Delhi: Ancient India's Rustless Metallurgy Masterclass</title>
+      <guid isPermaLink="false">history/2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-23/</link>
+      <description><![CDATA[Imagine walking through a dusty, open-air archaeological complex in the capital of India. You see ruins, red sandstone arches, and tombs left behind by centuries of conquering dynasties. Standing right in the middle of t<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-23/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-23.mp3" length="4087867" type="audio/mpeg"/>
+      <itunes:duration>11:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 22 · Explainer: The Great Trigonometrical Survey: Mapping India with Math and Mountain Peaks</title>
       <guid isPermaLink="false">history/2026-12-22</guid>
