@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/history.xml" rel="self" type="application/rss+xml"/>
     <description>One history topic explained every day, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:32:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:33:06 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One history topic explained every day, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/history.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 24 · Explainer: The Bessemer Process: Engineering Steel at Scale and Forging the Modern World</title>
+      <guid isPermaLink="false">history/2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-24/</link>
+      <description><![CDATA[Imagine sitting in a quiet, brick-lined laboratory in mid-nineteenth-century England, watching a massive, egg-shaped vessel lined with refractory clay roar like a dragon. Inside that vessel, five tons of molten pig iron<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-24/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-24.mp3" length="5671871" type="audio/mpeg"/>
+      <itunes:duration>15:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 23 · Explainer: The Iron Gate of Delhi: Ancient India's Rustless Metallurgy Masterclass</title>
       <guid isPermaLink="false">history/2026-12-23</guid>

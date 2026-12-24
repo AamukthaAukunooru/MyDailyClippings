@@ -2520,6 +2520,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-23.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-24": {
+   "bytes": 4876600,
+   "date": "2026-12-24",
+   "duration": 812,
+   "guid": "astronomy-explained/2026-12-24",
+   "hash": "3dc6c1e091131d77",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-24/",
+   "published": "2026-12-24T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Imagine you are driving an electric car down a completely empty highway at night. You pass the last streetlamp of the last suburb, and the pavement stretches ahead into total darkness. You drive for one mile, then ten, t",
+   "title": "Dec 24 · Explainer: The Oort Cloud: The Solar System's Frozen Edge",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-24.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4798,6 +4813,21 @@
    "summary": "Imagine you are standing on the ground, looking up at a magnificent architectural pyramid. You want to count the people inside, but you want to do it systematically. Instead of scrambling wildly from room to room, up and",
    "title": "Dec 23 · Explainer: Binary Tree Level Order Traversal",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-23.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-24": {
+   "bytes": 3300390,
+   "date": "2026-12-24",
+   "duration": 549,
+   "guid": "dsa-patterns/2026-12-24",
+   "hash": "9801426336d8300e",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-24/",
+   "published": "2026-12-24T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, your daily audio guide to mastering data structures and algorithms for coding interviews. I am your host, and today we are tackling a classic medium problem from the Grin",
+   "title": "Dec 24 · Explainer: Clone Graph: Navigating Networks and Deep Copies",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-24.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7830,6 +7860,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-23.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-24": {
+   "bytes": 5671871,
+   "date": "2026-12-24",
+   "duration": 944,
+   "guid": "history/2026-12-24",
+   "hash": "aac0bec75c37df0a",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-24/",
+   "published": "2026-12-24T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine sitting in a quiet, brick-lined laboratory in mid-nineteenth-century England, watching a massive, egg-shaped vessel lined with refractory clay roar like a dragon. Inside that vessel, five tons of molten pig iron",
+   "title": "Dec 24 · Explainer: The Bessemer Process: Engineering Steel at Scale and Forging the Modern World",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-24.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -9525,6 +9570,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-23.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "math-explained/2026-12-24": {
+   "bytes": 4303785,
+   "date": "2026-12-24",
+   "duration": 716,
+   "guid": "math-explained/2026-12-24",
+   "hash": "4917692a1e975166",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-24/",
+   "published": "2026-12-24T06:20:00+05:30",
+   "show": "math",
+   "summary": "Welcome back to Math Explained, your daily drop of mathematical intuition for the curious software engineer. I am your host, and today we are looking at a piece of machinery that quietly powers much of our modern industr",
+   "title": "Dec 24 · Explainer: The Simplex Method: Navigating High-Dimensional Convex Polyhedra",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-24.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "math/2026-10-19": {
    "bytes": 1645271,
    "date": "2026-10-19",
@@ -11173,6 +11233,21 @@
    "summary": "Imagine you are walking down a quiet path, deep in thought, when something suddenly darts into the corner of your vision. Before your conscious mind even registers what the object is, your head whips around, your eyes sn",
    "title": "Dec 23 · Explainer: The Superior Colliculus: Your Brain's Fast Multimodal Reflex Router",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-23.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-24": {
+   "bytes": 4999301,
+   "date": "2026-12-24",
+   "duration": 832,
+   "guid": "neuroscience-explained/2026-12-24",
+   "hash": "586380aaa9ff2c3d",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-24/",
+   "published": "2026-12-24T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Picture this. You are deep in a complex debugging session. Your screen is full of terminal windows, logs are flying by, and your mental model of the system is humming along. Suddenly, a Slack notification pops up with a",
+   "title": "Dec 24 · Explainer: The Locus Coeruleus: Your Brain's Emergency Alert System and Focus Controller",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-24.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -15163,6 +15238,21 @@
    "summary": "Picture this. You are running a high-performance trading platform, a real-time messaging gateway, or a massive caching layer. Your hardware has sixty-four physical CPU cores and one hundred twenty-eight gigabytes of RAM.",
    "title": "Dec 23 · Explainer: Thread-per-Core Architecture: Ditching Threads for Maximum Performance",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-23.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-24": {
+   "bytes": 4225977,
+   "date": "2026-12-24",
+   "duration": 703,
+   "guid": "system-design/2026-12-24",
+   "hash": "68ef5901edb458d5",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-24/",
+   "published": "2026-12-24T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine you are editing a shared document on Google Docs, or collaborating on a fast-paced code repository with developers scattered across Tokyo, London, and San Francisco. Now, imagine doing this without a central serv",
+   "title": "Dec 24 · Explainer: Vector Clocks and Distributed Versioning: Resolving Conflicts Without a Central Clock",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-24.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {
