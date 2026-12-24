@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/sd-interviews.xml" rel="self" type="application/rss+xml"/>
     <description>A daily mock system design interview for two voices, from URL shortener to YouTube and Uber. Same answer template every time, with every pattern named out loud.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:32:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:26:24 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>A daily mock system design interview for two voices, from URL shortener to YouTube and Uber. Same answer template every time, with every pattern named out loud.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/sd-interviews.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 24 · Interview: Design an Online Multiplayer Game Backend</title>
+      <guid isPermaLink="false">system-design-interviews/2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-24/</link>
+      <description><![CDATA[1. Clear separation of concerns between persistent database state and ephemeral in memory game state.<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-24/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-24.mp3" length="4258232" type="audio/mpeg"/>
+      <itunes:duration>11:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 23 · Interview: Design a Collaborative Whiteboard like Miro</title>
       <guid isPermaLink="false">system-design-interviews/2026-12-23</guid>

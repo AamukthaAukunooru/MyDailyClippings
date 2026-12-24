@@ -14250,6 +14250,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-23.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-24": {
+   "bytes": 4258232,
+   "date": "2026-12-24",
+   "duration": 709,
+   "guid": "system-design-interviews/2026-12-24",
+   "hash": "5550c3e962c90175",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-24/",
+   "published": "2026-12-24T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "1. Clear separation of concerns between persistent database state and ephemeral in memory game state.",
+   "title": "Dec 24 · Interview: Design an Online Multiplayer Game Backend",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-24.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
