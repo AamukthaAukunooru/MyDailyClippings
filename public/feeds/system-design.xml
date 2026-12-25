@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/system-design.xml" rel="self" type="application/rss+xml"/>
     <description>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 03:33:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:30:07 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/system-design.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 25 · Explainer: Thread-per-Core Architecture: Ditching Threads for Maximum Performance</title>
+      <guid isPermaLink="false">system-design/2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-25/</link>
+      <description><![CDATA[Imagine you are running a high frequency trading desk or an ultra low latency message broker. Your system needs to process millions of requests every second with single digit microsecond tail latencies. You buy the newes<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-25/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-25.mp3" length="4170034" type="audio/mpeg"/>
+      <itunes:duration>11:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 24 · Explainer: Vector Clocks and Distributed Versioning: Resolving Conflicts Without a Central Clock</title>
       <guid isPermaLink="false">system-design/2026-12-24</guid>

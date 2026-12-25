@@ -2535,6 +2535,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-24.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-25": {
+   "bytes": 4022408,
+   "date": "2026-12-25",
+   "duration": 670,
+   "guid": "astronomy-explained/2026-12-25",
+   "hash": "5645e757243cadd8",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-25/",
+   "published": "2026-12-25T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Imagine you are a software engineer building a system you expect to run for a few years. You write your telemetry routines, test them against every edge case, and launch the hardware into the void. Now, fast forward thir",
+   "title": "Dec 25 · Explainer: The Pioneer Anomaly: The Great Acceleration Mystery",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-25.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4828,6 +4843,21 @@
    "summary": "Welcome back to another episode of DSA Explained, your daily audio guide to mastering data structures and algorithms for coding interviews. I am your host, and today we are tackling a classic medium problem from the Grin",
    "title": "Dec 24 · Explainer: Clone Graph: Navigating Networks and Deep Copies",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-24.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-25": {
+   "bytes": 3490068,
+   "date": "2026-12-25",
+   "duration": 581,
+   "guid": "dsa-patterns/2026-12-25",
+   "hash": "f057c43d78a3e1d7",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-25/",
+   "published": "2026-12-25T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, right here on My Daily Clippings. I am your guide through the wonderful world of data structures and algorithms, and today we are tackling a classic interview favorite, *",
+   "title": "Dec 25 · Explainer: Evaluate Reverse Polish Notation",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-25.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7875,6 +7905,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-24.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-25": {
+   "bytes": 4228125,
+   "date": "2026-12-25",
+   "duration": 704,
+   "guid": "history/2026-12-25",
+   "hash": "cdcf76edea2aa0b5",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-25/",
+   "published": "2026-12-25T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine sitting on a sunlit beach in southern India, or Sri Lanka, or Indonesia, completely unaware that a thousand miles away, the floor of the Indian Ocean has just violently snapped. Two tectonic plates, locked in a f",
+   "title": "Dec 25 · Explainer: The Indian Ocean Tsunami Warning System: Engineering a Continental Safety Net",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-25.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -9585,6 +9630,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-24.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "math-explained/2026-12-25": {
+   "bytes": 3869900,
+   "date": "2026-12-25",
+   "duration": 644,
+   "guid": "math-explained/2026-12-25",
+   "hash": "0a93d2b932220b67",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-25/",
+   "published": "2026-12-25T06:20:00+05:30",
+   "show": "math",
+   "summary": "Welcome to another episode of Math Explained. Imagine you are writing a high performance three dimensional game engine in the late nineteen nineties. Your code needs to calculate millions of vectors per second, normalizi",
+   "title": "Dec 25 · Explainer: The Fast Inverse Square Root: A Bit-Level Magic Trick",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-25.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "math/2026-10-19": {
    "bytes": 1645271,
    "date": "2026-10-19",
@@ -11248,6 +11308,21 @@
    "summary": "Picture this. You are deep in a complex debugging session. Your screen is full of terminal windows, logs are flying by, and your mental model of the system is humming along. Suddenly, a Slack notification pops up with a",
    "title": "Dec 24 · Explainer: The Locus Coeruleus: Your Brain's Emergency Alert System and Focus Controller",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-24.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-25": {
+   "bytes": 3870787,
+   "date": "2026-12-25",
+   "duration": 644,
+   "guid": "neuroscience-explained/2026-12-25",
+   "hash": "4a13a07f31d74800",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-25/",
+   "published": "2026-12-25T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Have you ever tried to ride a bicycle with crossed handlebars, where turning left makes the front wheel turn right, and immediately fallen flat on your face?",
+   "title": "Dec 25 · Explainer: Spinocerebellar Adaptation: How Your Brain Quick-Patches Motor Code",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-25.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -14265,6 +14340,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-24.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-25": {
+   "bytes": 5218376,
+   "date": "2026-12-25",
+   "duration": 869,
+   "guid": "system-design-interviews/2026-12-25",
+   "hash": "740999dfe43eef9c",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-25/",
+   "published": "2026-12-25T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "Let us dive straight into it today. We want to design an online collaborative spreadsheet service like Google Sheets, where multiple users can edit the same workbook simultaneously in real time, see each other's cell sel",
+   "title": "Dec 25 · Interview: Design an Online Collaborative Spreadsheet",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-25.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -15268,6 +15358,21 @@
    "summary": "Imagine you are editing a shared document on Google Docs, or collaborating on a fast-paced code repository with developers scattered across Tokyo, London, and San Francisco. Now, imagine doing this without a central serv",
    "title": "Dec 24 · Explainer: Vector Clocks and Distributed Versioning: Resolving Conflicts Without a Central Clock",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-24.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-25": {
+   "bytes": 4170034,
+   "date": "2026-12-25",
+   "duration": 694,
+   "guid": "system-design/2026-12-25",
+   "hash": "3a304cdff7764cd8",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-25/",
+   "published": "2026-12-25T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine you are running a high frequency trading desk or an ultra low latency message broker. Your system needs to process millions of requests every second with single digit microsecond tail latencies. You buy the newes",
+   "title": "Dec 25 · Explainer: Thread-per-Core Architecture: Ditching Threads for Maximum Performance",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-25.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {
