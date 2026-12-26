@@ -14430,6 +14430,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-25.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-26": {
+   "bytes": 4754233,
+   "date": "2026-12-26",
+   "duration": 791,
+   "guid": "system-design-interviews/2026-12-26",
+   "hash": "2f62024b4d384e4b",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-26/",
+   "published": "2026-12-26T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "",
+   "title": "Dec 26 · Interview: Design an Online Collaborative Spreadsheet",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-26.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
