@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/astronomy.xml" rel="self" type="application/rss+xml"/>
     <description>Daily astronomy news plus a daily explainer, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:30:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:12:23 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily astronomy news plus a daily explainer, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/astronomy.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 26 · Explainer: The Tolman-Oppenheimer-Volkoff Limit: The Physics Preventing Infinite Collapse</title>
+      <guid isPermaLink="false">astronomy-explained/2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-26/</link>
+      <description><![CDATA[Welcome to another episode of Astronomy Explained, your daily audio journey through the cosmos. I am your host, and today we are looking down into the crushing depths of the stellar graveyard, specifically at the mathema<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-26/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-26.mp3" length="4316921" type="audio/mpeg"/>
+      <itunes:duration>11:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 25 · Explainer: The Pioneer Anomaly: The Great Acceleration Mystery</title>
       <guid isPermaLink="false">astronomy-explained/2026-12-25</guid>

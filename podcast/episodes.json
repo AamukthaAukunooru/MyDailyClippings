@@ -2550,6 +2550,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-25.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-26": {
+   "bytes": 4316921,
+   "date": "2026-12-26",
+   "duration": 719,
+   "guid": "astronomy-explained/2026-12-26",
+   "hash": "b2a3b9f2bbfff6fe",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-26/",
+   "published": "2026-12-26T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Welcome to another episode of Astronomy Explained, your daily audio journey through the cosmos. I am your host, and today we are looking down into the crushing depths of the stellar graveyard, specifically at the mathema",
+   "title": "Dec 26 · Explainer: The Tolman-Oppenheimer-Volkoff Limit: The Physics Preventing Infinite Collapse",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-26.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4858,6 +4873,21 @@
    "summary": "Welcome back to another episode of DSA Explained, right here on My Daily Clippings. I am your guide through the wonderful world of data structures and algorithms, and today we are tackling a classic interview favorite, *",
    "title": "Dec 25 · Explainer: Evaluate Reverse Polish Notation",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-25.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-26": {
+   "bytes": 3750129,
+   "date": "2026-12-26",
+   "duration": 624,
+   "guid": "dsa-patterns/2026-12-26",
+   "hash": "c143966b0d90487b",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-26/",
+   "published": "2026-12-26T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, right here on My Daily Clippings. I am your host, and today we are tackling a classic interview favorite, LeetCode 155, the **Min Stack**.",
+   "title": "Dec 26 · Explainer: Min Stack: Constant Time Minimums Using Auxiliary Storage",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-26.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -7920,6 +7950,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-25.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-26": {
+   "bytes": 4015640,
+   "date": "2026-12-26",
+   "duration": 668,
+   "guid": "history/2026-12-26",
+   "hash": "0aff73740fd4014f",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-26/",
+   "published": "2026-12-26T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine sitting in a mud-brick hut in a remote village in nineteenth-century South Asia. It is a quiet morning, but that quiet is about to be interrupted by the arrival of a colonial official holding a ledger, a pen, and",
+   "title": "Dec 26 · Explainer: The Census of India: Engineering a Continental Data Pipeline",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-26.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -9645,6 +9690,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-25.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "math-explained/2026-12-26": {
+   "bytes": 4360016,
+   "date": "2026-12-26",
+   "duration": 726,
+   "guid": "math-explained/2026-12-26",
+   "hash": "928c5e0c17a33bfe",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-26/",
+   "published": "2026-12-26T06:20:00+05:30",
+   "show": "math",
+   "summary": "Welcome to another episode of Math Explained. Imagine you are building a massive distributed database for a global chat application. You have one thousand servers spread across the world, and millions of users sending me",
+   "title": "Dec 26 · Explainer: The Hash Function and Consistent Hashing: How Distributed Systems Stay Balanced",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-26.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "math/2026-10-19": {
    "bytes": 1645271,
    "date": "2026-10-19",
@@ -11323,6 +11383,21 @@
    "summary": "Have you ever tried to ride a bicycle with crossed handlebars, where turning left makes the front wheel turn right, and immediately fallen flat on your face?",
    "title": "Dec 25 · Explainer: Spinocerebellar Adaptation: How Your Brain Quick-Patches Motor Code",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-25.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-26": {
+   "bytes": 3548035,
+   "date": "2026-12-26",
+   "duration": 591,
+   "guid": "neuroscience-explained/2026-12-26",
+   "hash": "2584b68784b17aa7",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-26/",
+   "published": "2026-12-26T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Have you ever wondered how a sheet of tissue roughly the thickness of a thick greeting card, crumpled up to fit inside your skull, manages to handle everything from writing a compiler to appreciating jazz, all while runn",
+   "title": "Dec 26 · Explainer: Cortical Columns: The Brain's Modular Microprocessors",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-26.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -15373,6 +15448,21 @@
    "summary": "Imagine you are running a high frequency trading desk or an ultra low latency message broker. Your system needs to process millions of requests every second with single digit microsecond tail latencies. You buy the newes",
    "title": "Dec 25 · Explainer: Thread-per-Core Architecture: Ditching Threads for Maximum Performance",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-25.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-26": {
+   "bytes": 4680885,
+   "date": "2026-12-26",
+   "duration": 779,
+   "guid": "system-design/2026-12-26",
+   "hash": "ed9d61ab6bfe320a",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-26/",
+   "published": "2026-12-26T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine you are running a high-frequency trading firm, a massive video streaming platform like Netflix, or a real-time log aggregation pipeline processing millions of events every single second. Your application needs to",
+   "title": "Dec 26 · Explainer: Zero-Copy Architecture: Bypassing the Kernel to Maximize Network Throughput",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-26.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {
