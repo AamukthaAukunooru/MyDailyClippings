@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/history.xml" rel="self" type="application/rss+xml"/>
     <description>One history topic explained every day, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 03:12:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 02:33:49 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One history topic explained every day, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/history.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 27 · Explainer: The Ajmer Sharif Dargah: Engineering a Spiritual Architecture of Pluralism</title>
+      <guid isPermaLink="false">history/2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-27/</link>
+      <description><![CDATA[Imagine walking into a sprawling medieval courtyard in the heart of Rajasthan, where the air is thick with the scent of burning sandalwood, rose water, and slow-cooked lentils, and where the soundscape is a seamless weav<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-27/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-27.mp3" length="4628698" type="audio/mpeg"/>
+      <itunes:duration>12:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 26 · Explainer: The Census of India: Engineering a Continental Data Pipeline</title>
       <guid isPermaLink="false">history/2026-12-26</guid>
