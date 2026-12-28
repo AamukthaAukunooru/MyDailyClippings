@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/system-design.xml" rel="self" type="application/rss+xml"/>
     <description>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:33:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:59:23 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/system-design.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 28 · Explainer: Consistent Snapshot Isolation: Seeing the Database at a Single Point in Time</title>
+      <guid isPermaLink="false">system-design/2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-28/</link>
+      <description><![CDATA[Imagine you are running an end of month financial report across a database with millions of accounts. You need to calculate the exact sum of all balances in the system. While your query is running, millions of dollars ar<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-28/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-28.mp3" length="4183446" type="audio/mpeg"/>
+      <itunes:duration>11:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 27 · Explainer: Thread-per-Core Architecture: Ditching Threads for Maximum Performance</title>
       <guid isPermaLink="false">system-design/2026-12-27</guid>

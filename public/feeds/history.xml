@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/history.xml" rel="self" type="application/rss+xml"/>
     <description>One history topic explained every day, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:33:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:59:23 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One history topic explained every day, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/history.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 28 · Explainer: The Chhatrapati Shivaji Maharaj Terminus: Engineering Bombay's Gothic Gateway</title>
+      <guid isPermaLink="false">history/2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-28/</link>
+      <description><![CDATA[Picture yourself standing outside a colossal railway station in the heart of Mumbai. Dark stone arches soar into the tropical sky, crowded with rows of carved stone lions, tigers, and peacocks. Intricate stained glass wi<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-28/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-28.mp3" length="3962035" type="audio/mpeg"/>
+      <itunes:duration>10:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 27 · Explainer: The Ajmer Sharif Dargah: Engineering a Spiritual Architecture of Pluralism</title>
       <guid isPermaLink="false">history/2026-12-27</guid>

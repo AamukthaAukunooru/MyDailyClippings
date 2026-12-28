@@ -2580,6 +2580,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-27.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-28": {
+   "bytes": 4342860,
+   "date": "2026-12-28",
+   "duration": 723,
+   "guid": "astronomy-explained/2026-12-28",
+   "hash": "6c53a431aeae25f0",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-28/",
+   "published": "2026-12-28T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Imagine you are designing a satellite constellation. You place your satellites in a neat, circular orbit, perfectly tilted at a specific angle relative to the equator. You calculate the forces, you check the perturbation",
+   "title": "Dec 28 · Explainer: The Kozai-Lidov Mechanism: How Gravity Warps Orbits in Three Dimensions",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-28.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4918,6 +4933,21 @@
    "summary": "Imagine standing at the edge of a vast, pixelated ocean. As far as the eye can see, there are patches of land and stretches of open water. Your mission from mission control is simple. Count every single island.",
    "title": "Dec 27 · Explainer: Number of Islands (LeetCode 200, Medium)",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-27.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-28": {
+   "bytes": 4680877,
+   "date": "2026-12-28",
+   "duration": 779,
+   "guid": "dsa-patterns/2026-12-28",
+   "hash": "ff5b5b46a8af1f69",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-28/",
+   "published": "2026-12-28T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained for My Daily Clippings. I am your host, and today we are tackling a classic interview favorite: Course Schedule, known as LeetCode problem two zero seven. It is a medium-d",
+   "title": "Dec 28 · Explainer: Course Schedule (LeetCode 207) - Detecting Cycles in Directed Graphs",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-28.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -8010,6 +8040,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-27.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-28": {
+   "bytes": 3962035,
+   "date": "2026-12-28",
+   "duration": 659,
+   "guid": "history/2026-12-28",
+   "hash": "7df6955ab1fc3348",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-28/",
+   "published": "2026-12-28T06:20:00+05:30",
+   "show": "history",
+   "summary": "Picture yourself standing outside a colossal railway station in the heart of Mumbai. Dark stone arches soar into the tropical sky, crowded with rows of carved stone lions, tigers, and peacocks. Intricate stained glass wi",
+   "title": "Dec 28 · Explainer: The Chhatrapati Shivaji Maharaj Terminus: Engineering Bombay's Gothic Gateway",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-28.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -9765,6 +9810,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-27.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "math-explained/2026-12-28": {
+   "bytes": 3387454,
+   "date": "2026-12-28",
+   "duration": 564,
+   "guid": "math-explained/2026-12-28",
+   "hash": "c475155d692bdc53",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-28/",
+   "published": "2026-12-28T06:20:00+05:30",
+   "show": "math",
+   "summary": "Imagine you are running a massive distributed caching system, maybe for a social media platform, with one thousand cache servers spread across the globe. You need a way to decide which server stores a particular user pro",
+   "title": "Dec 28 · Explainer: Consistent Hashing: How Distributed Systems Stay Balanced",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-28.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "math/2026-10-19": {
    "bytes": 1645271,
    "date": "2026-10-19",
@@ -11473,6 +11533,21 @@
    "summary": "Imagine you are writing a massive, multithreaded backend service for a global platform. Millions of goroutines are firing concurrently, passing messages, updating shared state, and keeping things humming along with incre",
    "title": "Dec 27 · Explainer: Epileptogenesis and Seizures: When Neural Networks Fall Into Infinite Loops",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-27.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-28": {
+   "bytes": 3660617,
+   "date": "2026-12-28",
+   "duration": 609,
+   "guid": "neuroscience-explained/2026-12-28",
+   "hash": "98fea01307a8ccfb",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-28/",
+   "published": "2026-12-28T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine looking in the mirror and seeing your hands as wide as your torso, your lips swollen to the size of a dinner plate, and your entire body completely rearranged, like a surrealist sculpture crafted by a mad enginee",
+   "title": "Dec 28 · Explainer: The Somatotopic Homunculus: Your Brain's Distorted Body Map",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-28.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -15583,6 +15658,21 @@
    "summary": "Imagine you are running a high-frequency trading desk, or perhaps building a modern key-value store that needs to push millions of requests per second through a single machine. You buy a top-of-the-line server with sixty",
    "title": "Dec 27 · Explainer: Thread-per-Core Architecture: Ditching Threads for Maximum Performance",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-27.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-28": {
+   "bytes": 4183446,
+   "date": "2026-12-28",
+   "duration": 696,
+   "guid": "system-design/2026-12-28",
+   "hash": "464c5d7062348fd2",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-28/",
+   "published": "2026-12-28T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine you are running an end of month financial report across a database with millions of accounts. You need to calculate the exact sum of all balances in the system. While your query is running, millions of dollars ar",
+   "title": "Dec 28 · Explainer: Consistent Snapshot Isolation: Seeing the Database at a Single Point in Time",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-28.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {
