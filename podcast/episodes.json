@@ -2595,6 +2595,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-28.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-29": {
+   "bytes": 3653704,
+   "date": "2026-12-29",
+   "duration": 608,
+   "guid": "astronomy-explained/2026-12-29",
+   "hash": "88e9af7f25f08d77",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-29/",
+   "published": "2026-12-29T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Imagine sitting at your desk, writing code, and realizing that your server farm is drawing infinite power from a dumpster fire down the street. It sounds like pure sci-fi nonsense. Physics tells us about conservation law",
+   "title": "Dec 29 · Explainer: The Penrose Process: Stepping Stones to Black Hole Energy Extraction",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-29.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4948,6 +4963,21 @@
    "summary": "Welcome back to another episode of DSA Explained for My Daily Clippings. I am your host, and today we are tackling a classic interview favorite: Course Schedule, known as LeetCode problem two zero seven. It is a medium-d",
    "title": "Dec 28 · Explainer: Course Schedule (LeetCode 207) - Detecting Cycles in Directed Graphs",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-28.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-29": {
+   "bytes": 3760908,
+   "date": "2026-12-29",
+   "duration": 626,
+   "guid": "dsa-patterns/2026-12-29",
+   "hash": "f516528706fd4c89",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-29/",
+   "published": "2026-12-29T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to DSA Explained, your daily audio guide to mastering data structures and algorithms one problem at a time. I am your host, and today we are tackling LeetCode problem number two hundred eight, Implement Trie",
+   "title": "Dec 29 · Explainer: Implement Trie Prefix Tree",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-29.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -8055,6 +8085,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-28.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-29": {
+   "bytes": 4193074,
+   "date": "2026-12-29",
+   "duration": 698,
+   "guid": "history/2026-12-29",
+   "hash": "d994c4fd3c0ed5da",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-29/",
+   "published": "2026-12-29T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine waking up tomorrow and discovering that your favorite software framework cannot run on any machine except the exact brand of computer it was compiled on. If you buy a new laptop, your database crashes, your web s",
+   "title": "Dec 29 · Explainer: The Standard Gauge: How Track Width Built a Continent",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-29.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -9825,6 +9870,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-28.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "math-explained/2026-12-29": {
+   "bytes": 4167287,
+   "date": "2026-12-29",
+   "duration": 694,
+   "guid": "math-explained/2026-12-29",
+   "hash": "3c4998fdfd7866c0",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-29/",
+   "published": "2026-12-29T06:20:00+05:30",
+   "show": "math",
+   "summary": "Welcome back to Math Explained, your daily drop of mathematical intuition for the curious engineer. I am your host, and today we are looking under the hood of how systems route data at wire speed. Imagine you are buildin",
+   "title": "Dec 29 · Explainer: Radix Trees and Prefix Compression: How Fast Lookups Shape the Internet",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-29.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "math/2026-10-19": {
    "bytes": 1645271,
    "date": "2026-10-19",
@@ -11548,6 +11608,21 @@
    "summary": "Imagine looking in the mirror and seeing your hands as wide as your torso, your lips swollen to the size of a dinner plate, and your entire body completely rearranged, like a surrealist sculpture crafted by a mad enginee",
    "title": "Dec 28 · Explainer: The Somatotopic Homunculus: Your Brain's Distorted Body Map",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-28.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-29": {
+   "bytes": 3966774,
+   "date": "2026-12-29",
+   "duration": 660,
+   "guid": "neuroscience-explained/2026-12-29",
+   "hash": "b94adb3c121f6d33",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-29/",
+   "published": "2026-12-29T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine you are sitting at a table with a screen in front of you. You are asked to stare straight ahead at a small dot in the exact center. For a fraction of a second, an image flashes on the far left side of the screen.",
+   "title": "Dec 29 · Explainer: Split-Brain Patients: Two Conscious Minds in One Skull",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-29.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -14610,6 +14685,36 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-27.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-28": {
+   "bytes": 5937509,
+   "date": "2026-12-28",
+   "duration": 988,
+   "guid": "system-design-interviews/2026-12-28",
+   "hash": "db5e345078fac1ae",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-28/",
+   "published": "2026-12-28T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "Let us dive straight into it. Today, we are going to design a distributed feature flag system like LaunchDarkly. We need a service that allows engineering teams to toggle features on and off in production instantly, with",
+   "title": "Dec 28 · Interview: Design a Distributed Feature Flag System",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-28.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
+  "system-design-interviews/2026-12-29": {
+   "bytes": 5582662,
+   "date": "2026-12-29",
+   "duration": 929,
+   "guid": "system-design-interviews/2026-12-29",
+   "hash": "a2c60665ae201a98",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-29/",
+   "published": "2026-12-29T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "The candidate delivered a very strong system design response by structuring the problem methodically and anticipating real-world challenges specific to e-commerce and auction platforms.",
+   "title": "Dec 29 · Interview: Design an Online Marketplace like eBay or Amazon Third-Party Seller Platform",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-29.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -15673,6 +15778,21 @@
    "summary": "Imagine you are running an end of month financial report across a database with millions of accounts. You need to calculate the exact sum of all balances in the system. While your query is running, millions of dollars ar",
    "title": "Dec 28 · Explainer: Consistent Snapshot Isolation: Seeing the Database at a Single Point in Time",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-28.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-29": {
+   "bytes": 3639426,
+   "date": "2026-12-29",
+   "duration": 606,
+   "guid": "system-design/2026-12-29",
+   "hash": "e95ebfa1d43a2130",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-29/",
+   "published": "2026-12-29T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Picture this. You are building an ultra-low-latency trading platform, a high-frequency matching engine, or perhaps a massive in-memory caching cluster that needs to push tens of millions of packets per second through a s",
+   "title": "Dec 29 · Explainer: Kernel Bypass: Squeezing Microseconds Out of Network I/O",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-29.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {

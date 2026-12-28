@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/system-design.xml" rel="self" type="application/rss+xml"/>
     <description>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:59:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:23:48 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One system design or software engineering concept explained every day: distributed systems, databases, performance and architecture.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/system-design.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 29 · Explainer: Kernel Bypass: Squeezing Microseconds Out of Network I/O</title>
+      <guid isPermaLink="false">system-design/2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-29/</link>
+      <description><![CDATA[Picture this. You are building an ultra-low-latency trading platform, a high-frequency matching engine, or perhaps a massive in-memory caching cluster that needs to push tens of millions of packets per second through a s<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-29/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-29.mp3" length="3639426" type="audio/mpeg"/>
+      <itunes:duration>10:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 28 · Explainer: Consistent Snapshot Isolation: Seeing the Database at a Single Point in Time</title>
       <guid isPermaLink="false">system-design/2026-12-28</guid>
