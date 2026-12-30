@@ -2610,6 +2610,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-29.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-30": {
+   "bytes": 4226105,
+   "date": "2026-12-30",
+   "duration": 703,
+   "guid": "astronomy-explained/2026-12-30",
+   "hash": "fc2a366fb92c63f0",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-30/",
+   "published": "2026-12-30T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Imagine tuning an oven that has been running for four billion years, but instead of a thermostat, it relies on a delicate geochemical balancing act between rocks, rain, and sky. If the oven gets too cold, greenhouse gase",
+   "title": "Dec 30 · Explainer: The Kasting Habitable Zone: Climate Feedback Loops and Planetary Survival",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -4978,6 +4993,21 @@
    "summary": "Welcome back to DSA Explained, your daily audio guide to mastering data structures and algorithms one problem at a time. I am your host, and today we are tackling LeetCode problem number two hundred eight, Implement Trie",
    "title": "Dec 29 · Explainer: Implement Trie Prefix Tree",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-29.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-30": {
+   "bytes": 3825919,
+   "date": "2026-12-30",
+   "duration": 637,
+   "guid": "dsa-patterns/2026-12-30",
+   "hash": "c198b5e315a6b99b",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-30/",
+   "published": "2026-12-30T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, the daily learning series from My Daily Clippings. I am your guide, and today we are tackling a classic interview favorite, **Product of Array Except Self**, which is Lee",
+   "title": "Dec 30 · Explainer: Product of Array Except Self",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -8100,6 +8130,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-29.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-30": {
+   "bytes": 4440175,
+   "date": "2026-12-30",
+   "duration": 739,
+   "guid": "history/2026-12-30",
+   "hash": "a7b85772fbe25910",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-30/",
+   "published": "2026-12-30T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine you are running a massive continental empire in the early nineteenth century. You collect taxes from hundreds of millions of people, you pay hundreds of thousands of soldiers across thousands of miles, and you tr",
+   "title": "Dec 30 · Explainer: The Calcutta Alipore Mint: Engineering Industrial Scale Coinage in Nineteenth-Century India",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -9885,6 +9930,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-29.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "math-explained/2026-12-30": {
+   "bytes": 4014186,
+   "date": "2026-12-30",
+   "duration": 668,
+   "guid": "math-explained/2026-12-30",
+   "hash": "7b9d4932a67c5534",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-30/",
+   "published": "2026-12-30T06:20:00+05:30",
+   "show": "math",
+   "summary": "Welcome back to Math Explained, your daily drop of mathematical intuition for a curious mind. Picture this. You are sitting at your desk, writing code for a new delivery app or a ride-sharing service, and a product manag",
+   "title": "Dec 30 · Explainer: The Haversine Formula: How Math Navigates the Globe",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "math/2026-10-19": {
    "bytes": 1645271,
    "date": "2026-10-19",
@@ -11623,6 +11683,21 @@
    "summary": "Imagine you are sitting at a table with a screen in front of you. You are asked to stare straight ahead at a small dot in the exact center. For a fraction of a second, an image flashes on the far left side of the screen.",
    "title": "Dec 29 · Explainer: Split-Brain Patients: Two Conscious Minds in One Skull",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-29.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-30": {
+   "bytes": 4040292,
+   "date": "2026-12-30",
+   "duration": 673,
+   "guid": "neuroscience-explained/2026-12-30",
+   "hash": "ebed296b1f01a492",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-30/",
+   "published": "2026-12-30T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Have you ever tried to spot a faint, distant star in the night sky, only to find that if you look at it directly, it disappears, but if you look slightly to the side, it suddenly pops into view? Or perhaps you have tuned",
+   "title": "Dec 30 · Explainer: Stochastic Resonance: How Noise Makes Weak Signals Visible",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -15793,6 +15868,21 @@
    "summary": "Picture this. You are building an ultra-low-latency trading platform, a high-frequency matching engine, or perhaps a massive in-memory caching cluster that needs to push tens of millions of packets per second through a s",
    "title": "Dec 29 · Explainer: Kernel Bypass: Squeezing Microseconds Out of Network I/O",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-29.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-30": {
+   "bytes": 3869061,
+   "date": "2026-12-30",
+   "duration": 644,
+   "guid": "system-design/2026-12-30",
+   "hash": "59fb84a29ffc551c",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-30/",
+   "published": "2026-12-30T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine you are running a high-frequency trading desk, or perhaps building a real-time messaging gateway handling millions of concurrent connections. You throw more hardware at the problem. You buy a server with sixty-fo",
+   "title": "Dec 30 · Explainer: Thread-per-Core Architecture: Ditching Threads for Maximum Performance",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {
