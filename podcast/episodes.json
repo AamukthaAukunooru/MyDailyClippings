@@ -14790,6 +14790,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-29.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-30": {
+   "bytes": 4867385,
+   "date": "2026-12-30",
+   "duration": 810,
+   "guid": "system-design-interviews/2026-12-30",
+   "hash": "07778e78a6120687",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-30/",
+   "published": "2026-12-30T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "Here are the four key terms and patterns to remember from this problem:",
+   "title": "Dec 30 · Interview: Design an Online Multiplayer Game Backend",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",

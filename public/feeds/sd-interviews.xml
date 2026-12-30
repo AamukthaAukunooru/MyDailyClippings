@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/sd-interviews.xml" rel="self" type="application/rss+xml"/>
     <description>A daily mock system design interview for two voices, from URL shortener to YouTube and Uber. Same answer template every time, with every pattern named out loud.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:23:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:09:53 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>A daily mock system design interview for two voices, from URL shortener to YouTube and Uber. Same answer template every time, with every pattern named out loud.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/sd-interviews.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 30 · Interview: Design an Online Multiplayer Game Backend</title>
+      <guid isPermaLink="false">system-design-interviews/2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-30/</link>
+      <description><![CDATA[Here are the four key terms and patterns to remember from this problem:<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-30/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-30.mp3" length="4867385" type="audio/mpeg"/>
+      <itunes:duration>13:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 29 · Interview: Design an Online Marketplace like eBay or Amazon Third-Party Seller Platform</title>
       <guid isPermaLink="false">system-design-interviews/2026-12-29</guid>
