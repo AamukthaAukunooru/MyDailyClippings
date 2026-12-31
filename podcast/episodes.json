@@ -2625,6 +2625,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2026-12-31": {
+   "bytes": 3778809,
+   "date": "2026-12-31",
+   "duration": 629,
+   "guid": "astronomy-explained/2026-12-31",
+   "hash": "578cf7358795a72e",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2026-12-31/",
+   "published": "2026-12-31T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Imagine writing an application deployment script, and you forget a single line in your resource cleanup loop, causing a background process to spawn a child process, which spawns another. Within seconds, your CPU usage hi",
+   "title": "Dec 31 · Explainer: The Runaway Greenhouse Effect: How Venus Lost Its Oceans",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-31.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -5008,6 +5023,21 @@
    "summary": "Welcome back to another episode of DSA Explained, the daily learning series from My Daily Clippings. I am your guide, and today we are tackling a classic interview favorite, **Product of Array Except Self**, which is Lee",
    "title": "Dec 30 · Explainer: Product of Array Except Self",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2026-12-31": {
+   "bytes": 4022975,
+   "date": "2026-12-31",
+   "duration": 670,
+   "guid": "dsa-patterns/2026-12-31",
+   "hash": "c11c696abb73410d",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2026-12-31/",
+   "published": "2026-12-31T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to DSA Explained, the daily series from My Daily Clippings where we turn data structures and algorithms from a stressful interview hurdle into a natural way of thinking. I am your host, and today we are tack",
+   "title": "Dec 31 · Explainer: Coin Change: Master Dynamic Programming",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-31.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -8145,6 +8175,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2026-12-31": {
+   "bytes": 2908925,
+   "date": "2026-12-31",
+   "duration": 484,
+   "guid": "history/2026-12-31",
+   "hash": "43927a1be8735ab8",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-31/",
+   "published": "2026-12-31T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine you are designing a system from scratch. Your goal is not to optimize throughput or minimize latency, but to achieve something far harder, which is to build a single, cohesive nation out of a continent of immense",
+   "title": "Dec 31 · Explainer: The Father of the Indian Constitution: B.R. Ambedkar and Engineering Social Justice",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-31.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -9945,6 +9990,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-30.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "math-explained/2026-12-31": {
+   "bytes": 4436239,
+   "date": "2026-12-31",
+   "duration": 738,
+   "guid": "math-explained/2026-12-31",
+   "hash": "26e8fc2889c79e22",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2026-12-31/",
+   "published": "2026-12-31T06:20:00+05:30",
+   "show": "math",
+   "summary": "Imagine you run the backend for a massive web browser like Chrome, checking every single website a user visits against a global list of known malicious domains. This list contains billions of URLs. Every time someone typ",
+   "title": "Dec 31 · Explainer: Bloom Filters: Testing Membership with Tiny Memory",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-31.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "math/2026-10-19": {
    "bytes": 1645271,
    "date": "2026-10-19",
@@ -11698,6 +11758,21 @@
    "summary": "Have you ever tried to spot a faint, distant star in the night sky, only to find that if you look at it directly, it disappears, but if you look slightly to the side, it suddenly pops into view? Or perhaps you have tuned",
    "title": "Dec 30 · Explainer: Stochastic Resonance: How Noise Makes Weak Signals Visible",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2026-12-31": {
+   "bytes": 3685553,
+   "date": "2026-12-31",
+   "duration": 613,
+   "guid": "neuroscience-explained/2026-12-31",
+   "hash": "a8156f97fbe51572",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2026-12-31/",
+   "published": "2026-12-31T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine standing in a completely dark room, trying to read a faint word scrawled on the wall with a dying glow-in-the-dark pen. You cannot see a thing because the strokes fall below the threshold of your vision. But imag",
+   "title": "Dec 31 · Explainer: Stochastic Resonance: How Noise Makes Weak Signals Visible",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-31.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -15898,6 +15973,21 @@
    "summary": "Imagine you are running a high-frequency trading desk, or perhaps building a real-time messaging gateway handling millions of concurrent connections. You throw more hardware at the problem. You buy a server with sixty-fo",
    "title": "Dec 30 · Explainer: Thread-per-Core Architecture: Ditching Threads for Maximum Performance",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-30.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2026-12-31": {
+   "bytes": 3722472,
+   "date": "2026-12-31",
+   "duration": 620,
+   "guid": "system-design/2026-12-31",
+   "hash": "606dd0d3ff83aaf5",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2026-12-31/",
+   "published": "2026-12-31T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine you are running a database engine that needs to read a ten gigabyte file from disk. In a traditional architecture, your code issues a read system call, the operating system kernel wakes up, reads the data from th",
+   "title": "Dec 31 · Explainer: Memory-Mapped Files: Bridging Kernel and User Space for High-Throughput I/O",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-31.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {

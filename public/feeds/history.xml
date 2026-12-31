@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/history.xml" rel="self" type="application/rss+xml"/>
     <description>One history topic explained every day, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:50:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:37:21 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One history topic explained every day, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/history.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Dec 31 · Explainer: The Father of the Indian Constitution: B.R. Ambedkar and Engineering Social Justice</title>
+      <guid isPermaLink="false">history/2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-31/</link>
+      <description><![CDATA[Imagine you are designing a system from scratch. Your goal is not to optimize throughput or minimize latency, but to achieve something far harder, which is to build a single, cohesive nation out of a continent of immense<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/history/2026-12-31/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-31.mp3" length="2908925" type="audio/mpeg"/>
+      <itunes:duration>8:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 30 · Explainer: The Calcutta Alipore Mint: Engineering Industrial Scale Coinage in Nineteenth-Century India</title>
       <guid isPermaLink="false">history/2026-12-30</guid>
