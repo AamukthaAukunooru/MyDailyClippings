@@ -14880,6 +14880,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-30.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2026-12-31": {
+   "bytes": 4888145,
+   "date": "2026-12-31",
+   "duration": 814,
+   "guid": "system-design-interviews/2026-12-31",
+   "hash": "0504aaa28cbd0aee",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2026-12-31/",
+   "published": "2026-12-31T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "We need to build a distributed workflow orchestrator, something similar to AWS Step Functions or Netflix Conductor, capable of executing complex business logic composed of sequential, parallel, and conditional steps. Whe",
+   "title": "Dec 31 · Interview: Design an Event-Driven Workflow Orchestrator",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-31.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
