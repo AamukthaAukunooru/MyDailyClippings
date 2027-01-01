@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/neuroscience.xml" rel="self" type="application/rss+xml"/>
     <description>Daily neuroscience news plus a daily explainer, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:37:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:42:23 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily neuroscience news plus a daily explainer, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/neuroscience.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Jan 1 · Explainer: The Endocrine System: Your Brain's Slow-Speed Wireless Broadcast Network</title>
+      <guid isPermaLink="false">neuroscience-explained/2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2027-01-01/</link>
+      <description><![CDATA[Imagine you are designing a massive distributed computing system, like a global cloud architecture. You have billions of high-speed fiber optic cables, running at millisecond latencies, transmitting discrete point-to-poi<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2027-01-01/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/neuroscience-explained-2027-01-01.mp3" length="4235187" type="audio/mpeg"/>
+      <itunes:duration>11:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 31 · Explainer: Stochastic Resonance: How Noise Makes Weak Signals Visible</title>
       <guid isPermaLink="false">neuroscience-explained/2026-12-31</guid>

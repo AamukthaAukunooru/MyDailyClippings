@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/math.xml" rel="self" type="application/rss+xml"/>
     <description>Daily math news plus a daily explainer, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:37:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:42:23 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily math news plus a daily explainer, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/math.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Jan 1 · Explainer: The Radon Transform: How We See Inside the Body</title>
+      <guid isPermaLink="false">math-explained/2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2027-01-01/</link>
+      <description><![CDATA[Welcome back to Math Explained, your daily drop of mathematical intuition for your commute. I am your host, and today we are looking at a piece of mathematics that saves millions of lives every single year. It is the mat<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2027-01-01/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/math-explained-2027-01-01.mp3" length="4545496" type="audio/mpeg"/>
+      <itunes:duration>12:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 31 · Explainer: Bloom Filters: Testing Membership with Tiny Memory</title>
       <guid isPermaLink="false">math-explained/2026-12-31</guid>

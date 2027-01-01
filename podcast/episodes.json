@@ -2640,6 +2640,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/astronomy-explained-2026-12-31.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2027-01-01": {
+   "bytes": 3950924,
+   "date": "2027-01-01",
+   "duration": 658,
+   "guid": "astronomy-explained/2027-01-01",
+   "hash": "edce19f2d2a7b738",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2027-01-01/",
+   "published": "2027-01-01T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Welcome back to Astronomy Explained, the daily learning series for curious minds on the move. I am your host, and today we are looking upward and outward, not just at the stars themselves, but at who might be watching us",
+   "title": "Jan 1 · Explainer: The Kozarev-Kardashev Scale: Classifying Civilizations by Energy",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/astronomy-explained-2027-01-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -5038,6 +5053,21 @@
    "summary": "Welcome back to DSA Explained, the daily series from My Daily Clippings where we turn data structures and algorithms from a stressful interview hurdle into a natural way of thinking. I am your host, and today we are tack",
    "title": "Dec 31 · Explainer: Coin Change: Master Dynamic Programming",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/dsa-patterns-2026-12-31.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2027-01-01": {
+   "bytes": 4036549,
+   "date": "2027-01-01",
+   "duration": 672,
+   "guid": "dsa-patterns/2027-01-01",
+   "hash": "4d869d183e14f7c9",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2027-01-01/",
+   "published": "2027-01-01T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to another episode of DSA Explained, brought to you by My Daily Clippings. I am your guide as we unpack the core patterns of data structures and algorithms, one problem at a time. Today, we are tackling a cl",
+   "title": "Jan 1 · Explainer: Search in Rotated Sorted Array: Mastering Modified Binary Search",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/dsa-patterns-2027-01-01.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -8190,6 +8220,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/history-2026-12-31.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2027-01-01": {
+   "bytes": 4261852,
+   "date": "2027-01-01",
+   "duration": 709,
+   "guid": "history/2027-01-01",
+   "hash": "250b922d0d369e99",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2027-01-01/",
+   "published": "2027-01-01T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine standing in the dense, mosquito-ridden tropical rainforests of upper Assam in the late nineteenth century, miles from any modern settlement, watching a herd of wild elephants wander through camp. Notice something",
+   "title": "Jan 1 · Explainer: The Liquid Gold Rush: How the Digboi Oilfield Launched Asia's Petroleum Age",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/history-2027-01-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -10005,6 +10050,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/math-explained-2026-12-31.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "math-explained/2027-01-01": {
+   "bytes": 4545496,
+   "date": "2027-01-01",
+   "duration": 757,
+   "guid": "math-explained/2027-01-01",
+   "hash": "177c9fbddd3527a7",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2027-01-01/",
+   "published": "2027-01-01T06:20:00+05:30",
+   "show": "math",
+   "summary": "Welcome back to Math Explained, your daily drop of mathematical intuition for your commute. I am your host, and today we are looking at a piece of mathematics that saves millions of lives every single year. It is the mat",
+   "title": "Jan 1 · Explainer: The Radon Transform: How We See Inside the Body",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/math-explained-2027-01-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "math/2026-10-19": {
    "bytes": 1645271,
    "date": "2026-10-19",
@@ -11773,6 +11833,21 @@
    "summary": "Imagine standing in a completely dark room, trying to read a faint word scrawled on the wall with a dying glow-in-the-dark pen. You cannot see a thing because the strokes fall below the threshold of your vision. But imag",
    "title": "Dec 31 · Explainer: Stochastic Resonance: How Noise Makes Weak Signals Visible",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/neuroscience-explained-2026-12-31.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2027-01-01": {
+   "bytes": 4235187,
+   "date": "2027-01-01",
+   "duration": 705,
+   "guid": "neuroscience-explained/2027-01-01",
+   "hash": "799510a8a090c539",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2027-01-01/",
+   "published": "2027-01-01T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Imagine you are designing a massive distributed computing system, like a global cloud architecture. You have billions of high-speed fiber optic cables, running at millisecond latencies, transmitting discrete point-to-poi",
+   "title": "Jan 1 · Explainer: The Endocrine System: Your Brain's Slow-Speed Wireless Broadcast Network",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/neuroscience-explained-2027-01-01.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -14895,6 +14970,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-interviews-2026-12-31.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2027-01-01": {
+   "bytes": 4587178,
+   "date": "2027-01-01",
+   "duration": 764,
+   "guid": "system-design-interviews/2027-01-01",
+   "hash": "e5d02b89a0aaf841",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2027-01-01/",
+   "published": "2027-01-01T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "Let us jump into the design problem for today. We want to design a distributed spreadsheet calculation engine, something that can handle massive, interconnected workbooks like Google Sheets or Excel, where millions of ce",
+   "title": "Jan 1 · Interview: Design a Distributed Spreadsheet Calculation Engine",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/system-design-interviews-2027-01-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -16003,6 +16093,21 @@
    "summary": "Imagine you are running a database engine that needs to read a ten gigabyte file from disk. In a traditional architecture, your code issues a read system call, the operating system kernel wakes up, reads the data from th",
    "title": "Dec 31 · Explainer: Memory-Mapped Files: Bridging Kernel and User Space for High-Throughput I/O",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2026-12/system-design-2026-12-31.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2027-01-01": {
+   "bytes": 3719877,
+   "date": "2027-01-01",
+   "duration": 619,
+   "guid": "system-design/2027-01-01",
+   "hash": "f975ea7491bc51a1",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2027-01-01/",
+   "published": "2027-01-01T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine running a midnight financial report that calculates the total balance across all accounts in a bank. Halfway through your query, a high-frequency trading script executes millions of deposits and withdrawals, shif",
+   "title": "Jan 1 · Explainer: Consistent Snapshot Isolation: Seeing the Database at a Single Point in Time",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/system-design-2027-01-01.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {

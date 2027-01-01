@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/sd-interviews.xml" rel="self" type="application/rss+xml"/>
     <description>A daily mock system design interview for two voices, from URL shortener to YouTube and Uber. Same answer template every time, with every pattern named out loud.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:13:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:42:23 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>A daily mock system design interview for two voices, from URL shortener to YouTube and Uber. Same answer template every time, with every pattern named out loud.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/sd-interviews.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Jan 1 · Interview: Design a Distributed Spreadsheet Calculation Engine</title>
+      <guid isPermaLink="false">system-design-interviews/2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2027-01-01/</link>
+      <description><![CDATA[Let us jump into the design problem for today. We want to design a distributed spreadsheet calculation engine, something that can handle massive, interconnected workbooks like Google Sheets or Excel, where millions of ce<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2027-01-01/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/system-design-interviews-2027-01-01.mp3" length="4587178" type="audio/mpeg"/>
+      <itunes:duration>12:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 31 · Interview: Design an Event-Driven Workflow Orchestrator</title>
       <guid isPermaLink="false">system-design-interviews/2026-12-31</guid>

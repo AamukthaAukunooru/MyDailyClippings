@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/astronomy.xml" rel="self" type="application/rss+xml"/>
     <description>Daily astronomy news plus a daily explainer, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:37:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:42:23 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily astronomy news plus a daily explainer, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/astronomy.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Jan 1 · Explainer: The Kozarev-Kardashev Scale: Classifying Civilizations by Energy</title>
+      <guid isPermaLink="false">astronomy-explained/2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2027-01-01/</link>
+      <description><![CDATA[Welcome back to Astronomy Explained, the daily learning series for curious minds on the move. I am your host, and today we are looking upward and outward, not just at the stars themselves, but at who might be watching us<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2027-01-01/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/astronomy-explained-2027-01-01.mp3" length="3950924" type="audio/mpeg"/>
+      <itunes:duration>10:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 31 · Explainer: The Runaway Greenhouse Effect: How Venus Lost Its Oceans</title>
       <guid isPermaLink="false">astronomy-explained/2026-12-31</guid>

@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/history.xml" rel="self" type="application/rss+xml"/>
     <description>One history topic explained every day, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:37:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:42:23 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One history topic explained every day, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/history.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Jan 1 · Explainer: The Liquid Gold Rush: How the Digboi Oilfield Launched Asia's Petroleum Age</title>
+      <guid isPermaLink="false">history/2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/history/2027-01-01/</link>
+      <description><![CDATA[Imagine standing in the dense, mosquito-ridden tropical rainforests of upper Assam in the late nineteenth century, miles from any modern settlement, watching a herd of wild elephants wander through camp. Notice something<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/history/2027-01-01/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/history-2027-01-01.mp3" length="4261852" type="audio/mpeg"/>
+      <itunes:duration>11:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 31 · Explainer: The Father of the Indian Constitution: B.R. Ambedkar and Engineering Social Justice</title>
       <guid isPermaLink="false">history/2026-12-31</guid>

@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/dsa.xml" rel="self" type="application/rss+xml"/>
     <description>Grind 169, one LeetCode problem a day, explained by ear: the brute force, the key insight and its pattern, the optimal approach, complexity and follow-ups.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:37:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:42:23 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Grind 169, one LeetCode problem a day, explained by ear: the brute force, the key insight and its pattern, the optimal approach, complexity and follow-ups.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/dsa.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Jan 1 · Explainer: Search in Rotated Sorted Array: Mastering Modified Binary Search</title>
+      <guid isPermaLink="false">dsa-patterns/2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2027-01-01/</link>
+      <description><![CDATA[Welcome back to another episode of DSA Explained, brought to you by My Daily Clippings. I am your guide as we unpack the core patterns of data structures and algorithms, one problem at a time. Today, we are tackling a cl<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2027-01-01/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/dsa-patterns-2027-01-01.mp3" length="4036549" type="audio/mpeg"/>
+      <itunes:duration>11:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 31 · Explainer: Coin Change: Master Dynamic Programming</title>
       <guid isPermaLink="false">dsa-patterns/2026-12-31</guid>
