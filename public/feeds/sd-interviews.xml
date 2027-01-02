@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/sd-interviews.xml" rel="self" type="application/rss+xml"/>
     <description>A daily mock system design interview for two voices, from URL shortener to YouTube and Uber. Same answer template every time, with every pattern named out loud.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:42:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:31:03 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>A daily mock system design interview for two voices, from URL shortener to YouTube and Uber. Same answer template every time, with every pattern named out loud.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/sd-interviews.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Jan 2 · Interview: Design an Inline Commenting and Annotation System</title>
+      <guid isPermaLink="false">system-design-interviews/2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2027-01-02/</link>
+      <description><![CDATA[The four key terms and patterns to remember from this problem are:<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2027-01-02/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/system-design-interviews-2027-01-02.mp3" length="4823572" type="audio/mpeg"/>
+      <itunes:duration>13:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Jan 1 · Interview: Design a Distributed Spreadsheet Calculation Engine</title>
       <guid isPermaLink="false">system-design-interviews/2027-01-01</guid>

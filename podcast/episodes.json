@@ -2655,6 +2655,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/astronomy-explained-2027-01-01.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "astronomy-explained/2027-01-02": {
+   "bytes": 3667537,
+   "date": "2027-01-02",
+   "duration": 610,
+   "guid": "astronomy-explained/2027-01-02",
+   "hash": "5c5b44a506ce91c6",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2027-01-02/",
+   "published": "2027-01-02T06:20:00+05:30",
+   "show": "astronomy",
+   "summary": "Welcome back to Astronomy Explained, your daily audio journey through the cosmos. I am your host, and today we are tackling a question that bridges astrophysics, engineering, and science fiction. How do you measure the a",
+   "title": "Jan 2 · Explainer: The Kozarev-Kardashev Scale: Classifying Civilizations by Energy",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/astronomy-explained-2027-01-02.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "astronomy/2026-08-18": {
    "bytes": 2281388,
    "date": "2026-08-18",
@@ -5068,6 +5083,21 @@
    "summary": "Welcome back to another episode of DSA Explained, brought to you by My Daily Clippings. I am your guide as we unpack the core patterns of data structures and algorithms, one problem at a time. Today, we are tackling a cl",
    "title": "Jan 1 · Explainer: Search in Rotated Sorted Array: Mastering Modified Binary Search",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/dsa-patterns-2027-01-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "dsa-patterns/2027-01-02": {
+   "bytes": 4656794,
+   "date": "2027-01-02",
+   "duration": 775,
+   "guid": "dsa-patterns/2027-01-02",
+   "hash": "2bcaa3c7d065cfc7",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/dsa-patterns/2027-01-02/",
+   "published": "2027-01-02T06:20:00+05:30",
+   "show": "dsa",
+   "summary": "Welcome back to DSA Explained from My Daily Clippings. I am your host, and today we are tackling a classic interview staple, **Combination Sum**, which is LeetCode problem number 39. It is rated a medium, but do not let",
+   "title": "Jan 2 · Explainer: Combination Sum: Mastering Backtracking and Decision Trees",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/dsa-patterns-2027-01-02.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "eng-blogs/2026-11-22": {
@@ -8235,6 +8265,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/history-2027-01-01.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "history/2027-01-02": {
+   "bytes": 3515919,
+   "date": "2027-01-02",
+   "duration": 585,
+   "guid": "history/2027-01-02",
+   "hash": "dc63e97d50db1fd0",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/history/2027-01-02/",
+   "published": "2027-01-02T06:20:00+05:30",
+   "show": "history",
+   "summary": "Imagine standing on a mountain peak. The sky above you is a brilliant, deep blue, while the horizon fades to a pale, milky white. Now, imagine holding a glass of pure, filtered water, mixing in a few drops of milk, and s",
+   "title": "Jan 2 · Explainer: The Tyndall Effect: How a Victorian Physicist Explained the Blue Sky and Global Warming",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/history-2027-01-02.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "lld/2026-11-04": {
    "bytes": 5433711,
    "date": "2026-11-04",
@@ -10065,6 +10110,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/math-explained-2027-01-01.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
+  "math-explained/2027-01-02": {
+   "bytes": 4513355,
+   "date": "2027-01-02",
+   "duration": 751,
+   "guid": "math-explained/2027-01-02",
+   "hash": "3ad335e914e63d1a",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/math-explained/2027-01-02/",
+   "published": "2027-01-02T06:20:00+05:30",
+   "show": "math",
+   "summary": "Welcome to Math Explained, your daily drop of mathematical intuition designed for a curious software engineer on the move. I am your host, and today we are looking at a brilliant piece of applied probability that forms t",
+   "title": "Jan 2 · Explainer: Bloom Filters: Testing Membership with Tiny Memory",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/math-explained-2027-01-02.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
   "math/2026-10-19": {
    "bytes": 1645271,
    "date": "2026-10-19",
@@ -11848,6 +11908,21 @@
    "summary": "Imagine you are designing a massive distributed computing system, like a global cloud architecture. You have billions of high-speed fiber optic cables, running at millisecond latencies, transmitting discrete point-to-poi",
    "title": "Jan 1 · Explainer: The Endocrine System: Your Brain's Slow-Speed Wireless Broadcast Network",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/neuroscience-explained-2027-01-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "neuroscience-explained/2027-01-02": {
+   "bytes": 3574993,
+   "date": "2027-01-02",
+   "duration": 595,
+   "guid": "neuroscience-explained/2027-01-02",
+   "hash": "111ae956a69bf296",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/neuroscience-explained/2027-01-02/",
+   "published": "2027-01-02T06:20:00+05:30",
+   "show": "neuroscience",
+   "summary": "Have you ever wondered how you can understand a friend talking to you at a loud, crowded party, picking out their voice from a chaotic soup of sound waves, clattering glasses, and heavy bass? Your brain is not just recor",
+   "title": "Jan 2 · Explainer: Phase Locking: How the Brain Reads the Clock of the World",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/neuroscience-explained-2027-01-02.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "neuroscience/2026-10-19": {
@@ -14985,6 +15060,21 @@
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/system-design-interviews-2027-01-01.mp3",
    "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
   },
+  "system-design-interviews/2027-01-02": {
+   "bytes": 4823572,
+   "date": "2027-01-02",
+   "duration": 803,
+   "guid": "system-design-interviews/2027-01-02",
+   "hash": "937706543c873215",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design-interviews/2027-01-02/",
+   "published": "2027-01-02T06:20:00+05:30",
+   "show": "sd-interviews",
+   "summary": "The four key terms and patterns to remember from this problem are:",
+   "title": "Jan 2 · Interview: Design an Inline Commenting and Annotation System",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/system-design-interviews-2027-01-02.mp3",
+   "voice": "en-US-AvaMultilingualNeural|Candidate=en-US-AvaMultilingualNeural,Interviewer=en-US-AndrewMultilingualNeural"
+  },
   "system-design/2026-10-19": {
    "bytes": 5634800,
    "date": "2026-10-19",
@@ -16108,6 +16198,21 @@
    "summary": "Imagine running a midnight financial report that calculates the total balance across all accounts in a bank. Halfway through your query, a high-frequency trading script executes millions of deposits and withdrawals, shif",
    "title": "Jan 1 · Explainer: Consistent Snapshot Isolation: Seeing the Database at a Single Point in Time",
    "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/system-design-2027-01-01.mp3",
+   "voice": "en-US-AvaMultilingualNeural"
+  },
+  "system-design/2027-01-02": {
+   "bytes": 4116849,
+   "date": "2027-01-02",
+   "duration": 685,
+   "guid": "system-design/2027-01-02",
+   "hash": "ae054baa5bb5904b",
+   "kind": "explainer",
+   "page": "https://aamukthaaukunooru.github.io/MyDailyClippings/system-design/2027-01-02/",
+   "published": "2027-01-02T06:20:00+05:30",
+   "show": "system-design",
+   "summary": "Imagine running a high frequency trading platform or a real time bidding engine where every single microsecond counts. Your code is optimized down to the assembly level, your network calls use kernel bypass, and your loc",
+   "title": "Jan 2 · Explainer: Garbage Collection Tuning and Memory Management in High-Performance Systems",
+   "url": "https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/system-design-2027-01-02.mp3",
    "voice": "en-US-AvaMultilingualNeural"
   },
   "watchlist/2026-10-19": {

@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/astronomy.xml" rel="self" type="application/rss+xml"/>
     <description>Daily astronomy news plus a daily explainer, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:42:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:31:03 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>Daily astronomy news plus a daily explainer, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/astronomy.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Jan 2 · Explainer: The Kozarev-Kardashev Scale: Classifying Civilizations by Energy</title>
+      <guid isPermaLink="false">astronomy-explained/2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2027-01-02/</link>
+      <description><![CDATA[Welcome back to Astronomy Explained, your daily audio journey through the cosmos. I am your host, and today we are tackling a question that bridges astrophysics, engineering, and science fiction. How do you measure the a<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/astronomy-explained/2027-01-02/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/astronomy-explained-2027-01-02.mp3" length="3667537" type="audio/mpeg"/>
+      <itunes:duration>10:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Jan 1 · Explainer: The Kozarev-Kardashev Scale: Classifying Civilizations by Energy</title>
       <guid isPermaLink="false">astronomy-explained/2027-01-01</guid>

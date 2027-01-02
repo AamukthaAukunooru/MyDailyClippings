@@ -6,7 +6,7 @@
     <atom:link href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/history.xml" rel="self" type="application/rss+xml"/>
     <description>One history topic explained every day, from My Daily Clippings.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:42:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:31:03 +0000</lastBuildDate>
     <itunes:author>My Daily Clippings</itunes:author>
     <itunes:summary>One history topic explained every day, from My Daily Clippings.</itunes:summary>
     <itunes:image href="https://aamukthaaukunooru.github.io/MyDailyClippings/feeds/art/history.png"/>
@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="News"/>
+    <item>
+      <title>Jan 2 · Explainer: The Tyndall Effect: How a Victorian Physicist Explained the Blue Sky and Global Warming</title>
+      <guid isPermaLink="false">history/2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:20:00 +0530</pubDate>
+      <link>https://aamukthaaukunooru.github.io/MyDailyClippings/history/2027-01-02/</link>
+      <description><![CDATA[Imagine standing on a mountain peak. The sky above you is a brilliant, deep blue, while the horizon fades to a pale, milky white. Now, imagine holding a glass of pure, filtered water, mixing in a few drops of milk, and s<p><a href="https://aamukthaaukunooru.github.io/MyDailyClippings/history/2027-01-02/">Read it on the site</a></p>]]></description>
+      <enclosure url="https://github.com/AamukthaAukunooru/MyDailyClippings/releases/download/audio-2027-01/history-2027-01-02.mp3" length="3515919" type="audio/mpeg"/>
+      <itunes:duration>9:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Jan 1 · Explainer: The Liquid Gold Rush: How the Digboi Oilfield Launched Asia's Petroleum Age</title>
       <guid isPermaLink="false">history/2027-01-01</guid>
